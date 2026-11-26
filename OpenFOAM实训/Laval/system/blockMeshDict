@@ -1,0 +1,130 @@
+FoamFile
+{
+	format		ascii;
+	class		dictionary;
+	location	"system";
+	object		blockMeshDict;
+}
+
+scale 0.001; // millimetres
+
+vertices
+(
+	(-1651	12.7	12.7) // 0
+	(-1397	12.7	12.7) // 1
+	(0	12.7	12.7    ) // 2
+	(0	0	12.7        ) // 3
+	(635	0	12.7    ) // 4
+	(635	39.6875	12.7) // 5
+	(635	114.3	12.7) // 6
+	(0	114.3	12.7    ) // 7
+	(-1397	114.3	12.7) // 8
+	(-1651	114.3	12.7) // 9
+
+	(-1651	12.7	0   ) // 10
+	(-1397	12.7	0   ) // 11
+	(0	12.7	0       ) // 12
+	(0	0	0           ) // 13
+	(635	0	0       ) // 14
+	(635	39.6875	0   ) // 15
+	(635	114.3	0   ) // 16
+	(0	114.3	0       ) // 17
+	(-1397	114.3	0   ) // 18
+	(-1651	114.3	0   ) // 19
+);
+
+// OpenFOAM grading ratios are last-cell size divided by first-cell size.
+downstreamX
+(
+    (101.6 97 1)
+    (533.4 33 80.0950905645)
+);
+
+blocks
+(
+    hex (10 11 18 19 0 1 8 9) (2 65 1)
+    simpleGrading (1 22.7046671992 1)
+
+    hex (11 12 17 18 1 2 7 8) (88 65 1)
+    simpleGrading (0.0329685222374 22.7046671992 1)
+
+    hex (13 14 15 12 3 4 5 2) (130 48 1)
+    edgeGrading
+    (
+        $downstreamX $downstreamX $downstreamX $downstreamX
+        4.01189502841 50.0072068876 50.0072068876 4.01189502841
+        1 1 1 1
+    )
+
+    hex (12 15 16 17 2 5 6 7) (130 65 1)
+    edgeGrading
+    (
+        $downstreamX $downstreamX $downstreamX $downstreamX
+        22.7046671992 0.0440438078755 0.0440438078755 22.7046671992
+        1 1 1 1
+    )
+);
+
+boundary
+(
+    inlet
+    {
+        type patch;
+        faces ((10 0 9 19));
+    }
+
+    outlet
+    {
+        type patch;
+        faces ((14 15 5 4) (15 16 6 5));
+    }
+
+    upperWallStartup
+    {
+        type symmetryPlane;
+        faces ((19 9 8 18));
+    }
+
+    lowerWallStartup
+    {
+        type symmetryPlane;
+        faces ((10 11 1 0));
+    }
+
+    upperWall
+    {
+        type wall;
+        faces
+        (
+            (18 8 7 17)
+            (17 7 6 16)
+        );
+    }
+
+    lowerWall
+    {
+        type wall;
+        faces
+        (
+            (11 12 2 1)
+            (13 3 2 12)
+            (13 14 4 3)
+        );
+    }
+
+    frontAndBack
+    {
+        type empty;
+        faces
+        (
+            (0 1 8 9)
+            (1 2 7 8)
+            (3 4 5 2)
+            (2 5 6 7)
+            (10 19 18 11)
+            (11 18 17 12)
+            (13 12 15 14)
+            (12 17 16 15)
+        );
+    }
+);

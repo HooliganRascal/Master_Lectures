@@ -1,0 +1,139 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2412                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    arch        "LSB;label=32;scalar=64";
+    class       dictionary;
+    location    "2000/uniform/functionObjects";
+    object      functionObjectProperties;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+cdf7e925f5746741c316f5fbcf39ad0dfca90775
+{
+    sample
+    {
+        scalar
+        {
+            average(Uref,p) -172.6996491018383;
+            min(Uref,p)     -172.6996491018383;
+            max(Uref,p)     -172.6996491018383;
+            average(x_by_h_m04,p) -175.0717576925341;
+            min(x_by_h_m04,p) -179.527185345133;
+            max(x_by_h_m04,p) -160.7827477132846;
+            average(x_by_h_01,p) -212.0929294847699;
+            min(x_by_h_01,p) -238.0890953713373;
+            max(x_by_h_01,p) -137.7652773494615;
+            average(x_by_h_04,p) -149.5553829197133;
+            min(x_by_h_04,p) -167.1747691183525;
+            max(x_by_h_04,p) -115.2110014311941;
+            average(x_by_h_06,p) -63.39721459133479;
+            min(x_by_h_06,p) -97.12106108021452;
+            max(x_by_h_06,p) -38.90315558242829;
+            average(x_by_h_10,p) -12.50572517481041;
+            min(x_by_h_10,p) -59.22695576085865;
+            max(x_by_h_10,p) 9.688161533371538;
+            average(p)      -118.0178658410338;
+            min(p)          -238.0890953713373;
+            max(p)          9.688161533371538;
+        }
+        label
+        {
+            size(Uref,p)    1;
+            size(x_by_h_m04,p) 64;
+            size(x_by_h_01,p) 112;
+            size(x_by_h_04,p) 112;
+            size(x_by_h_06,p) 111;
+            size(x_by_h_10,p) 111;
+            size(p)         511;
+            size(Uref,U)    1;
+            size(x_by_h_m04,U) 64;
+            size(x_by_h_01,U) 112;
+            size(x_by_h_04,U) 112;
+            size(x_by_h_06,U) 111;
+            size(x_by_h_10,U) 111;
+            size(U)         511;
+            size(Uref,turbulenceProperties:devReff) 1;
+            size(x_by_h_m04,turbulenceProperties:devReff) 64;
+            size(x_by_h_01,turbulenceProperties:devReff) 112;
+            size(x_by_h_04,turbulenceProperties:devReff) 112;
+            size(x_by_h_06,turbulenceProperties:devReff) 111;
+            size(x_by_h_10,turbulenceProperties:devReff) 111;
+            size(turbulenceProperties:devReff) 511;
+        }
+        vector
+        {
+            average(Uref,U) ( 46.9496 -0.153404 0 );
+            min(Uref,U)     ( 46.9496 -0.153404 0 );
+            max(Uref,U)     ( 46.9496 -0.153404 0 );
+            average(x_by_h_m04,U) ( 41.4377 -0.0836148 0 );
+            min(x_by_h_m04,U) ( 0 -0.166986 0 );
+            max(x_by_h_m04,U) ( 47.0454 0 0 );
+            average(x_by_h_01,U) ( 24.6638 -0.0192057 -8.44937e-21 );
+            min(x_by_h_01,U) ( -3.43828 -1.22851 -2.05e-18 );
+            max(x_by_h_01,U) ( 47.4841 2.24136 2.35155e-18 );
+            average(x_by_h_04,U) ( 26.9656 -1.88469 5.69523e-23 );
+            min(x_by_h_04,U) ( -7.17127 -3.46024 -7.14053e-19 );
+            max(x_by_h_04,U) ( 46.3041 0 1.13668e-18 );
+            average(x_by_h_06,U) ( 29.693 -1.85824 -1.53158e-22 );
+            min(x_by_h_06,U) ( -0.288323 -3.09336 -4.04866e-19 );
+            max(x_by_h_06,U) ( 45.3291 0 4.92748e-19 );
+            average(x_by_h_10,U) ( 33.3223 -0.774684 6.35437e-22 );
+            min(x_by_h_10,U) ( 0 -1.19719 -9.70075e-19 );
+            max(x_by_h_10,U) ( 44.4171 0 1.02991e-18 );
+            average(U)      ( 30.286 -0.999991 -1.73467e-21 );
+            min(U)          ( -7.17127 -3.46024 -2.05e-18 );
+            max(U)          ( 47.4841 2.24136 2.35155e-18 );
+        }
+        symmTensor
+        {
+            average(Uref,turbulenceProperties:devReff) ( -6.46659e-05 0.000179705 0 6.46866e-05 0 -2.06781e-08 );
+            min(Uref,turbulenceProperties:devReff) ( -6.46659e-05 0.000179705 0 6.46866e-05 0 -2.06781e-08 );
+            max(Uref,turbulenceProperties:devReff) ( -6.46659e-05 0.000179705 0 6.46866e-05 0 -2.06781e-08 );
+            average(x_by_h_m04,turbulenceProperties:devReff) ( -0.0087157 -1.18025 0 0.008717509999999999 0 -1.80876e-06 );
+            min(x_by_h_m04,turbulenceProperties:devReff) ( -0.029977 -3.87978 0 -0.0137731 0 -0.000310811 );
+            max(x_by_h_m04,turbulenceProperties:devReff) ( 0.0140839 1.22014 0 0.0299779 0 8.78756e-05 );
+            average(x_by_h_01,turbulenceProperties:devReff) ( -0.139789 -1.39571 -1.73051e-19 0.139757 6.59051e-22 3.25571e-05 );
+            min(x_by_h_01,turbulenceProperties:devReff) ( -2.39472 -14.6977 -3.35793e-17 -0.578407 -7.48831e-18 -0.00518964 );
+            max(x_by_h_01,turbulenceProperties:devReff) ( 0.578587 1.76496 4.18988e-17 2.39387 9.25277e-18 0.00321082 );
+            average(x_by_h_04,turbulenceProperties:devReff) ( -0.919085 -5.02649 -2.79467e-20 0.9190160000000001 1.17629e-21 6.910709999999999e-05 );
+            min(x_by_h_04,turbulenceProperties:devReff) ( -3.94767 -20.1947 -2.86803e-17 -0.273768 -2.84603e-18 -0.00223714 );
+            max(x_by_h_04,turbulenceProperties:devReff) ( 0.27377 2.41703 2.40978e-17 3.9458 3.11276e-18 0.00360133 );
+            average(x_by_h_06,turbulenceProperties:devReff) ( -0.919183 -4.3088 1.99286e-19 0.919052 -1.43317e-20 0.000131449 );
+            min(x_by_h_06,turbulenceProperties:devReff) ( -4.08287 -17.8785 -2.25886e-17 -0.105059 -1.49273e-18 -0.00240343 );
+            max(x_by_h_06,turbulenceProperties:devReff) ( 0.10517 0.8284550000000001 1.7673e-17 4.08277 1.76623e-18 0.00578477 );
+            average(x_by_h_10,turbulenceProperties:devReff) ( -0.290816 -2.56851 1.37731e-20 0.290803 -2.07837e-21 1.33286e-05 );
+            min(x_by_h_10,turbulenceProperties:devReff) ( -1.38604 -10.7727 -3.10441e-17 -0.09291099999999999 -1.02925e-18 -0.00182364 );
+            max(x_by_h_10,turbulenceProperties:devReff) ( 0.0947346 1.76994 3.151e-17 1.38603 8.16839e-19 0.00214436 );
+            average(turbulenceProperties:devReff) ( -0.496011 -3.04932 2.22672e-21 0.495958 -3.16235e-21 5.35048e-05 );
+            min(turbulenceProperties:devReff) ( -4.08287 -20.1947 -3.35793e-17 -0.578407 -7.48831e-18 -0.00518964 );
+            max(turbulenceProperties:devReff) ( 0.578587 2.41703 4.18988e-17 4.08277 9.25277e-18 0.00578477 );
+        }
+    }
+}
+
+sample
+{
+    p
+    {
+        file            "<case>/postProcessing/sample/2000/x_by_h_10_p_U_turbulenceProperties:devReff.xy";
+    }
+    U
+    {
+        file            "<case>/postProcessing/sample/2000/x_by_h_10_p_U_turbulenceProperties:devReff.xy";
+    }
+    turbulenceProperties:devReff
+    {
+        file            "<case>/postProcessing/sample/2000/x_by_h_10_p_U_turbulenceProperties:devReff.xy";
+    }
+}
+
+
+// ************************************************************************* //

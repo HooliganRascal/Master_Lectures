@@ -1,0 +1,71 @@
+% !TEX program = xelatex
+\documentclass[aspectratio=169]{beamer}
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{multicol}
+\usepackage{diagbox}
+\usepackage{xcolor}
+\usepackage{soul}
+
+\definecolor{notelightblue}{RGB}{185,220,245}
+\definecolor{mygreen}{rgb}{.125,.5,.25}
+\colorlet{noteobsidian}{violet!50!white}
+
+\usetheme[progressbar=frametitle]{metropolis}
+\usecolortheme{spruce}
+\usecolortheme[named=mygreen]{structure}
+\setbeamercolor{background canvas}{bg=white}
+
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}{%
+  \hfill\usebeamerfont{page number in head/foot}%
+  \insertframenumber/\inserttotalframenumber\hspace{1em}\vspace{0.75em}}
+
+\hypersetup{
+  colorlinks = true,
+  allcolors = cyan,
+  urlcolor = yellow,
+  breaklinks = true,
+}
+
+\setbeamercolor{note remark}{bg=notelightblue}
+\setbeamercolor{obsidian remark}{bg=noteobsidian}
+\newcommand{\noteremark}[1]{%
+  \begin{beamercolorbox}[rounded=true, sep=6pt]{note remark}
+    \textcolor{black}{\textbf{Remark.} #1}
+  \end{beamercolorbox}\vspace{0.5em}}
+\newcommand{\obsidianremark}[1]{%
+  \begin{beamercolorbox}[rounded=true, sep=6pt]{obsidian remark}
+    \textcolor{black}{\textbf{Remark.} #1}
+  \end{beamercolorbox}\vspace{0.5em}}
+
+\title{Direct Simulation Monte Carlo}
+\author{Guernica-Cosmos}
+\date{\today}
+
+\begin{document}
+\metroset{block=fill}
+
+\begin{frame}
+  \titlepage
+\end{frame}
+
+\begin{frame}{Outline}
+  \tableofcontents
+\end{frame}
+
+\section{Chapter 1: Sets}
+
+\begin{frame}{Introduction}
+  \begin{itemize}
+    \item First point
+    \item Second point
+    \item Third point
+  \end{itemize}
+  \noteremark{Use this box for a quick remark.}
+\end{frame}
+
+\end{document}

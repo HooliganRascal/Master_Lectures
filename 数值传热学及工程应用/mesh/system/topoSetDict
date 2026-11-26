@@ -1,0 +1,20 @@
+FoamFile
+{
+    format      ascii;
+    class       dictionary;
+    location    "system";
+    object      topoSetDict;
+}
+
+actions
+(
+    {
+        name    inside;
+        type    cellSet;
+        action  new;
+        source  cylinderToCell;
+        p1      (0 0 -1);       // 圆柱轴沿 z（厚度方向）
+        p2      (0 0  1);
+        radius  0.2;            // = ro = 200 mm = 0.2 m  ← 改 blockMeshDict 的 ro 时同步改这里
+    }
+);

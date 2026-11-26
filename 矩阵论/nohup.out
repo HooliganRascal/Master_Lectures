@@ -975,3 +975,2001 @@ Created TensorFlow Lite XNNPACK delegate for CPU.
 [31919:31926:1118/122321.774234:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
 [31919:31926:1118/122323.845721:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
 [31919:31926:1118/122324.427278:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31872:31901:1118/122438.246919:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[31872:31901:1118/122438.248129:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[31919:31926:1118/123553.765942:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/125053.901008:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/131745.040292:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/131746.507612:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/133245.174060:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/133505.897025:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/133812.093884:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/133812.242072:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/133813.143433:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/133814.855365:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/133815.194906:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/133819.171331:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31872:31901:1118/134011.809785:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[31872:31901:1118/134011.812810:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[31919:31926:1118/134043.454556:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/134043.575797:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/134043.641877:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/134043.746169:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/134044.738446:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/134045.924779:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/134057.512133:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/134058.787828:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/134100.271195:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/134250.820782:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/134250.902587:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/134252.030205:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/134252.670723:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/134256.474406:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/134256.639588:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/134321.539750:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/134324.166778:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/134453.937498:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/134455.958991:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/134456.463509:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/134457.972177:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31872:31901:1118/134513.798430:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[31872:31901:1118/134513.798884:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[31919:31926:1118/134745.250010:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/140245.324508:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/141745.382553:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31872:31901:1118/142620.352187:ERROR:google_apis/gcm/engine/connection_handler_impl.cc:473] Timed out waiting for GCM Protocol buffer.
+[31872:31901:1118/142620.352282:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:474] ConnectionHandler failed with net error: -7
+[31919:31926:1118/143245.572071:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/143436.226010:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/143436.606970:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/143438.006523:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/143438.006611:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/143438.363426:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31872:31872:1118/143440.406893:ERROR:mojo/public/cpp/bindings/lib/interface_endpoint_client.cc:652] Message 1 rejected by interface blink.mojom.WidgetHost
+[31872:31872:1118/143440.406910:ERROR:mojo/public/cpp/bindings/lib/interface_endpoint_client.cc:652] Message 1 rejected by interface blink.mojom.WidgetHost
+[31919:31926:1118/143440.577878:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/143445.788703:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/143525.527931:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/143817.341450:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/144745.998865:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31872:31901:1118/145228.550126:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:474] ConnectionHandler failed with net error: -2
+[31919:31926:1118/150246.284189:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/150745.130692:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/150751.372880:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/150752.331935:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/150752.332048:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/150758.896606:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/150801.558853:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/150844.530509:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/151117.185612:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/151802.270815:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/151805.251536:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/151805.740597:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/151808.184204:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/151809.307378:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/151810.784443:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/151811.967905:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/151813.883271:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/151817.118562:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[31919:31926:1118/152252.691102:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+Created TensorFlow Lite XNNPACK delegate for CPU.
+[63624:63631:1123/085204.350864:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[63624:63631:1123/085204.453858:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[63624:63631:1123/085208.375879:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[63577:63606:1123/085606.189892:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[63577:63606:1123/090035.446425:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[63577:63606:1123/090531.675413:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[63577:63606:1123/090827.455090:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:474] ConnectionHandler failed with net error: -2
+[63577:63606:1123/091121.974893:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[63577:63606:1123/091826.814875:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[63624:63631:1123/091941.611742:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[63577:63606:1123/092856.457190:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+Created TensorFlow Lite XNNPACK delegate for CPU.
+[37132:37139:1123/104912.537588:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[37132:37139:1123/104912.698775:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[37132:37139:1123/104916.613064:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[37132:37139:1123/104918.072415:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[37085:37114:1123/105314.612403:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[37085:37114:1123/105736.445947:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[37085:37085:1123/105934.132068:ERROR:ui/gfx/x/atom_cache.cc:236] Add application/vnd.portal.filetransfer to kAtomsToCache
+[37085:37085:1123/105934.132114:ERROR:ui/gfx/x/atom_cache.cc:236] Add application/vnd.portal.files to kAtomsToCache
+[37085:37114:1123/110235.197926:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[37085:37114:1123/110834.687848:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[37085:37114:1123/111323.212137:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:474] ConnectionHandler failed with net error: -2
+[37085:37114:1123/111539.308852:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[37085:37114:1123/112538.804046:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[37085:37114:1123/120938.833857:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[37085:37114:1123/121403.590827:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[37085:37114:1123/121848.168970:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[37085:37114:1123/122440.970985:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[37085:37114:1123/123232.940051:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[37085:37114:1123/124413.503807:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[37085:37085:1123/133246.373252:ERROR:components/signin/internal/identity_manager/account_info_fetcher_gaia.cc:65] OnGetTokenFailure: Connection failed (-7).
+[37085:37114:1123/140257.442894:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[37085:37114:1123/140257.444275:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[37085:37114:1123/145318.727846:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[37085:37114:1123/145318.729005:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+Created TensorFlow Lite XNNPACK delegate for CPU.
+[706637:706645:1123/204745.830345:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[706637:706645:1123/204745.925735:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[706637:706645:1123/204749.887336:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+not mini app. 
+version_config_filename :/home/mteltn/.config/QQ/versions/config.json
+app_package_filename :/resources/app/package.json
+config_build_id :51102
+config_base_version :3.2.31-51102
+config_current_version :3.2.34-53644
+app_build_version :
+version_config_filename :/home/mteltn/.config/QQ/versions/config.json
+app_package_filename :/opt/QQ/resources/app/package.json
+config_build_id :51102
+config_base_version :3.2.31-51102
+config_current_version :3.2.34-53644
+app_build_version :51102
+version_config_filename :/home/mteltn/.config/QQ/versions/config.json
+app_package_filename :/opt/QQ/resources/app/package.json
+config_build_id :51102
+config_base_version :3.2.31-51102
+config_current_version :3.2.34-53644
+app_build_version :51102
+[preload] succeeded. /home/mteltn/.config/QQ/versions/3.2.34-53644/major.node
+[preload] succeeded. /home/mteltn/.config/QQ/versions/3.2.34-53644/major.node
+resourcesPath: /opt/QQ/resources
+[707838:1123/204939.173999:ERROR:dbus/object_proxy.cc:573] Failed to call method: org.freedesktop.systemd1.Manager.StartTransientUnit: object_path= /org/freedesktop/systemd1: org.freedesktop.systemd1.UnitExists: Unit app-org.chromium.Chromium-707838.scope was already loaded or has a fragment file.
+[I] <MMKV.cpp:233::initializeMMKV> root dir: /home/mteltn/.config/QQ/global/nt_data/mmkv
+[I] <MemoryFile.cpp:98::open> open fd[0x56], /home/mteltn/.config/QQ/global/nt_data/mmkv/nt_mmkv_o3
+[I] <MemoryFile.cpp:98::open> open fd[0x57], /home/mteltn/.config/QQ/global/nt_data/mmkv/nt_mmkv_o3.crc
+[I] <MMKV_IO.cpp:213::loadMetaInfoAndCheck> meta file [nt_mmkv_o3] has flag [0]
+[I] <MMKV_IO.cpp:87::loadFromFile> loading [nt_mmkv_o3] with 3711 actual size, file size 4096, InterProcess 1, meta info version:4
+[I] <MMKV_IO.cpp:92::loadFromFile> loading [nt_mmkv_o3] with crc 4249314812 sequence 3 version 4
+[I] <MMKV_IO.cpp:136::loadFromFile> loaded [nt_mmkv_o3] with 2 key-values
+fcb3ce53c711142d764c60212c32d5e814dd67bca76ad6d09030c0fb9cc8f0cc
+fb16449c5fb72463c936bde4f5f491692f399909a47e98b37538fd23e4f8b201
+2d76bc17be2e8a42c9322bc4b3587e9bdee18363216a442560113ba9e5c2f3b5
+8b2ae209837459cd2a001ba11ce4208bac66f2d6393be3be07e07a767ede9e16
+2826d108d5a1142ad9ba9fd2ac1ac068892ba34177c0b62ebb9de7d3553f965b
+88f52f71db9a65be1c6302a6861efd51cfe332e4bcc7e0556a369462c1c77fce
+linux-bugly: init bugly ...
+InitBuglyManager
+SetLogger
+fatalSetup
+GetDllPath: 57
+pub_key_path: /home/mteltn/.config/QQ/versions/3.2.34-53644/pub.key
+[BuglyManager.cpp][InitBuglyManager][212]InitBuglyManager path: /home/mteltn/.config/QQ/crash_files/
+BuglyManager/home/mteltn/.config/QQ/versions/3.2.34-53644/pub.key
+[BuglyService.cpp][registBugly][589]set signal stack
+[BuglyService.cpp][registSignalHandler][520]regist native handler
+registBugly/home/mteltn/.config/QQ/versions/3.2.34-53644/pub.key
+[BuglyService.cpp][setParam][618]setParam, key:appVersion, value:3.2.34-53644..
+setParam/home/mteltn/.config/QQ/versions/3.2.34-53644/pub.key
+StartWithOptions s/home/mteltn/.config/QQ/versions/3.2.34-53644/pub.key
+StartWithOptions e/home/mteltn/.config/QQ/versions/3.2.34-53644/pub.key
+PostDelayedTask s/home/mteltn/.config/QQ/versions/3.2.34-53644/pub.key
+PostDelayedTask e/home/mteltn/.config/QQ/versions/3.2.34-53644/pub.key
+linux-bugly: init bugly done.
+435576d90fae655df55473b5a4f7547d3b522e2076efc8434f0997d7ee19e046
+1b4a523fafa1758a50bc4fc5fc986d5fa65e4a1aa55271fa8e93862cac618d66
+[I] <MMKV.cpp:260::mmkvWithID> prepare to load nt_mmkv_united_config_no_login_v3 (id nt_mmkv_united_config_no_login_v3) from rootPath /home/mteltn/.config/QQ/global/nt_data/mmkv
+[I] <MemoryFile.cpp:98::open> open fd[0x98], /home/mteltn/.config/QQ/global/nt_data/mmkv/nt_mmkv_united_config_no_login_v3
+[I] <MemoryFile.cpp:98::open> open fd[0x99], /home/mteltn/.config/QQ/global/nt_data/mmkv/nt_mmkv_united_config_no_login_v3.crc
+[I] <MMKV_IO.cpp:213::loadMetaInfoAndCheck> meta file [nt_mmkv_united_config_no_login_v3] has flag [0]
+[I] <MMKV_IO.cpp:87::loadFromFile> loading [nt_mmkv_united_config_no_login_v3] with 25215 actual size, file size 32768, InterProcess 1, meta info version:4
+[I] <MMKV_IO.cpp:92::loadFromFile> loading [nt_mmkv_united_config_no_login_v3] with crc 4268634850 sequence 151 version 4
+[I] <MMKV_IO.cpp:136::loadFromFile> loaded [nt_mmkv_united_config_no_login_v3] with 395 key-values
+[I] <MMKV.cpp:260::mmkvWithID> prepare to load nt_mmkv_flash_transfer (id 2ba463ec706ece13780902447ac1d7cf) from rootPath /home/mteltn/.config/QQ/nt_qq_aac647bb4b56dc716833c25ad142d505/nt_data/mmkv
+[I] <MemoryFile.cpp:98::open> open fd[0xe1], /home/mteltn/.config/QQ/nt_qq_aac647bb4b56dc716833c25ad142d505/nt_data/mmkv/nt_mmkv_flash_transfer
+[I] <MemoryFile.cpp:98::open> open fd[0xe2], /home/mteltn/.config/QQ/nt_qq_aac647bb4b56dc716833c25ad142d505/nt_data/mmkv/nt_mmkv_flash_transfer.crc
+[I] <MMKV_IO.cpp:213::loadMetaInfoAndCheck> meta file [nt_mmkv_flash_transfer] has flag [0]
+[I] <MMKV_IO.cpp:87::loadFromFile> loading [nt_mmkv_flash_transfer] with 1304 actual size, file size 4096, InterProcess 0, meta info version:4
+[I] <MMKV_IO.cpp:92::loadFromFile> loading [nt_mmkv_flash_transfer] with crc 3136945694 sequence 19 version 4
+[I] <MMKV_IO.cpp:136::loadFromFile> loaded [nt_mmkv_flash_transfer] with 2 key-values
+[I] <MMKV.cpp:260::mmkvWithID> prepare to load nt_recent_emoji_mmkv (id 267f26ac2542ad2a5d5aa625a9928c69) from rootPath /home/mteltn/.config/QQ/nt_qq_aac647bb4b56dc716833c25ad142d505/nt_data/mmkv
+[I] <MemoryFile.cpp:98::open> open fd[0xea], /home/mteltn/.config/QQ/nt_qq_aac647bb4b56dc716833c25ad142d505/nt_data/mmkv/nt_recent_emoji_mmkv
+[I] <MemoryFile.cpp:98::open> open fd[0xeb], /home/mteltn/.config/QQ/nt_qq_aac647bb4b56dc716833c25ad142d505/nt_data/mmkv/nt_recent_emoji_mmkv.crc
+[I] <MMKV_IO.cpp:213::loadMetaInfoAndCheck> meta file [nt_recent_emoji_mmkv] has flag [0]
+[I] <MMKV_IO.cpp:87::loadFromFile> loading [nt_recent_emoji_mmkv] with 0 actual size, file size 4096, InterProcess 0, meta info version:4
+[I] <MMKV_IO.cpp:136::loadFromFile> loaded [nt_recent_emoji_mmkv] with 0 key-values
+3b2bb5f835ef8c09555b6fb25b03a1299a5a7c6dac7e3e61b08f9c8b017b54ca
+[I] <MemoryFile.cpp:98::open> open fd[0x103], /home/mteltn/.config/QQ/global/nt_data/mmkv/mmkv.default
+[I] <MemoryFile.cpp:98::open> open fd[0x106], /home/mteltn/.config/QQ/global/nt_data/mmkv/mmkv.default.crc
+[I] <MMKV_IO.cpp:213::loadMetaInfoAndCheck> meta file [mmkv.default] has flag [0]
+[I] <MMKV_IO.cpp:87::loadFromFile> loading [mmkv.default] with 341 actual size, file size 4096, InterProcess 0, meta info version:4
+[I] <MMKV_IO.cpp:92::loadFromFile> loading [mmkv.default] with crc 2670285000 sequence 17 version 4
+[I] <MMKV_IO.cpp:136::loadFromFile> loaded [mmkv.default] with 5 key-values
+[I] <MMKV_IO.cpp:516::writeActualSize> [nt_mmkv_united_config_no_login_v3] increase sequence to 152, crc 2045770540, actualSize 16074
+[I] <MMKV.cpp:1178::sync> MMKV::sync, SyncFlag = 1
+68d530cc62bd1fe4de702db00a546ac0edfe0f1effb1e1913553ab6aebe0eec2
+26065d3cb2096a632663774204dbbbfbc528219009a9f85e07090d37bb7defd7
+[1][17371631795]DroppedFrame(1): host_id=1, time=17371570029, latest_seq=96, interval=6060
+c930982dc3bdbff8db77605fa72cc11adbb1c4b28b46848c13bf00ca11b971b0
+3c028b7cf8baadffe7b74a8eb17b003ac019594ad16f618fadb81de72e4084fa
+Warning: maxDynamicUniformBuffersPerPipelineLayout artificially reduced from 500000 to 16 to fit dynamic offset allocation limit.
+Warning: maxDynamicStorageBuffersPerPipelineLayout artificially reduced from 500000 to 16 to fit dynamic offset allocation limit.
+[1][17371911304]DroppedFrame(2): host_id=1, time=17371878785, latest_seq=147, interval=6060
+abbf4583a1c314372aff11de7ba0b5fc38cb78574ed299c86cafe3eb779b456f
+a9e8f8b517caea908bfbdf895ad8c91a71888c4326efe1b3248b70e7e459af5b
+905a3bac6fc4ffd6e01ddedcb9e95795f9a2e9307603313ce0431a5c9771afc5
+87c4e775064dd9ee732f969d6e82371bf7589c3959f7f5dccef778d213de1808
+477f57c008ff052ffbbca559fef26d27a2269f70208ae3acefa508c7193a44b8
+3d956598fdc3dc29b6a991a0e75103e65d4ceaaf0838be31a53c0c3b446fa770
+cdd0d0638d3856f1f77af18e39dd1df73187b2c4b48b1ab242cfd8b70c8fc462
+3a4f3654b7b6c62a5219ef30eabd6c36c932c4970fad89d8aa783f97531bd37e
+f8b753bd61bc7464ef91bcb7a6693a0a5da96304efd2606f634450e2ab4e979d
+6a8cb7806e56931a998d5ffd2ad5662a23f2a52e6f29130f5635a36cd1ce9ad4
+6c6e6ee715046561749c1f3a0ecf5655e2229719ec404488b72a149701f6f93c
+08f20fcde5d5487d3d9487024026e8760b76eefe8d047fcffb85c4e920dd0fbb
+c6a9267b248213ab5ac69fc0d95c8a9bd4ae03f12340c2eaf95c0131bb559308
+31766ffc82e0d937eb9de6878b729163c256abfd8f376ab45e050e4598820dc3
+5b5fbfa3be301d413d3e32818a612dcc7d5b69a17d73cb38a0165e3ea7c69fbc
+[1][17373152176]DroppedFrame(1): host_id=2, time=17372251502, latest_seq=33, interval=16666
+[1][17373152235]DroppedFrame(2): host_id=2, time=17372368164, latest_seq=40, interval=16666
+[1][17373152246]DroppedFrame(3): host_id=2, time=17372484826, latest_seq=47, interval=16666
+[1][17373152255]DroppedFrame(4): host_id=2, time=17372601488, latest_seq=54, interval=16666
+[1][17373152264]DroppedFrame(5): host_id=2, time=17372718150, latest_seq=61, interval=16666
+[1][17373152276]DroppedFrame(6): host_id=2, time=17372834812, latest_seq=68, interval=16666
+[1][17373152289]DroppedFrame(7): host_id=2, time=17372951474, latest_seq=75, interval=16666
+[1][17373152297]DroppedFrame(8): host_id=2, time=17373068136, latest_seq=82, interval=16666
+55f58d22bdcf0363ccc5134913335c73f46131e89768e93b3430ebcd770f50d7
+cfedbc2e649364adf3f32a7889845b9c99205888e38efda9481f61ebcdbacc63
+8ab6b91b370bf2a622d0e98788a8092487e2db29fd2848aea5c5da2069c6dacc
+d13cc2379e7f78c3e7385ce80e115af7dbe0c18ff727e282cff765999cd1959e
+4c48ae6b5e8fd3225c106a638863a772ea99b681b78882235c68d40983ad6f19
+b6bdcd7a6b5e8feaf3caee9208ddad235d17888cd756418c767688e484ac0179
+250a16ae79d3981e17a27b57c15385e71f78669e54d22db6b11f2b08a36957ed
+7c115bddb3cb57f82b84564efb34aa0c3a5edf961a64e73909d2f923e8876567
+1f591bd5a06006430ff26edbca627cf38e0efde35c8c1e7e5a1d87d3aa083d03
+dd29904287cb74d3a7bad80c9a44938d83a7a5ae50a3732a29da939a81c13677
+[1][17373682069]DroppedFrame(3): host_id=1, time=17373646627, latest_seq=443, interval=6060
+[1][17374169304]DroppedFrame(9): host_id=2, time=17373268128, latest_seq=94, interval=16666
+[1][17374169342]DroppedFrame(10): host_id=2, time=17373384790, latest_seq=101, interval=16666
+[1][17374169348]DroppedFrame(11): host_id=2, time=17373501452, latest_seq=108, interval=16666
+[1][17374169355]DroppedFrame(12): host_id=2, time=17373618114, latest_seq=115, interval=16666
+[1][17374169374]DroppedFrame(13): host_id=2, time=17373734776, latest_seq=122, interval=16666
+[1][17374169379]DroppedFrame(14): host_id=2, time=17373851438, latest_seq=129, interval=16666
+[1][17374169385]DroppedFrame(15): host_id=2, time=17373968100, latest_seq=136, interval=16666
+[1][17374169395]DroppedFrame(16): host_id=2, time=17374084762, latest_seq=143, interval=16666
+20:49:46.293 › [1a20874727d][QQ hotUpdate] ------------ app 启动分界线 ------------
+20:49:46.303 › [1a20874727d][QQ hotUpdate] hotUpdateApi checkHasMultipleQQ:  false
+20:49:46.304 › [1a20874727d][QQ hotUpdate] hotUpdateApi clearOldVersions start
+20:49:46.306 › [1a20874727d][QQ hotUpdate] {
+  "baseVersion": "3.2.31-51102",
+  "curVersion": "3.2.34-53644",
+  "prevVersion": "3.2.33-52892",
+  "onErrorVersions": [],
+  "buildId": "51102",
+  "unzipRetryCount": 0,
+  "readyVersion": "",
+  "readyInstaller": "",
+  "retryTimes": 0,
+  "notarized": false
+}
+20:49:46.306 › [1a20874727d][QQ hotUpdate] dnsDefaultOrder:verbatim
+20:49:46.326 › [1a20874727d][QQ hotUpdate] ----- startAutoUpdate curVersion: 3.2.34-53644 -----
+20:49:46.454 › [1a20874727d][QQ hotUpdate] hotUpdateApi clearReadyVersion suc
+20:49:46.455 › [1a20874727d][QQ hotUpdate] hotUpdateApi getUpdateStatus:  false
+20:49:46.462 › [1a20874727d][QQ hotUpdate] hotUpdateApi checkHasMultipleQQ:  false
+20:49:46.497 › [1a20874727d][QQ hotUpdate] hotUpdateApi start check  null  IsOnErrorVersion
+20:49:46.498 › [1a20874727d][QQ hotUpdate] hotUpdateApi checkIsOnErrorVersion result: false
+20:49:46.505 › [1a20874727d][QQ hotUpdate] [startAutoUpdate] 无需更新
+[1][17375184900]DroppedFrame(17): host_id=2, time=17374284754, latest_seq=155, interval=16666
+[1][17375184940]DroppedFrame(18): host_id=2, time=17374401416, latest_seq=162, interval=16666
+[1][17375184952]DroppedFrame(19): host_id=2, time=17374518078, latest_seq=169, interval=16666
+[1][17375184969]DroppedFrame(20): host_id=2, time=17374634740, latest_seq=176, interval=16666
+[1][17375184979]DroppedFrame(21): host_id=2, time=17374751402, latest_seq=183, interval=16666
+[1][17375184988]DroppedFrame(22): host_id=2, time=17374868064, latest_seq=190, interval=16666
+[1][17375184999]DroppedFrame(23): host_id=2, time=17374984726, latest_seq=197, interval=16666
+[1][17375185018]DroppedFrame(24): host_id=2, time=17375101388, latest_seq=204, interval=16666
+2c5634471f33c20d48e8d0fe55707e10cbd60e94931dfd665e17a7461f54d5da
+[BuglyManager.cpp][UploadBugly][107]!!!in UploadBugly.
+[NativeCrashHandler.cpp][getCrashDetailBeanFromRecord][52]!!!! in NativeCrashHandler getCrashDetailBeanFromRecord, open file error!!!,dumpFilePath:/home/mteltn/.config/QQ/crash_files/rqd_record.eup.
+[NativeCrashHandler.cpp][uploadCrashEvent][331]get null crashDetailBean, return!
+9c66b92561e32398389fa45ce5f00fe0bd236370540506e1c4a73ebfa36393ef
+5815cbfb206af7cdf6621dc69dcb55832b9817a6b8cc8910377811515e5ec7fe
+[libprotobuf ERROR ../../third_party/protobuf/src/google/protobuf/wire_format_lite.cc:577] String field 'opentelemetry.proto.trace.v1.Span.Event.name' contains invalid UTF-8 data when serializing a protocol buffer. Use the 'bytes' type if you intend to send raw bytes. 
+[libprotobuf ERROR ../../third_party/protobuf/src/google/protobuf/wire_format_lite.cc:577] String field 'opentelemetry.proto.trace.v1.Span.Event.name' contains invalid UTF-8 data when serializing a protocol buffer. Use the 'bytes' type if you intend to send raw bytes. 
+[706589:706618:1123/205156.823179:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[706589:706618:1123/205156.823254:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[706589:706618:1123/205618.850824:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[706589:706618:1123/205619.085479:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[706589:706618:1123/210102.125096:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[706589:706618:1123/210102.372628:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+88308f33e2eec15ac72130962985a245f07b6523a47bc4b5a50b2450e0dc6bff
+1de8be03af48d39896b364de36f1df2bc919cd95b685edc7c2fd133f0285cb51
+[706589:706618:1123/210632.184687:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[706589:706618:1123/210632.430314:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[706637:706645:1123/210716.559910:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[706637:706645:1123/210716.966723:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[706637:706645:1123/210716.995577:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[706637:706645:1123/210717.892375:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[706637:706645:1123/210718.019262:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[706637:706645:1123/210718.681972:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[706637:706645:1123/210719.644893:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[706637:706645:1123/210719.876838:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[706637:706645:1123/210725.968467:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[706589:706618:1123/211317.794279:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[706589:706618:1123/211318.037981:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[706589:706589:1123/211419.606009:ERROR:ui/gfx/x/atom_cache.cc:236] Add application/vnd.portal.filetransfer to kAtomsToCache
+[706589:706589:1123/211419.606136:ERROR:ui/gfx/x/atom_cache.cc:236] Add application/vnd.portal.files to kAtomsToCache
+9b5ff894edcafadeed5a67a0f8149fde1bcdc7fba6003ae4d4704ce710b60b3c
+0fb1b7eaf6af56eae9e747233ff8bdb5df107b7297fc081551866159cc61051c
+a8fcd1a66d98acbfca9ee4e6a54a7fc621566490f40d33758d6ec19aebd38597
+d03440c846721b2cf8eb0be2ff4ca4a93f4b5280d6fd19ed3c38888381c8f1f9
+[706589:706618:1123/212308.038391:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[706589:706618:1123/212308.289109:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+74eab4f60b936df984deb3951b1128f57d6c33affd493f73202a4c3ad6740980
+0efe8a7eb804808ebbc322121224596ab48dc015e4f0b6327af399053be9db67
+9299809828e568265efd76511560370ba75055d4e8674c0adae911a94d37785b
+1e280a6b80efc73106dd1df5100acf3257ffb0036114f2b39d83f6bbb4bf48ba
+601db52711a7e555be99beadfc48b1a680017df115efbe50b92ae85f139179d9
+01b1ea1c43b796394748d9fd4f06b82388319b811c6ac2e4465da3204426a7ca
+ef99bf0329cda332b5ff10580c39f43445d2820fb08c62e7e685a19099a86a7b
+21:49:46.505 › [1a20874727d][QQ hotUpdate] ----- startAutoUpdate curVersion: 3.2.34-53644 -----
+21:49:46.622 › [1a20874727d][QQ hotUpdate] hotUpdateApi getReadyVersionConfig suc 
+21:49:46.623 › [1a20874727d][QQ hotUpdate] hotUpdateApi getUpdateStatus:  false
+21:49:46.629 › [1a20874727d][QQ hotUpdate] hotUpdateApi checkHasMultipleQQ:  false
+21:49:46.629 › [1a20874727d][QQ hotUpdate] hotUpdateApi start check  3.2.35-54395  IsOnErrorVersion
+21:49:46.630 › [1a20874727d][QQ hotUpdate] hotUpdateApi checkIsOnErrorVersion result: false
+21:49:46.630 › [1a20874727d][QQ hotUpdate] [startAutoUpdate] is fullUpdate: false
+21:49:46.670 › [1a20874727d][QQ hotUpdate] hotUpdateApi checkHasEnoughSpace start /hotUpdate_new/release/linux-x64/3.2.35-54395/c0b82ca2/3.2.35-54395.zip.zip
+21:49:46.758 › [1a20874727d][QQ hotUpdate] hotUpdateApi checkDownloadVersionZipExist is: true  zip: /home/mteltn/.config/QQ/versions/3.2.35-54395.zip
+21:49:46.758 › [1a20874727d][QQ hotUpdate] hotUpdateApi checkDownloadVersionZipExist is: false  zip: /home/mteltn/.config/QQ/versions/3.2.35-54395.zip.zip
+21:49:46.758 › [1a20874727d][QQ hotUpdate] fileSize/requiredDownloadSize/reservedUnzipSize/requiredSize/freeSpace/hasLocalZip is: 184406188 / 0 / 368812376 / 368812376 / 41054294016 / true
+21:49:46.760 › [1a20874727d][QQ hotUpdate] hotUpdateApi getUpdateStatus:  false
+21:49:46.761 › [1a20874727d][QQ hotUpdate] hotUpdateApi getUpdateStatus:  IDLE
+21:49:46.762 › [1a20874727d][QQ hotUpdate] hotUpdateApi start check  3.2.35-54395  IsReadyVersion: false
+21:49:46.763 › [1a20874727d][QQ hotUpdate] hotUpdateApi checkDownloadVersionDirExist is: false  dir: /home/mteltn/.config/QQ/versions/3.2.35-54395
+21:49:47.767 › [1a20874727d][QQ hotUpdate] hotUpdateApi deleteNewVersionDir is: false  dir: /home/mteltn/.config/QQ/versions/3.2.35-54395
+21:49:47.770 › [1a20874727d][QQ hotUpdate] hotUpdateApi start initStatus
+21:49:47.770 › [1a20874727d][QQ hotUpdate] onStatusChanged status:  IDLE
+21:49:47.770 › [1a20874727d][QQ hotUpdate] hotUpdateApi start updateInfo:  {
+  packageUrl: '/hotUpdate_new/release/linux-x64/3.2.35-54395/c0b82ca2/3.2.35-54395.zip.zip',
+  fruitadeUrl: '',
+  patchUrl: '/hotUpdate_new/release/linux-x64/3.2.35-54395/c0b82ca2/3.2.34-53644-3.2.35-54395.patch',
+  newVersion: '3.2.35-54395',
+  curVersion: '3.2.34-53644',
+  newVersionPackageMD5: 'd95dc657b5e2c1fc58636f6a7008fcda',
+  useStreamUnzip: true,
+  tryIpv6first: true
+}
+21:49:47.771 › [1a20874727d][QQ hotUpdate] onUpdateStart updateInfo:  {
+  packageUrl: '/hotUpdate_new/release/linux-x64/3.2.35-54395/c0b82ca2/3.2.35-54395.zip.zip',
+  fruitadeUrl: '',
+  patchUrl: '/hotUpdate_new/release/linux-x64/3.2.35-54395/c0b82ca2/3.2.34-53644-3.2.35-54395.patch',
+  newVersion: '3.2.35-54395',
+  curVersion: '3.2.34-53644',
+  newVersionPackageMD5: 'd95dc657b5e2c1fc58636f6a7008fcda',
+  useStreamUnzip: true,
+  tryIpv6first: true
+}
+21:49:47.772 › [1a20874727d][QQ hotUpdate] onChainStatusChanged chainName: CHECK_NEW_VERSION_PACKAGE  status:  start
+21:49:47.772 › [1a20874727d][QQ hotUpdate] onUpdateDownloaded /home/mteltn/.config/QQ/versions/3.2.35-54395.zip
+21:49:47.774 › [1a20874727d][QQ hotUpdate] hotUpdateApi checkHasMultipleQQ:  false
+21:49:47.774 › [1a20874727d][QQ hotUpdate] hotUpdateApi clearOldVersions start
+21:49:49.483 › [1a20874727d][QQ hotUpdate] onPackageReady packageDirPath:  /home/mteltn/.config/QQ/versions/3.2.35-54395.zip
+21:49:49.483 › [1a20874727d][QQ hotUpdate] onPackageReady setMacAppDownloadAuth res { result: 0 }
+21:49:49.484 › [1a20874727d][QQ hotUpdate] onChainStatusChanged chainName: CHECK_NEW_VERSION_PACKAGE  status:  escaped
+21:49:49.484 › [1a20874727d][QQ hotUpdate] onStatusChanged status:  READY
+80fe6454baa1143c7a901c404c2b604bfba6e422447535232010e237af315125
+84192f06599f83dff9675ea9ee489b1938dce169d415205a14362158fd3f6fa8
+2c9658d3b1d08ae3399bff717a1d8fa924750b60379213ece5ab45f3faec1bea
+151f8bc11357f04459cad1a10cac90e95f4a75c9b02809b59e3f0d97e687c868
+f06d119133869f83833edd4939f4eea4f0464652aa29e002e05e0a2e2af4e635
+67dbe5f7521b24315d3dee48e9928211c24e0768e35867e5e18aa97d3a28d199
+426ff46d8f95b74b0ff8ec9686f5928f0e8010d43b9f52b53c433d506c8823e1
+ac46b029ce95eb542ce4a8461f32115f94422ccf0ac67486889b74fc59b9eef5
+ecac2c708952deadc7682721a20796ab7cea6a6dfb15c106ba3c1ff573ccfb10
+7ed53591bfcdcd71134c12d5dd70ff860049dd0e3de38ef15d4235aae8a38b39
+4e4c6b74c2cc03f04c073d65f6f4e5e3213c29c47290a1cef627535ebdb055b8
+8f623a4a3cd960aed3afadabe55bc47e25d096c521de83fd3563f504ac5a34a5
+7e56956a23557a4f2218ae8cee09f56d60eb156211375d3d49c897abafb5f446
+7a66d3f8e4985dacf52e6190e25a1e87f784f1262a84d0a720f72d90202a3229
+FreeCAD 1.1.2, Libs: 1.1.2R20260723 (Git shallow)
+(C) 2001-2026 FreeCAD contributors
+FreeCAD is free and open-source software licensed under the terms of LGPL2+ license.
+
+No measure handler available for geometry of module: App
+No measure handler available for geometry of module: App
+Part to mesh:
+  Name: Compound, Label: Inlet_Pipe, ShapeType: Compound
+  CharacteristicLengthMax: 10.0
+Exporting mesh refinement data ...
+Matching boundary patches
+Matching mesh refinement regions
+Exporting the part surfaces ...
+Triangulating part Inlet_Pipe, patch patch_0_0
+Triangulating part Inlet_Pipe, patch patch_1_0
+Triangulating part Inlet_Pipe, patch patch_2_0
+Triangulating part Inlet_Pipe, patch patch_3_0
+Populating mesh dictionaries in folder /home/mteltn/Desktop/Code_Projects/Projects-OpenFOAM/3_Secret/Secret/meshCase
+Successfully wrote meshCase to folder /home/mteltn/Desktop/Code_Projects/Projects-OpenFOAM/3_Secret/Secret/meshCase
+Wrote mesh case to /home/mteltn/Desktop/Code_Projects/Projects-OpenFOAM/3_Secret/Secret/meshCase
+Executing: ./Allmesh in /home/mteltn/Desktop/Code_Projects/Projects-OpenFOAM/3_Secret/Secret/meshCase
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  13
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : 13-18870c24d21c
+Exec   : surfaceFeatureEdges -angle 60 constant/triSurface/Compound_Geometry.stl Compound_Geometry.fms
+Date   : Nov 23 2026
+Time   : 22:26:28
+Host   : "mteltn"
+PID    : 713892
+I/O    : uncollated
+Case   : /home/mteltn/Desktop/Code_Projects/Projects-OpenFOAM/3_Secret/Secret/meshCase
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Writing : "Compound_Geometry.fms"
+End
+
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  13
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : 13-18870c24d21c
+Exec   : cartesianMesh
+Date   : Nov 23 2026
+Time   : 22:26:28
+Host   : "mteltn"
+PID    : 713995
+I/O    : uncollated
+Case   : /home/mteltn/Desktop/Code_Projects/Projects-OpenFOAM/3_Secret/Secret/meshCase
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Created 22 surface patches
+Setting root cube size and refinement parameters
+Root box (-3.14931 -2.5599975 -2.56) (1.97069 2.5600025 2.56)
+Requested cell size corresponds to octree level 9
+Requested boundary cell size corresponds to octree level 9
+Refining boundary
+Refining boundary boxes to the given size
+Finished refining boundary boxes
+Performing automatic refinement
+Performing automatic refinement
+Marking inside/outside.
+Number of internal boxes is 12859
+Number of outside boxes is 40699
+Number of data boxes is 23114
+Number of unknown boxes is 0
+Refining boxes near DATA boxes
+Marking inside/outside.
+Number of internal boxes is 59465
+Number of outside boxes is 40699
+Number of data boxes is 23114
+Number of unknown boxes is 0
+Finished refining boxes near DATA boxes
+Extracting polyMesh
+Creating octree vertices
+Octree nodes 92040
+Resizing points!
+Finished creating octree vertices
+Creating polyMesh from octree
+Reordering boundary faces 
+Finished reordering boundary faces
+Finished creating polyMesh
+Mesh has :
+69915 vertices 
+184981 faces
+57768 cells
+Finished extracting polyMesh
+Checking for irregular surface connections
+Checking cells connected to surface vertices
+Found 23354 boundary faces 
+Found 0 problematic vertices
+Finished checking cells connected to surface vertices
+Checking for non-manifold surface edges
+Found 0 non-manifold edges
+Finished checking for non-manifold surface edges
+Checking faces connections to surface vertices
+Found 0 invalid connections
+Finished checking faces connections to surface vertices
+Finished checking for irregular surface connections
+Found 23354 boundary faces 
+Found 2 non-mappable cells
+Removing selected cells from the mesh
+New cells size 57766
+Reordering boundary faces 
+Finished reordering boundary faces
+Removing faces
+Finished removing faces
+Finished removing selected cells from the mesh
+Found 23350 boundary faces 
+Found 0 non-mappable cells
+Checking cell connections
+Finished checking cell connections
+--> FOAM Warning : Mesh has 3 unconnected regions
+Removing selected cells from the mesh
+New cells size 32620
+Reordering boundary faces 
+Finished reordering boundary faces
+Removing faces
+Finished removing faces
+Finished removing selected cells from the mesh
+Checking for irregular surface connections
+Checking cells connected to surface vertices
+Found 14072 boundary faces 
+Found 0 problematic vertices
+Finished checking cells connected to surface vertices
+Checking for non-manifold surface edges
+Found 0 non-manifold edges
+Finished checking for non-manifold surface edges
+Checking faces connections to surface vertices
+Found 0 invalid connections
+Finished checking faces connections to surface vertices
+Finished checking for irregular surface connections
+Found 14072 boundary faces 
+Found 0 non-mappable cells
+Checking cell connections
+Finished checking cell connections
+Found 14072 boundary faces 
+Marked 0 faces for decomposition
+Found 14072 boundary faces 
+Smoothing mesh surface before mapping.
+Found 0 corners at the surface of the volume mesh
+Found 0 edge points at the surface of the volume mesh
+Starting untangling the surface of the volume mesh
+Number of inverted boundary faces is 0
+Finished untangling the surface of the volume mesh
+Found 0 corners at the surface of the volume mesh
+Found 0 edge points at the surface of the volume mesh
+Starting untangling the surface of the volume mesh
+Number of inverted boundary faces is 0
+Finished untangling the surface of the volume mesh
+Found 0 corners at the surface of the volume mesh
+Found 0 edge points at the surface of the volume mesh
+Starting untangling the surface of the volume mesh
+Number of inverted boundary faces is 0
+Finished untangling the surface of the volume mesh
+Finished smoothing mesh surface before mapping.
+Mapping vertices onto surface
+Finished mapping vertices onto surface
+Found 0 corners at the surface of the volume mesh
+Found 0 edge points at the surface of the volume mesh
+Starting untangling the surface of the volume mesh
+Number of inverted boundary faces is 0
+Finished untangling the surface of the volume mesh
+Found 14072 boundary faces 
+Extracting edges
+Starting topological adjustment of patches
+Finished topological adjustment of patches
+Starting geometrical adjustment of patches
+Found 14 corners at the surface of the volume mesh
+Found 1117 edge points at the surface of the volume mesh
+11 edge groups found!
+--> FOAM Warning : 
+    From function void edgeExtractor::extractEdges()
+    in file utilities/surfaceTools/edgeExtraction/edgeExtractor/edgeExtractor.C at line 2118
+    Found 16 points with inverted surface normals. Getting rid of them...
+Starting untangling the surface of the volume mesh
+Number of inverted boundary faces is 16
+Number of inverted boundary faces is 12
+Number of inverted boundary faces is 12
+Number of inverted boundary faces is 12
+Smoothing remaining inverted vertices 
+Number of inverted boundary faces is 0
+Finished untangling the surface of the volume mesh
+No geometrical adjustment was needed
+Found 14072 boundary faces 
+Found 14 corners at the surface of the volume mesh
+Found 1117 edge points at the surface of the volume mesh
+Decomposing 2 internal faces
+Performing patch correction
+Found 14072 boundary faces 
+Found 14 corners at the surface of the volume mesh
+Found 1117 edge points at the surface of the volume mesh
+Finished with patch correction
+Found 14250 boundary faces 
+Removing selected cells from the mesh
+New cells size 32438
+Reordering boundary faces 
+Finished reordering boundary faces
+Removing faces
+Finished removing faces
+Finished removing selected cells from the mesh
+Adding new cells 
+Adding 1282 cells to the mesh
+Finished adding cells to the mesh
+Reordering bnd faces
+Reordering boundary faces 
+Finished reordering boundary faces
+Finding bnd faces
+Found 14250 boundary faces 
+Mapping vertices with respect to surface patches
+Found 14 corners at the surface of the volume mesh
+Found 1117 edge points at the surface of the volume mesh
+11 edge groups found!
+Finished mapping vertices with respect to surface patches
+Found 14250 boundary faces 
+Found 14 corners at the surface of the volume mesh
+Found 1117 edge points at the surface of the volume mesh
+Optimizing edges. Iteration:.....
+Optimizing surface vertices. Iteration:.....
+Starting untangling the surface of the volume mesh
+Number of inverted boundary faces is 0
+Finished untangling the surface of the volume mesh
+Found 14250 boundary faces 
+Found 14 corners at the surface of the volume mesh
+Found 1117 edge points at the surface of the volume mesh
+Found 14 corners at the surface of the volume mesh
+Found 1117 edge points at the surface of the volume mesh
+Starting creating layer cells
+Adding 15354 cells to the mesh
+Finished adding cells to the mesh
+Reordering boundary faces 
+Finished reordering boundary faces
+Finished creating layer cells
+Found 16468 boundary faces 
+Found 14 corners at the surface of the volume mesh
+Found 1151 edge points at the surface of the volume mesh
+Optimizing edges. Iteration:.....
+Optimizing surface vertices. Iteration:.....
+Starting untangling the surface of the volume mesh
+Number of inverted boundary faces is 0
+Finished untangling the surface of the volume mesh
+Found 16468 boundary faces 
+Found 14 corners at the surface of the volume mesh
+Found 1151 edge points at the surface of the volume mesh
+Starting smoothing the mesh
+Starting untangling the mesh
+Iteration 0. Number of bad faces is 0
+Finished untangling the mesh
+Finished smoothing the mesh
+Iteration 0. Number of bad faces is 0
+Starting untangling the mesh
+Iteration 0. Number of bad faces is 0
+Finished untangling the mesh
+Renumbering the mesh
+Finished renumbering the mesh
+Renaming boundary patches
+Finished renaming boundary patches
+ExecutionTime = 5.223853 s
+ClockTime = 1 s
+End
+
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  13
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : 13-18870c24d21c
+Exec   : foamToSurface -scale 1000 -tri surfaceMesh.vtk
+Date   : Nov 23 2026
+Time   : 22:26:29
+Host   : "mteltn"
+PID    : 715939
+I/O    : uncollated
+Case   : /home/mteltn/Desktop/Code_Projects/Projects-OpenFOAM/3_Secret/Secret/meshCase
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+--> FOAM Warning : 
+    From function static Foam::instantList Foam::timeSelector::select0(Foam::Time&, const Foam::argList&)
+    in file db/Time/timeSelector.C at line 269
+    No time specified or available, selecting 'constant'
+Create polyMesh for time = constant
+
+
+Time [0] = constant
+writing "surfaceMesh.vtk" triangulated with scaling 1000
+
+
+End
+
+  Finished loading mesh.
+Part to mesh:
+  Name: Compound, Label: Inlet_Pipe, ShapeType: Compound
+  CharacteristicLengthMax: 10.0
+Exporting mesh refinement data ...
+Matching boundary patches
+Matching mesh refinement regions
+Exporting the part surfaces ...
+Triangulating part Inlet_Pipe, patch patch_0_0
+Triangulating part Inlet_Pipe, patch patch_1_0
+Triangulating part Inlet_Pipe, patch patch_2_0
+Triangulating part Inlet_Pipe, patch patch_3_0
+Populating mesh dictionaries in folder /home/mteltn/Desktop/Code_Projects/Projects-OpenFOAM/3_Secret/Secret/meshCase
+Successfully wrote meshCase to folder /home/mteltn/Desktop/Code_Projects/Projects-OpenFOAM/3_Secret/Secret/meshCase
+Wrote mesh case to /home/mteltn/Desktop/Code_Projects/Projects-OpenFOAM/3_Secret/Secret/meshCase
+Executing: ./Allmesh in /home/mteltn/Desktop/Code_Projects/Projects-OpenFOAM/3_Secret/Secret/meshCase
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  13
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : 13-18870c24d21c
+Exec   : surfaceFeatureEdges -angle 60 constant/triSurface/Compound_Geometry.stl Compound_Geometry.fms
+Date   : Nov 23 2026
+Time   : 22:28:51
+Host   : "mteltn"
+PID    : 716912
+I/O    : uncollated
+Case   : /home/mteltn/Desktop/Code_Projects/Projects-OpenFOAM/3_Secret/Secret/meshCase
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Writing : "Compound_Geometry.fms"
+End
+
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  13
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : 13-18870c24d21c
+Exec   : cartesianMesh
+Date   : Nov 23 2026
+Time   : 22:28:51
+Host   : "mteltn"
+PID    : 717015
+I/O    : uncollated
+Case   : /home/mteltn/Desktop/Code_Projects/Projects-OpenFOAM/3_Secret/Secret/meshCase
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Created 22 surface patches
+Setting root cube size and refinement parameters
+Root box (-3.14931 -2.5599975 -2.56) (1.97069 2.5600025 2.56)
+Requested cell size corresponds to octree level 9
+Requested boundary cell size corresponds to octree level 9
+Refining boundary
+Refining boundary boxes to the given size
+Finished refining boundary boxes
+Performing automatic refinement
+Performing automatic refinement
+Marking inside/outside.
+Number of internal boxes is 12859
+Number of outside boxes is 40699
+Number of data boxes is 23114
+Number of unknown boxes is 0
+Refining boxes near DATA boxes
+Marking inside/outside.
+Number of internal boxes is 59465
+Number of outside boxes is 40699
+Number of data boxes is 23114
+Number of unknown boxes is 0
+Finished refining boxes near DATA boxes
+Extracting polyMesh
+Creating octree vertices
+Octree nodes 92040
+Resizing points!
+Finished creating octree vertices
+Creating polyMesh from octree
+Reordering boundary faces 
+Finished reordering boundary faces
+Finished creating polyMesh
+Mesh has :
+69915 vertices 
+184981 faces
+57768 cells
+Finished extracting polyMesh
+Checking for irregular surface connections
+Checking cells connected to surface vertices
+Found 23354 boundary faces 
+Found 0 problematic vertices
+Finished checking cells connected to surface vertices
+Checking for non-manifold surface edges
+Found 0 non-manifold edges
+Finished checking for non-manifold surface edges
+Checking faces connections to surface vertices
+Found 0 invalid connections
+Finished checking faces connections to surface vertices
+Finished checking for irregular surface connections
+Found 23354 boundary faces 
+Found 2 non-mappable cells
+Removing selected cells from the mesh
+New cells size 57766
+Reordering boundary faces 
+Finished reordering boundary faces
+Removing faces
+Finished removing faces
+Finished removing selected cells from the mesh
+Found 23350 boundary faces 
+Found 0 non-mappable cells
+Checking cell connections
+Finished checking cell connections
+--> FOAM Warning : Mesh has 3 unconnected regions
+Removing selected cells from the mesh
+New cells size 32620
+Reordering boundary faces 
+Finished reordering boundary faces
+Removing faces
+Finished removing faces
+Finished removing selected cells from the mesh
+Checking for irregular surface connections
+Checking cells connected to surface vertices
+Found 14072 boundary faces 
+Found 0 problematic vertices
+Finished checking cells connected to surface vertices
+Checking for non-manifold surface edges
+Found 0 non-manifold edges
+Finished checking for non-manifold surface edges
+Checking faces connections to surface vertices
+Found 0 invalid connections
+Finished checking faces connections to surface vertices
+Finished checking for irregular surface connections
+Found 14072 boundary faces 
+Found 0 non-mappable cells
+Checking cell connections
+Finished checking cell connections
+Found 14072 boundary faces 
+Marked 0 faces for decomposition
+Found 14072 boundary faces 
+Smoothing mesh surface before mapping.
+Found 0 corners at the surface of the volume mesh
+Found 0 edge points at the surface of the volume mesh
+Starting untangling the surface of the volume mesh
+Number of inverted boundary faces is 0
+Finished untangling the surface of the volume mesh
+Found 0 corners at the surface of the volume mesh
+Found 0 edge points at the surface of the volume mesh
+Starting untangling the surface of the volume mesh
+Number of inverted boundary faces is 0
+Finished untangling the surface of the volume mesh
+Found 0 corners at the surface of the volume mesh
+Found 0 edge points at the surface of the volume mesh
+Starting untangling the surface of the volume mesh
+Number of inverted boundary faces is 0
+Finished untangling the surface of the volume mesh
+Finished smoothing mesh surface before mapping.
+Mapping vertices onto surface
+Finished mapping vertices onto surface
+Found 0 corners at the surface of the volume mesh
+Found 0 edge points at the surface of the volume mesh
+Starting untangling the surface of the volume mesh
+Number of inverted boundary faces is 0
+Finished untangling the surface of the volume mesh
+Found 14072 boundary faces 
+Extracting edges
+Starting topological adjustment of patches
+Finished topological adjustment of patches
+Starting geometrical adjustment of patches
+Found 14 corners at the surface of the volume mesh
+Found 1117 edge points at the surface of the volume mesh
+11 edge groups found!
+--> FOAM Warning : 
+    From function void edgeExtractor::extractEdges()
+    in file utilities/surfaceTools/edgeExtraction/edgeExtractor/edgeExtractor.C at line 2118
+    Found 16 points with inverted surface normals. Getting rid of them...
+Starting untangling the surface of the volume mesh
+Number of inverted boundary faces is 16
+Number of inverted boundary faces is 12
+Number of inverted boundary faces is 12
+Number of inverted boundary faces is 12
+Smoothing remaining inverted vertices 
+Number of inverted boundary faces is 0
+Finished untangling the surface of the volume mesh
+No geometrical adjustment was needed
+Found 14072 boundary faces 
+Found 14 corners at the surface of the volume mesh
+Found 1117 edge points at the surface of the volume mesh
+Decomposing 2 internal faces
+Performing patch correction
+Found 14072 boundary faces 
+Found 14 corners at the surface of the volume mesh
+Found 1117 edge points at the surface of the volume mesh
+Finished with patch correction
+Found 14250 boundary faces 
+Removing selected cells from the mesh
+New cells size 32438
+Reordering boundary faces 
+Finished reordering boundary faces
+Removing faces
+Finished removing faces
+Finished removing selected cells from the mesh
+Adding new cells 
+Adding 1282 cells to the mesh
+Finished adding cells to the mesh
+Reordering bnd faces
+Reordering boundary faces 
+Finished reordering boundary faces
+Finding bnd faces
+Found 14250 boundary faces 
+Mapping vertices with respect to surface patches
+Found 14 corners at the surface of the volume mesh
+Found 1117 edge points at the surface of the volume mesh
+11 edge groups found!
+Finished mapping vertices with respect to surface patches
+Found 14250 boundary faces 
+Found 14 corners at the surface of the volume mesh
+Found 1117 edge points at the surface of the volume mesh
+Optimizing edges. Iteration:.....
+Optimizing surface vertices. Iteration:.....
+Starting untangling the surface of the volume mesh
+Number of inverted boundary faces is 0
+Finished untangling the surface of the volume mesh
+Found 14250 boundary faces 
+Found 14 corners at the surface of the volume mesh
+Found 1117 edge points at the surface of the volume mesh
+Found 14 corners at the surface of the volume mesh
+Found 1117 edge points at the surface of the volume mesh
+Starting creating layer cells
+Adding 15354 cells to the mesh
+Finished adding cells to the mesh
+Reordering boundary faces 
+Finished reordering boundary faces
+Finished creating layer cells
+Found 16468 boundary faces 
+Found 14 corners at the surface of the volume mesh
+Found 1151 edge points at the surface of the volume mesh
+Optimizing edges. Iteration:.....
+Optimizing surface vertices. Iteration:.....
+Starting untangling the surface of the volume mesh
+Number of inverted boundary faces is 0
+Finished untangling the surface of the volume mesh
+Found 16468 boundary faces 
+Found 14 corners at the surface of the volume mesh
+Found 1151 edge points at the surface of the volume mesh
+Starting smoothing the mesh
+Starting untangling the mesh
+Iteration 0. Number of bad faces is 0
+Finished untangling the mesh
+Finished smoothing the mesh
+Iteration 0. Number of bad faces is 0
+Starting untangling the mesh
+Iteration 0. Number of bad faces is 0
+Finished untangling the mesh
+Renumbering the mesh
+Finished renumbering the mesh
+Renaming boundary patches
+Finished renaming boundary patches
+ExecutionTime = 5.290612 s
+ClockTime = 1 s
+End
+
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  13
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : 13-18870c24d21c
+Exec   : foamToSurface -scale 1000 -tri surfaceMesh.vtk
+Date   : Nov 23 2026
+Time   : 22:28:52
+Host   : "mteltn"
+PID    : 718959
+I/O    : uncollated
+Case   : /home/mteltn/Desktop/Code_Projects/Projects-OpenFOAM/3_Secret/Secret/meshCase
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+--> FOAM Warning : 
+    From function static Foam::instantList Foam::timeSelector::select0(Foam::Time&, const Foam::argList&)
+    in file db/Time/timeSelector.C at line 269
+    No time specified or available, selecting 'constant'
+Create polyMesh for time = constant
+
+
+Time [0] = constant
+writing "surfaceMesh.vtk" triangulated with scaling 1000
+
+
+End
+
+  Finished loading mesh.
+Part to mesh:
+  Name: Compound, Label: Inlet_Pipe, ShapeType: Compound
+  CharacteristicLengthMax: 10.0
+Exporting mesh refinement data ...
+Matching boundary patches
+Matching mesh refinement regions
+Exporting the part surfaces ..a8e0d6d62adbe6878ed69fc5c9f9abb1018ba5d0bbac2c03c39f49204ce795cc
+.
+Triangulating part Inlet_Pipe, patch patch_0_0
+Triangulating part Inlet_Pipe, patch patch_1_0
+Triangulating part Inlet_Pipe, patch patch_2_0
+Triangulating part Inlet_Pipe, patch patch_3_0
+Populating mesh dictionaries in folder /home/mteltn/Desktop/Code_Projects/Projects-OpenFOAM/3_Secret/Secret/meshCase
+Successfully wrote meshCase to folder /home/mteltn/Desktop/Code_Projects/Projects-OpenFOAM/3_Secret/Secret/meshCase
+Wrote mesh case to /home/mteltn/Desktop/Code_Projects/Projects-OpenFOAM/3_Secret/Secret/meshCase
+Executing: ./Allmesh in /home/mteltn/Desktop/Code_Projects/Projects-OpenFOAM/3_Secret/Secret/meshCase
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  13
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : 13-18870c24d21c
+Exec   : surfaceFeatureEdges -angle 60 constant/triSurface/Compound_Geometry.stl Compound_Geometry.fms
+Date   : Nov 23 2026
+Time   : 22:29:48
+Host   : "mteltn"
+PID    : 719926
+I/O    : uncollated
+Case   : /home/mteltn/Desktop/Code_Projects/Projects-OpenFOAM/3_Secret/Secret/meshCase
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Writing : "Compound_Geometry.fms"
+End
+
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  13
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : 13-18870c24d21c
+Exec   : cartesianMesh
+Date   : Nov 23 2026
+Time   : 22:29:48
+Host   : "mteltn"
+PID    : 720029
+I/O    : uncollated
+Case   : /home/mteltn/Desktop/Code_Projects/Projects-OpenFOAM/3_Secret/Secret/meshCase
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Created 22 surface patches
+Setting root cube size and refinement parameters
+Root box (-3.14931 -2.5599975 -2.56) (1.97069 2.5600025 2.56)
+Requested cell size corresponds to octree level 9
+Requested boundary cell size corresponds to octree level 9
+Refining boundary
+Refining boundary boxes to the given size
+Finished refining boundary boxes
+Performing automatic refinement
+Performing automatic refinement
+Marking inside/outside.
+Number of internal boxes is 12859
+Number of outside boxes is 40699
+Number of data boxes is 23114
+Number of unknown boxes is 0
+Refining boxes near DATA boxes
+Marking inside/outside.
+Number of internal boxes is 59465
+Number of outside boxes is 40699
+Number of data boxes is 23114
+Number of unknown boxes is 0
+Finished refining boxes near DATA boxes
+Extracting polyMesh
+Creating octree vertices
+Octree nodes 92040
+Resizing points!
+Finished creating octree vertices
+Creating polyMesh from octree
+Reordering boundary faces 
+Finished reordering boundary faces
+Finished creating polyMesh
+Mesh has :
+69915 vertices 
+184981 faces
+57768 cells
+Finished extracting polyMesh
+Checking for irregular surface connections
+Checking cells connected to surface vertices
+Found 23354 boundary faces 
+Found 0 problematic vertices
+Finished checking cells connected to surface vertices
+Checking for non-manifold surface edges
+Found 0 non-manifold edges
+Finished checking for non-manifold surface edges
+Checking faces connections to surface vertices
+Found 0 invalid connections
+Finished checking faces connections to surface vertices
+Finished checking for irregular surface connections
+Found 23354 boundary faces 
+Found 2 non-mappable cells
+Removing selected cells from the mesh
+New cells size 57766
+Reordering boundary faces 
+Finished reordering boundary faces
+Removing faces
+Finished removing faces
+Finished removing selected cells from the mesh
+Found 23350 boundary faces 
+Found 0 non-mappable cells
+Checking cell connections
+Finished checking cell connections
+--> FOAM Warning : Mesh has 3 unconnected regions
+Removing selected cells from the mesh
+New cells size 32620
+Reordering boundary faces 
+Finished reordering boundary faces
+Removing faces
+Finished removing faces
+Finished removing selected cells from the mesh
+Checking for irregular surface connections
+Checking cells connected to surface vertices
+Found 14072 boundary faces 
+Found 0 problematic vertices
+Finished checking cells connected to surface vertices
+Checking for non-manifold surface edges
+Found 0 non-manifold edges
+Finished checking for non-manifold surface edges
+Checking faces connections to surface vertices
+Found 0 invalid connections
+Finished checking faces connections to surface vertices
+Finished checking for irregular surface connections
+Found 14072 boundary faces 
+Found 0 non-mappable cells
+Checking cell connections
+Finished checking cell connections
+Found 14072 boundary faces 
+Marked 0 faces for decomposition
+Found 14072 boundary faces 
+Smoothing mesh surface before mapping.
+Found 0 corners at the surface of the volume mesh
+Found 0 edge points at the surface of the volume mesh
+Starting untangling the surface of the volume mesh
+Number of inverted boundary faces is 0
+Finished untangling the surface of the volume mesh
+Found 0 corners at the surface of the volume mesh
+Found 0 edge points at the surface of the volume mesh
+Starting untangling the surface of the volume mesh
+Number of inverted boundary faces is 0
+Finished untangling the surface of the volume mesh
+Found 0 corners at the surface of the volume mesh
+Found 0 edge points at the surface of the volume mesh
+Starting untangling the surface of the volume mesh
+Number of inverted boundary faces is 0
+Finished untangling the surface of the volume mesh
+Finished smoothing mesh surface before mapping.
+Mapping vertices onto surface
+Finished mapping vertices onto surface
+Found 0 corners at the surface of the volume mesh
+Found 0 edge points at the surface of the volume mesh
+Starting untangling the surface of the volume mesh
+Number of inverted boundary faces is 0
+Finished untangling the surface of the volume mesh
+Found 14072 boundary faces 
+Extracting edges
+Starting topological adjustment of patches
+Finished topological adjustment of patches
+Starting geometrical adjustment of patches
+Found 14 corners at the surface of the volume mesh
+Found 1117 edge points at the surface of the volume mesh
+11 edge groups found!
+--> FOAM Warning : 
+    From function void edgeExtractor::extractEdges()
+    in file utilities/surfaceTools/edgeExtraction/edgeExtractor/edgeExtractor.C at line 2118
+    Found 16 points with inverted surface normals. Getting rid of them...
+Starting untangling the surface of the volume mesh
+Number of inverted boundary faces is 16
+Number of inverted boundary faces is 12
+Number of inverted boundary faces is 12
+Number of inverted boundary faces is 12
+Smoothing remaining inverted vertices 
+Number of inverted boundary faces is 0
+Finished untangling the surface of the volume mesh
+No geometrical adjustment was needed
+Found 14072 boundary faces 
+Found 14 corners at the surface of the volume mesh
+Found 1117 edge points at the surface of the volume mesh
+Decomposing 2 internal faces
+Performing patch correction
+Found 14072 boundary faces 
+Found 14 corners at the surface of the volume mesh
+Found 1117 edge points at the surface of the volume mesh
+Finished with patch correction
+Found 14250 boundary faces 
+Removing selected cells from the mesh
+New cells size 32438
+Reordering boundary faces 
+Finished reordering boundary faces
+Removing faces
+Finished remo[I] <MMKV_IO.cpp:516::writeActualSize> [nt_mmkv_united_config_no_login_v3] increase sequence to 153, crc 2411903944, actualSize 16074
+[I] <MMKV.cpp:1178::sync> MMKV::sync, SyncFlag = 1
+ving faces
+Finished removing selected cells from the mesh
+Adding new cells 
+Adding 1282 cells to the mesh
+Finished adding cells to the mesh
+Reordering bnd faces
+Reordering boundary faces 
+Finished reordering boundary faces
+Finding bnd faces
+Found 14250 boundary faces 
+Mapping vertices with respect to surface patches
+Found 14 corners at the surface of the volume mesh
+Found 1117 edge points at the surface of the volume mesh
+11 edge groups found!
+Finished mapping vertices with respect to surface patches
+Found 14250 boundary faces 
+Found 14 corners at the surface of the volume mesh
+Found 1117 edge points at the surface of the volume mesh
+Optimizing edges. Iteration:.....
+Optimizing surface vertices. Iteration:.....
+Starting untangling the surface of the volume mesh
+Number of inverted boundary faces is 0
+Finished untangling the surface of the volume mesh
+Found 14250 boundary faces 
+Found 14 corners at the surface of the volume mesh
+Found 1117 edge points at the surface of the volume mesh
+Found 14 corners at the surface of the volume mesh
+Found 1117 edge points at the surface of the volume mesh
+Starting creating layer cells
+Adding 15354 cells to the mesh
+Finished adding cells to the mesh
+Reordering boundary faces 
+Finished reordering boundary faces
+Finished creating layer cells
+Found 16468 boundary faces 
+Found 14 corners at the surface of the volume mesh
+Found 1151 edge points at the surface of the volume mesh
+Optimizing edges. Iteration:.....
+Optimizing surface vertices. Iteration:.....
+Starting untangling the surface of the volume mesh
+Number of inverted boundary faces is 0
+Finished untangling the surface of the volume mesh
+Found 16468 boundary faces 
+Found 14 corners at the surface of the volume mesh
+Found 1151 edge points at the surface of the volume mesh
+Starting smoothing the mesh
+Starting untangling the mesh
+Iteration 0. Number of bad faces is 0
+Finished untangling the mesh
+Finished smoothing the mesh
+Iteration 0. Number of bad faces is 0
+Starting untangling the mesh
+Iteration 0. Number of bad faces is 0
+Finished untangling the mesh
+Renumbering the mesh
+Finished renumbering the mesh
+Renaming boundary patches
+Finished renaming boundary patches
+ExecutionTime = 5.348691 s
+ClockTime = 0 s
+End
+
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  13
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : 13-18870c24d21c
+Exec   : foamToSurface -scale 1000 -tri surfaceMesh.vtk
+Date   : Nov 23 2026
+Time   : 22:29:49
+Host   : "mteltn"
+PID    : 721972
+I/O    : uncollated
+Case   : /home/mteltn/Desktop/Code_Projects/Projects-OpenFOAM/3_Secret/Secret/meshCase
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+--> FOAM Warning : 
+    From function static Foam::instantList Foam::timeSelector::select0(Foam::Time&, const Foam::argList&)
+    in file db/Time/timeSelector.C at line 269
+    No time specified or available, selecting 'constant'
+Create polyMesh for time = constant
+
+
+Time [0] = constant
+writing "surfaceMesh.vtk" triangulated with scaling 1000
+
+
+End
+
+  Finished loading mesh.
+Part to mesh:
+  Name: Compound, Label: Inlet_Pipe, ShapeType: Compound
+  CharacteristicLengthMax: 10.0
+Exporting mesh refinement data ...
+Matching boundary patches
+Matching mesh refinement regions
+Exporting the part surfaces ...
+Triangulating part Inlet_Pipe, patch patch_0_0
+Triangulating part Inlet_Pipe, patch patch_1_0
+Triangulating part Inlet_Pipe, patch patch_2_0
+Triangulating part Inlet_Pipe, patch patch_3_0
+Populating mesh dictionaries in folder /home/mteltn/Desktop/Code_Projects/Projects-OpenFOAM/3_Secret/Secret/meshCase
+Successfully wrote meshCase to folder /home/mteltn/Desktop/Code_Projects/Projects-OpenFOAM/3_Secret/Secret/meshCase
+Wrote mesh case to /home/mteltn/Desktop/Code_Projects/Projects-OpenFOAM/3_Secret/Secret/meshCase
+Executing: ./Allmesh in /home/mteltn/Desktop/Code_Projects/Projects-OpenFOAM/3_Secret/Secret/meshCase
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  13
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : 13-18870c24d21c
+Exec   : surfaceFeatureEdges -angle 60 constant/triSurface/Compound_Geometry.stl Compound_Geometry.fms
+Date   : Nov 23 2026
+Time   : 22:31:02
+Host   : "mteltn"
+PID    : 722943
+I/O    : uncollated
+Case   : /home/mteltn/Desktop/Code_Projects/Projects-OpenFOAM/3_Secret/Secret/meshCase
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Writing : "Compound_Geometry.fms"
+End
+
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  13
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : 13-18870c24d21c
+Exec   : cartesianMesh
+Date   : Nov 23 2026
+Time   : 22:31:02
+Host   : "mteltn"
+PID    : 723046
+I/O    : uncollated
+Case   : /home/mteltn/Desktop/Code_Projects/Projects-OpenFOAM/3_Secret/Secret/meshCase
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Created 22 surface patches
+Setting root cube size and refinement parameters
+Root box (-3.14931 -2.5599975 -2.56) (1.97069 2.5600025 2.56)
+Requested cell size corresponds to octree level 9
+Requested boundary cell size corresponds to octree level 9
+Refining boundary
+Refining boundary boxes to the given size
+Finished refining boundary boxes
+Performing automatic refinement
+Performing automatic refinement
+Marking inside/outside.
+Number of internal boxes is 12859
+Number of outside boxes is 40699
+Number of data boxes is 23114
+Number of unknown boxes is 0
+Refining boxes near DATA boxes
+Marking inside/outside.
+Number of internal boxes is 59465
+Number of outside boxes is 40699
+Number of data boxes is 23114
+Number of unknown boxes is 0
+Finished refining boxes near DATA boxes
+Extracting polyMesh
+Creating octree vertices
+Octree nodes 92040
+Resizing points!
+Finished creating octree vertices
+Creating polyMesh from octree
+Reordering boundary faces 
+Finished reordering boundary faces
+Finished creating polyMesh
+Mesh has :
+69915 vertices 
+184981 faces
+57768 cells
+Finished extracting polyMesh
+Checking for irregular surface connections
+Checking cells connected to surface vertices
+Found 23354 boundary faces 
+Found 0 problematic vertices
+Finished checking cells connected to surface vertices
+Checking for non-manifold surface edges
+Found 0 non-manifold edges
+Finished checking for non-manifold surface edges
+Checking faces connections to surface vertices
+Found 0 invalid connections
+Finished checking faces connections to surface vertices
+Finished checking for irregular surface connections
+Found 23354 boundary faces 
+Found 2 non-mappable cells
+Removing selected cells from the mesh
+New cells size 57766
+Reordering boundary faces 
+Finished reordering boundary faces
+Removing faces
+Finished removing faces
+Finished removing selected cells from the mesh
+Found 23350 boundary faces 
+Found 0 non-mappable cells
+Checking cell connections
+Finished checking cell connections
+--> FOAM Warning : Mesh has 3 unconnected regions
+Removing selected cells from the mesh
+New cells size 32620
+Reordering boundary faces 
+Finished reordering boundary faces
+Removing faces
+Finished removing faces
+Finished removing selected cells from the mesh
+Checking for irregular surface connections
+Checking cells connected to surface vertices
+Found 14072 boundary faces 
+Found 0 problematic vertices
+Finished checking cells connected to surface vertices
+Checking for non-manifold surface edges
+Found 0 non-manifold edges
+Finished checking for non-manifold surface edges
+Checking faces connections to surface vertices
+Found 0 invalid connections
+Finished checking faces connections to surface vertices
+Finished checking for irregular surface connections
+Found 14072 boundary faces 
+Found 0 non-mappable cells
+Checking cell connections
+Finished checking cell connections
+Found 14072 boundary faces 
+Marked 0 faces for decomposition
+Found 14072 boundary faces 
+Smoothing mesh surface before mapping.
+Found 0 corners at the surface of the volume mesh
+Found 0 edge points at the surface of the volume mesh
+Starting untangling the surface of the volume mesh
+Number of inverted boundary faces is 0
+Finished untangling the surface of the volume mesh
+Found 0 corners at the surface of the volume mesh
+Found 0 edge points at the surface of the volume mesh
+Starting untangling the surface of the volume mesh
+Number of inverted boundary faces is 0
+Finished untangling the surface of the volume mesh
+Found 0 corners at the surface of the volume mesh
+Found 0 edge points at the surface of the volume mesh
+Starting untangling the surface of the volume mesh
+Number of inverted boundary faces is 0
+Finished untangling the surface of the volume mesh
+Finished smoothing mesh surface before mapping.
+Mapping vertices onto surface
+Finished mapping vertices onto surface
+Found 0 corners at the surface of the volume mesh
+Found 0 edge points at the surface of the volume mesh
+Starting untangling the surface of the volume mesh
+Number of inverted boundary faces is 0
+Finished untangling the surface of the volume mesh
+Found 14072 boundary faces 
+Extracting edges
+Starting topological adjustment of patches
+Finished topological adjustment of patches
+Starting geometrical adjustment of patches
+Found 14 corners at the surface of the volume mesh
+Found 1117 edge points at the surface of the volume mesh
+11 edge groups found!
+--> FOAM Warning : 
+    From function void edgeExtractor::extractEdges()
+    in file utilities/surfaceTools/edgeExtraction/edgeExtractor/edgeExtractor.C at line 2118
+    Found 16 points with inverted surface normals. Getting rid of them...
+Starting untangling the surface of the volume mesh
+Number of inverted boundary faces is 16
+Number of inverted boundary faces is 12
+Number of inverted boundary faces is 12
+Number of inverted boundary faces is 12
+Smoothing remaining inverted vertices 
+Number of inverted boundary faces is 0
+Finished untangling the surface of the volume mesh
+No geometrical adjustment was needed
+Found 14072 boundary faces 
+Found 14 corners at the surface of the volume mesh
+Found 1117 edge points at the surface of the volume mesh
+Decomposing 2 internal faces
+Performing patch correction
+Found 14072 boundary faces 
+Found 14 corners at the surface of the volume mesh
+Found 1117 edge points at the surface of the volume mesh
+Finished with patch correction
+Found 14250 boundary faces 
+Removing selected cells from the mesh
+New cells size 32438
+Reordering boundary faces 
+Finished reordering boundary faces
+Removing faces
+Finished removing faces
+Finished removing selected cells from the mesh
+Adding new cells 
+Adding 1282 cells to the mesh
+Finished adding cells to the mesh
+Reordering bnd faces
+Reordering boundary faces 
+Finished reordering boundary faces
+Finding bnd faces
+Found 14250 boundary faces 
+Mapping vertices with respect to surface patches
+Found 14 corners at the surface of the volume mesh
+Found 1117 edge points at the surface of the volume mesh
+11 edge groups found!
+Finished mapping vertices with respect to surface patches
+Found 14250 boundary faces 
+Found 14 corners at the surface of the volume mesh
+Found 1117 edge points at the surface of the volume mesh
+Optimizing edges. Iteration:.....
+Optimizing surface vertices. Iteration:.....
+Starting untangling the surface of the volume mesh
+Number of inverted boundary faces is 0
+Finished untangling the surface of the volume mesh
+Found 14250 boundary faces 
+Found 14 corners at the surface of the volume mesh
+Found 1117 edge points at the surface of the volume mesh
+Found 14 corners at the surface of the volume mesh
+Found 1117 edge points at the surface of the volume mesh
+Starting creating layer cells
+Adding 15354 cells to the mesh
+Finished adding cells to the mesh
+Reordering boundary faces 
+Finished reordering boundary faces
+Finished creating layer cells
+Found 16468 boundary faces 
+Found 14 corners at the surface of the volume mesh
+Found 1151 edge points at the surface of the volume mesh
+Optimizing edges. Iteration:.....
+Optimizing surface vertices. Iteration:.....
+Starting untangling the surface of the volume mesh
+Number of inverted boundary faces is 0
+Finished untangling the surface of the volume mesh
+Found 16468 boundary faces 
+Found 14 corners at the surface of the volume mesh
+Found 1151 edge points at the surface of the volume mesh
+Starting smoothing the mesh
+Starting untangling the mesh
+Iteration 0. Number of bad faces is 0
+Finished untangling the mesh
+Finished smoothing the mesh
+Iteration 0. Number of bad faces is 0
+Starting untangling the mesh
+Iteration 0. Number of bad faces is 0
+Finished untangling the mesh
+Renumbering the mesh
+Finished renumbering the mesh
+Renaming boundary patches
+Finished renaming boundary patches
+ExecutionTime = 5.428039 s
+ClockTime = 0 s
+End
+
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  13
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : 13-18870c24d21c
+Exec   : foamToSurface -scale 1000 -tri surfaceMesh.vtk
+Date   : Nov 23 2026
+Time   : 22:31:02
+Host   : "mteltn"
+PID    : 724989
+I/O    : uncollated
+Case   : /home/mteltn/Desktop/Code_Projects/Projects-OpenFOAM/3_Secret/Secret/meshCase
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+--> FOAM Warning : 
+    From function static Foam::instantList Foam::timeSelector::select0(Foam::Time&, const Foam::argList&)
+    in file db/Time/timeSelector.C at line 269
+    No time specified or available, selecting 'constant'
+Create polyMesh for time = constant
+
+
+Time [0] = constant
+writing "surfaceMesh.vtk" triangulated with scaling 1000
+
+
+End
+
+Part to mesh:
+  Name: Fusion, Label: Fusion, ShapeType: Compound
+  CharacteristicLengthMax: 10.0
+Exporting mesh refinement data ...
+Matching boundary patches
+Matching mesh refinement regions
+Exporting the part surfaces ...
+Triangulating part Fusion, patch patch_0_0
+Triangulating part Fusion, patch patch_1_0
+Triangulating part Fusion, patch patch_2_0
+Triangulating part Fusion, patch patch_3_0
+Populating mesh dictionaries in folder /home/mteltn/Desktop/Code_Projects/Projects-OpenFOAM/3_Secret/Secret/meshCase
+Successfully wrote meshCase to folder /home/mteltn/Desktop/Code_Projects/Projects-OpenFOAM/3_Secret/Secret/meshCase
+Wrote mesh case to /home/mteltn/Desktop/Code_Projects/Projects-OpenFOAM/3_Secret/Secret/meshCase
+Executing: ./Allmesh in /home/mteltn/Desktop/Code_Projects/Projects-OpenFOAM/3_Secret/Secret/meshCase
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  13
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : 13-18870c24d21c
+Exec   : surfaceFeatureEdges -angle 60 constant/triSurface/Fusion_Geometry.stl Fusion_Geometry.fms
+Date   : Nov 23 2026
+Time   : 22:35:01
+Host   : "mteltn"
+PID    : 726087
+I/O    : uncollated
+Case   : /home/mteltn/Desktop/Code_Projects/Projects-OpenFOAM/3_Secret/Secret/meshCase
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Writing : "Fusion_Geometry.fms"
+End
+
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  13
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : 13-18870c24d21c
+Exec   : cartesianMesh
+Date   : Nov 23 2026
+Time   : 22:35:01
+Host   : "mteltn"
+PID    : 726190
+I/O    : uncollated
+Case   : /home/mteltn/Desktop/Code_Projects/Projects-OpenFOAM/3_Secret/Secret/meshCase
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Created 6 surface patches
+Setting root cube size and refinement parameters
+Root box (-3.14931 -2.5599975 -2.56) (1.97069 2.5600025 2.56)
+Requested cell size corresponds to octree level 9
+Requested boundary cell size corresponds to octree level 9
+Refining boundary
+Refining boundary boxes to the given size
+Finished refining boundary boxes
+Performing automatic refinement
+Performing automatic refinement
+Marking inside/outside.
+Number of internal boxes is 12377
+Number of outside boxes is 40699
+Number of data boxes is 22420
+Number of unknown boxes is 0
+Refining boxes near DATA boxes
+Marking inside/outside.
+Number of internal boxes is 60159
+Number of outside boxes is 40699
+Number of data boxes is 22420
+Number of unknown boxes is 0
+Finished refining boxes near DATA boxes
+Extracting polyMesh
+Creating octree vertices
+Octree nodes 92040
+Resizing points!
+Finished creating octree vertices
+Creating polyMesh from octree
+Reordering boundary faces 
+Finished reordering boundary faces
+Finished creating polyMesh
+Mesh has :
+69915 vertices 
+186435 faces
+58440 cells
+Finished extracting polyMesh
+Checking for irregular surface connections
+Checking cells connected to surface vertices
+Found 22230 boundary faces 
+Found 0 problematic vertices
+Finished checking cells connected to surface vertices
+Checking for non-manifold surface edges
+Found 0 non-manifold edges
+Finished checking for non-manifold surface edges
+Checking faces connections to surface vertices
+Found 0 invalid connections
+Finished checking faces connections to surface vertices
+Finished checking for irregular surface connections
+Found 22230 boundary faces 
+Found 2 non-mappable cells
+Removing selected cells from the mesh
+New cells size 58438
+Reordering boundary faces 
+Finished reordering boundary faces
+Removing faces
+Finished removing faces
+Finished removing selected cells from the mesh
+Found 22226 boundary faces 
+Found 0 non-mappable cells
+Checking cell connections
+Finished checking cell connections
+Checking for irregular surface connections
+Checking cells connected to surface vertices
+Found 22226 boundary faces 
+Found 0 problematic vertices
+Finished checking cells connected to surface vertices
+Checking for non-manifold surface edges
+Found 0 non-manifold edges
+Finished checking for non-manifold surface edges
+Checking faces connections to surface vertices
+Found 0 invalid connections
+Finished checking faces connections to surface vertices
+Finished checking for irregular surface connections
+Found 22226 boundary faces 
+Found 0 non-mappable cells
+Checking cell connections
+Finished checking cell connections
+Found 22226 boundary faces 
+Marked 0 faces for decomposition
+Found 22226 boundary faces 
+Smoothing mesh surface before mapping.
+Found 0 corners at the surface of the volume mesh
+Found 0 edge points at the surface of the volume mesh
+Starting untangling the surface of the volume mesh
+Number of inverted boundary faces is 0
+Finished untangling the surface of the volume mesh
+Found 0 corners at the surface of the volume mesh
+Found 0 edge points at the surface of the volume mesh
+Starting untangling the surface of the volume mesh
+Number of inverted boundary faces is 0
+Finished untangling the surface of the volume mesh
+Found 0 corners at the surface of the volume mesh
+Found 0 edge points at the surface of the volume mesh
+Starting untangling the surface of the volume mesh
+Number of inverted boundary faces is 0
+Finished untangling the surface of the volume mesh
+Finished smoothing mesh surface before mapping.
+Mapping vertices onto surface
+Finished mapping vertices onto surface
+Found 0 corners at the surface of the volume mesh
+Found 0 edge points at the surface of the volume mesh
+Starting untangling the surface of the volume mesh
+Number of inverted boundary faces is 0
+Finished untangling the surface of the volume mesh
+Found 22226 boundary faces 
+Extracting edges
+Starting topological adjustment of patches
+Finished topological adjustment of patches
+Starting geometrical adjustment of patches
+Found 8 corners at the surface of the volume mesh
+Found 1029 edge points at the surface of the volume mesh
+10 edge groups found!
+--> FOAM Warning : 
+    From function void edgeExtractor::extractEdges()
+    in file utilities/surfaceTools/edgeExtraction/edgeExtractor/edgeExtractor.C at line 2118
+    Found 11 points with inverted surface normals. Getting rid of them...
+Starting untangling the surface of the volume mesh
+Number of inverted boundary faces is 11
+Number of inverted boundary faces is 9
+Number of inverted boundary faces is 9
+Number of inverted boundary faces is 9
+Smoothing remaining inverted vertices 
+Number of inverted boundary faces is 0
+Finished untangling the surface of the volume mesh
+No geometrical adjustment was needed
+Found 22226 boundary faces 
+Found 8 corners at the surface of the volume mesh
+Found 1029 edge points at the surface of the volume mesh
+Performing patch correction
+Found 8 corners at the surface of the volume mesh
+Found 1029 edge points at the surface of the volume mesh
+Finished with patch correction
+Found 22420 boundary faces 
+Removing selected cells from the mesh
+New cells size 58246
+Reordering boundary faces 
+Finished reordering boundary faces
+Removing faces
+Finished removing faces
+Finished removing selected cells from the mesh
+Adding new cells 
+Adding 1346 cells to the mesh
+Finished adding cells to the mesh
+Reordering bnd faces
+Reordering boundary faces 
+Finished reordering boundary faces
+Finding bnd faces
+Found 22420 boundary faces 
+Mapping vertices with respect to surface patches
+Found 8 corners at the surface of the volume mesh
+Found 1029 edge points at the surface of the volume mesh
+10 edge groups found!
+Finished mapping vertices with respect to surface patches
+Found 22420 boundary faces 
+Found 8 corners at the surface of the volume mesh
+Found 1029 edge points at the surface of the volume mesh
+Optimizing edges. Iteration:.....
+Optimizing surface vertices. Iteration:.....
+Starting untangling the surface of the volume mesh
+Number of inverted boundary faces is 0
+Finished untangling the surface of the volume mesh
+Found 22420 boundary faces 
+Found 8 corners at the surface of the volume mesh
+Found 1029 edge points at the surface of the volume mesh
+Found 8 corners at the surface of the volume mesh
+Found 1029 edge points at the surface of the volume mesh
+Starting creating layer cells
+Adding 22628 cells to the mesh
+Finished adding cells to the mesh
+Reordering boundary faces 
+Finished reordering boundary faces
+Finished creating layer cells
+Found 22838 boundary faces 
+Found 8 corners at the surface of the volume mesh
+Found 1040 edge points at the surface of the volume mesh
+Optimizing edges. Iteration:.....
+Optimizing surface vertices. Iteration:.....
+Starting untangling the surface of the volume mesh
+Number of inverted boundary faces is 0
+Finished untangling the surface of the volume mesh
+Found 22838 boundary faces 
+Found 8 corners at the surface of the volume mesh
+Found 1040 edge points at the surface of the volume mesh
+Starting smoothing the mesh
+Starting untangling the mesh
+Iteration 0. Number of bad faces is 0
+Finished untangling the mesh
+Finished smoothing the mesh
+Iteration 0. Number of bad faces is 0
+Starting untangling the mesh
+Iteration 0. Number of bad faces is 0
+Finished untangling the mesh
+Renumbering the mesh
+Finished renumbering the mesh
+Renaming boundary patches
+Finished renaming boundary patches
+ExecutionTime = 7.194 s
+ClockTime = 1 s
+End
+
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  13
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : 13-18870c24d21c
+Exec   : foamToSurface -scale 1000 -tri surfaceMesh.vtk
+Date   : Nov 23 2026
+Time   : 22:35:02
+Host   : "mteltn"
+PID    : 728013
+I/O    : uncollated
+Case   : /home/mteltn/Desktop/Code_Projects/Projects-OpenFOAM/3_Secret/Secret/meshCase
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+--> FOAM Warning : 
+    From function static Foam::instantList Foam::timeSelector::select0(Foam::Time&, const Foam::argList&)
+    in file db/Time/timeSelector.C at line 269
+    No time specified or available, selecting 'constant'
+Create polyMesh for time = constant
+
+
+Time [0] = constant
+writing "surfaceMesh.vtk" triangulated with scaling 1000
+
+
+End
+
+  Finished loading mesh.
+Container stopped.
+22:36:41.439 › [1a20874727d][QQ hotUpdate] setLauncherCounts suc 0
+[I] <MMKV.cpp:344::close> close [nt_mmkv_flash_transfer]
+[I] <MMKV.cpp:315::clearMemoryCache> clearMemoryCache [nt_mmkv_flash_transfer]
+[I] <MemoryFile.cpp:104::close> closing fd[0xe1], /home/mteltn/.config/QQ/nt_qq_aac647bb4b56dc716833c25ad142d505/nt_data/mmkv/nt_mmkv_flash_transfer
+[I] <MemoryFile.cpp:104::close> closing fd[0xe2], /home/mteltn/.config/QQ/nt_qq_aac647bb4b56dc716833c25ad142d505/nt_data/mmkv/nt_mmkv_flash_transfer.crc
+[I] <MMKV.cpp:157::~MMKV> destruct [nt_mmkv_flash_transfer]
+22:36:41.469 › [1a20874727d][QQ hotUpdate] setLauncherCounts suc -1
+Opening in existing browser session.
+[1:1:0100/000000.515888:ERROR:content/zygote/zygote_main_linux.cc:197] Failed sending zygote boot message: Broken pipe (32)
+[357990:357990:0100/000000.518087:ERROR:content/zygote/zygote_linux.cc:662] write: Broken pipe (32)
+Created TensorFlow Lite XNNPACK delegate for CPU.
+[8064:8071:1125/103739.134514:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[8064:8071:1125/103739.225587:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[8064:8071:1125/103743.196165:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[8064:8071:1125/103801.051327:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[8013:8042:1125/110911.277752:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:474] ConnectionHandler failed with net error: -2
+[8064:8071:1125/124348.042046:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[8064:8071:1125/124348.085581:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[8064:8071:1125/124348.086278:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[8064:8071:1125/124348.174885:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[8064:8071:1125/124353.834504:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[8064:8071:1125/124404.071769:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[8064:8071:1125/124935.768022:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[8064:8071:1125/124935.819111:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[8064:8071:1125/124957.618789:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[8064:8071:1125/124957.673359:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[8064:8071:1125/125207.277172:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[8064:8071:1125/125207.372403:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[8064:8071:1125/125436.430356:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[8064:8071:1125/125437.884233:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[8064:8071:1125/125437.945552:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[8064:8071:1125/125646.071817:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[8013:8013:1125/125647.174987:ERROR:ui/gfx/x/atom_cache.cc:236] Add application/vnd.portal.filetransfer to kAtomsToCache
+[8013:8013:1125/125647.175060:ERROR:ui/gfx/x/atom_cache.cc:236] Add application/vnd.portal.files to kAtomsToCache
+[8064:8071:1125/125647.657263:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[8064:8071:1125/125903.864498:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[8064:8071:1125/125904.052925:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[8064:8071:1125/125916.948252:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[8064:8071:1125/130518.185571:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[8064:8071:1125/130519.295925:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[8064:8071:1125/130519.614473:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[483560:483560:1125/130521.311011:ERROR:printing/backend/print_backend_cups.cc:199] CUPS: Error getting default printer: No destinations added.
+[8013:8013:1125/130521.311379:ERROR:components/device_event_log/device_event_log_impl.cc:211] [13:05:21.311] Printer: local_printer_handler_default.cc:286 Failure getting default printer via service, result: kFailed
+[8064:8071:1125/130532.198092:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[8064:8071:1125/130532.260948:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[8064:8071:1125/130532.976224:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[8064:8071:1125/130533.064497:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[8064:8071:1125/130533.265195:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[8064:8071:1125/130533.307265:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[8013:8013:1125/130533.396143:ERROR:chrome/browser/ui/webui/ntp/new_tab_ui.cc:54] Requested load of chrome://newtab/ for incorrect profile type.
+[8064:8071:1125/130534.368577:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[8064:8071:1125/130535.084899:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[8064:8071:1125/130536.773539:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[8064:8071:1125/130536.820294:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[8064:8071:1125/130739.852101:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[8064:8071:1125/130739.903450:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[8064:8071:1125/130740.892464:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[490518:490518:1125/130751.824023:ERROR:printing/backend/print_backend_cups.cc:199] CUPS: Error getting default printer: No destinations added.
+[8013:8013:1125/130751.824216:ERROR:components/device_event_log/device_event_log_impl.cc:211] [13:07:51.824] Printer: local_printer_handler_default.cc:286 Failure getting default printer via service, result: kFailed
+[8064:8071:1125/130759.735421:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[8013:8013:1125/133245.654335:ERROR:components/signin/internal/identity_manager/account_info_fetcher_gaia.cc:65] OnGetTokenFailure: Connection failed (-7).
+Created TensorFlow Lite XNNPACK delegate for CPU.
+Created TensorFlow Lite XNNPACK delegate for CPU.
+[8208:8215:1126/094406.440487:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[8208:8215:1126/094406.470287:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[8208:8215:1126/095238.954687:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202

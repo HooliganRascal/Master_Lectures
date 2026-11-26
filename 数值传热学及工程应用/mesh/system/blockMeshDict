@@ -1,0 +1,62 @@
+FoamFile
+{
+    format      ascii;
+    class       dictionary;
+    location    "system";
+    object      blockMeshDict;
+}
+
+scale 0.001;    // milimeter
+
+ro  200;        
+th  1;          
+nx  100;         
+ny  100;         
+
+vertices
+(
+    // back (z = -th/2)
+    (-$ro   0      #eval{-0.5*$th})   // 0
+    (0      0      #eval{-0.5*$th})   // 1
+    (0      $ro    #eval{-0.5*$th})   // 2
+    (-$ro   $ro    #eval{-0.5*$th})   // 3
+
+    // front (z = +th/2)
+    (-$ro   0      #eval{0.5*$th})    // 4
+    (0      0      #eval{0.5*$th})    // 5
+    (0      $ro    #eval{0.5*$th})    // 6
+    (-$ro   $ro    #eval{0.5*$th})    // 7
+);
+
+blocks
+(
+    hex
+    (0 1 2 3 4 5 6 7)
+    ($nx $ny 1)              // change here
+    simpleGrading (1 1 1)
+);
+
+boundary
+(
+    walls
+    {
+        type wall;
+        faces
+        (
+            (0 1 5 4)   // y = 0 的半径边（x 轴负半轴）
+            (1 2 6 5)   // x = 0 的半径边（y 轴正半轴）
+            (0 3 7 4)   // x = -ro 外边（阶梯裁剪后整块被删掉）
+            (3 2 6 7)   // y = +ro 外边（阶梯裁剪后整块被删掉）
+        );
+    }
+
+    frontAndBack
+    {
+        type empty;     
+        faces
+        (
+            (0 3 2 1)
+            (4 5 6 7)
+        );
+    }
+);

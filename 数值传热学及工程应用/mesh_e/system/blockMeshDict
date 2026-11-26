@@ -1,0 +1,68 @@
+FoamFile
+{
+	format		ascii;
+	class		dictionary;
+	location	"system";
+	object		blockMeshDict;
+}
+
+scale 0.001;	// milimeter
+
+l	100;
+w   100;
+th	1;
+
+vertices
+(
+	// back
+	(0	#eval{0.5*$w}	#eval{-0.5*$th})
+	($l	#eval{0.5*$w}	#eval{-0.5*$th})
+	($l	#eval{-0.5*$w}	#eval{-0.5*$th})
+	(0	#eval{-0.5*$w}	#eval{-0.5*$th})
+
+	// front
+	(0	#eval{0.5*$w}	#eval{0.5*$th})
+	($l	#eval{0.5*$w}	#eval{0.5*$th})
+	($l	#eval{-0.5*$w}	#eval{0.5*$th})
+	(0	#eval{-0.5*$w}	#eval{0.5*$th})
+
+);
+
+aGrading
+(
+	(0.5 0.5 4.3175)
+	(0.5 0.5 0.2316)
+);
+
+blocks
+(
+	hex
+	(3 2 1 0 7 6 5 4)
+	(20 20 1) 
+	simpleGrading ($aGrading $aGrading 1)
+);
+
+boundary
+(
+    walls
+    {
+        type wall;
+        faces
+        (
+            (0 4 7 3)
+            (1 5 6 2)
+            (3 2 6 7)
+            (0 4 5 1)
+        );
+    }
+
+    frontAndBack
+    {
+        type empty;
+        faces
+        (
+            (0 1 2 3)
+            (4 5 6 7)
+        );
+    }
+);

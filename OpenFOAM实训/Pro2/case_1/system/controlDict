@@ -1,0 +1,25 @@
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    object      controlDict;
+}
+
+application     rhoCentralFoam;
+
+startFrom       startTime;
+startTime       0;
+stopAt          endTime;
+endTime         0.02;
+deltaT          1e-7;
+
+adjustTimeStep  yes;
+maxCo           0.4;
+maxDeltaT       1e-5;
+
+writeControl    adjustableRunTime;
+writeInterval   0.002;
+writeFormat     ascii;
+writePrecision  12;
+timePrecision   10;

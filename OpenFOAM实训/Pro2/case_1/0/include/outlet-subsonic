@@ -1,0 +1,7 @@
+initialPressure 6136.333991;
+
+outletPressure
+{
+    type            fixedValue;
+    value           uniform $initialPressure;
+}

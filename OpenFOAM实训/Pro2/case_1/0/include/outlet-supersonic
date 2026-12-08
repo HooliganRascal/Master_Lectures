@@ -1,0 +1,7 @@
+initialPressure 1103.161167;
+
+outletPressure
+{
+    // A fully supersonic exit extrapolates the pressure from inside the nozzle.
+    type            zeroGradient;
+}

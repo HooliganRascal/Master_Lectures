@@ -1,0 +1,37 @@
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    object      thermophysicalProperties;
+}
+
+thermoType
+{
+    type            hePsiThermo;
+    mixture         pureMixture;
+    transport       const;
+    thermo          hConst;
+    equationOfState perfectGas;
+    specie          specie;
+    energy          sensibleInternalEnergy;
+}
+
+mixture
+{
+    specie
+    {
+        molWeight   28.96546;
+    }
+    thermodynamics
+    {
+        Cp          1004.666218;
+        Hf          0;
+    }
+    transport
+    {
+        // With zero viscosity this transport model also gives zero conductivity.
+        mu          0;
+        Pr          1;
+    }
+}

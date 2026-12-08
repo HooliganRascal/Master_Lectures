@@ -1,0 +1,356 @@
+% !TEX program = xelatex
+\documentclass[a4paper,zihao=5,fontset=none]{ctexart}
+
+\usepackage[a4paper,left=29mm,right=29mm,top=26mm,bottom=22mm,footskip=13mm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Termes}
+\usepackage{unicode-math}
+\setmathfont{TeX Gyre Termes Math}
+
+\setCJKmainfont{Noto Serif CJK SC}[BoldFont={Noto Serif CJK SC Bold}, BoldFeatures={FakeBold=0}]
+\setCJKsansfont{Noto Sans CJK SC}[BoldFont={Noto Sans CJK SC Bold}]
+
+\linespread{2.30}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\raggedbottom
+
+\setlength{\abovedisplayskip}{9pt plus 2pt minus 2pt}
+\setlength{\belowdisplayskip}{9pt plus 2pt minus 2pt}
+\setlength{\abovedisplayshortskip}{6pt}
+\setlength{\belowdisplayshortskip}{6pt}
+\setlength{\jot}{3pt}
+
+% ---------- helpers ----------
+\newcommand{\sechead}[1]{\par\addvspace{7pt}\noindent\hspace*{0.65em}#1\par\addvspace{3pt}}
+\newcommand{\qitem}[1]{\par\addvspace{5pt}\parindent=1.75em\hangindent=1.75em\hangafter=1\relax #1\par}
+\newcommand{\sitem}[1]{\par\addvspace{4pt}\parindent=2.6em\hangindent=2.6em\hangafter=1\relax #1\par}
+\newcommand{\subq}[1]{\par\addvspace{5pt}\parindent=3.6em\hangindent=3.6em\hangafter=1\relax #1\par}
+\newcommand{\ansq}[1]{\par\addvspace{3pt}\noindent\hspace*{1.75em}#1\par}
+\newcommand{\blank}[1][2.6cm]{\rule[-1.6pt]{#1}{0.45pt}}
+\newcommand{\cond}{\operatorname{cond}}
+\newcommand{\sd}{\displaystyle}
+
+% option rows: #1..  cells of given width
+\newcommand{\optrow}[2][0.235\textwidth]{%
+  \par\addvspace{4pt}\noindent\hspace*{1.75em}%
+  \makebox[#1][l]{(A)}#2\par}
+\newcommand{\optA}[1]{(A)\ #1}
+\newcommand{\optB}[1]{(B)\ #1}
+\newcommand{\optC}[1]{(C)\ #1}
+\newcommand{\optD}[1]{(D)\ #1}
+
+\newcommand{\optline}[4]{%
+  \par\addvspace{3pt}\noindent\hspace*{1.75em}%
+  \makebox[#1][l]{\optA{#2}}\makebox[#1][l]{\optB{#3}}\optC{#4}\par}
+\makeatletter
+\newlength{\optw}
+\setlength{\optw}{0.24\textwidth}
+\makeatother
+
+% two options per line, left-aligned cells
+\newcommand{\optpair}[4]{%
+  \par\addvspace{3pt}\noindent
+  \makebox[0.47\textwidth][l]{\hspace*{1.75em}\optA{#1}}%
+  \makebox[0.47\textwidth][l]{\optB{#2}}\par
+  \addvspace{2pt}\noindent
+  \makebox[0.47\textwidth][l]{\hspace*{1.75em}\optC{#3}}%
+  \makebox[0.47\textwidth][l]{\optD{#4}}\par}
+
+% four short options on one line
+\newcommand{\optquad}[4]{%
+  \par\addvspace{4pt}\noindent\hspace*{1.75em}%
+  \makebox[0.22\textwidth][l]{\optA{#1}}%
+  \makebox[0.22\textwidth][l]{\optB{#2}}%
+  \makebox[0.22\textwidth][l]{\optC{#3}}%
+  \makebox[0.22\textwidth][l]{\optD{#4}}\par}
+
+\pagestyle{plain}
+
+\begin{document}
+\setcounter{page}{170}
+
+% ================= PAGE 170 =================
+\begin{center}
+{\zihao{3}\bfseries 工科硕士研究生课程考试试题及参考答案}\par
+\vspace{4pt}
+{\zihao{-4}（2025 年 12 月）}
+\end{center}
+
+\sechead{1.~单选题（每题 3 分，共 15 分）}
+
+\qitem{（1）下列关于数值算法的叙述中，正确的是（\hspace{2em}）。}
+\qitem{（A）当求解非线性方程的牛顿迭代法收敛时，至少是二阶收敛。}
+\qitem{（B）求解线性代数方程组时，若 Jacobi 迭代矩阵的列范数满足 $\|B_J\|_1<1$，则与 Jacobi 迭代相对应的 Gauss-Seidel 迭代方法一定收敛。}
+\qitem{（C）在显式 Runge-Kutta 方法构造中，二级二阶 Runge-Kutta 方法计算格式具有唯一性。}
+\qitem{（D）求解一阶常微分方程初值问题的梯形公式对任意步长 $h$ 都是稳定的，所以在利用梯形公式计算初值问题时 $h$ 可以任意取。}
+
+\qitem{（2）已知某插值问题的 3 个插值条件 $f(-1)=-1$，$f(0)=1$，$f(2)=-6$，则下列选项中，（\hspace{2em}）不是该插值问题的 Lagrange 插值基函数。}
+\par\addvspace{4pt}\noindent
+\makebox[0.30\textwidth][l]{\hspace*{1.75em}（A）$\sd\frac{1}{3}x(x-2)$}%
+\makebox[0.34\textwidth][l]{（B）$\sd-\frac{1}{2}(x+1)(x-2)$}\par
+\addvspace{3pt}\noindent
+\makebox[0.30\textwidth][l]{\hspace*{1.75em}（C）$\sd\frac{1}{3!}x(x+1)$}%
+\makebox[0.34\textwidth][l]{（D）$\sd\frac{1}{3}(x+1)(x-2)$}\par
+
+\qitem{（3）若用来计算 $\sqrt{a}(a>0)$ 的迭代格式 $x_{k+1}=\sd\frac{x_k(x_k^2+3a)}{3x_k^2+a}$，~$k=0,1,2,\cdots$ 收敛，则其收敛阶为（\hspace{2em}）阶。}
+\par\addvspace{4pt}\noindent\hspace*{1.75em}%
+\makebox[0.20\textwidth][l]{（A）~1}%
+\makebox[0.20\textwidth][l]{（B）~2}%
+\makebox[0.20\textwidth][l]{（C）~3}%
+\makebox[0.20\textwidth][l]{（D）~4}\par
+
+\qitem{（4）设有 Doolittle 分解
+$\begin{pmatrix} 2&1&2\\ 4&5&4\\ 6&3&5 \end{pmatrix}=
+\begin{pmatrix} 1&0&0\\ 2&a&0\\ 3&0&1 \end{pmatrix}
+\begin{pmatrix} 2&1&2\\ 0&b&0\\ 0&0&-1 \end{pmatrix}$，则其中参数 $a,b$ 的值为（\hspace{2em}）。}
+\par\addvspace{4pt}\noindent
+\makebox[0.47\textwidth][l]{\hspace*{1.75em}（A）~$a=3,b=1$}%
+\makebox[0.47\textwidth][l]{（B）~$a=1,b=4$}\par
+\addvspace{3pt}\noindent
+\makebox[0.47\textwidth][l]{\hspace*{1.75em}（C）~$a=-3,b=-1$}%
+\makebox[0.47\textwidth][l]{（D）~$a=1,b=3$}\par
+
+\newpage
+% ================= PAGE 171 =================
+\qitem{（5）已知 $f(x)$ 在 3 个点处的函数值，以及 0 点处的一阶导数值 $f'(0)=c$ 进行插值，得到 3 次插值多项式 $p_3(x)$。则关于 $p_3(c)$ 和 $f(c)$ 的大小比较，结论正确的是（\hspace{2em}）。}
+\par\addvspace{4pt}\noindent\hspace*{1.10em}%
+\makebox[0.275\textwidth][l]{（A）~$p_3(c)>f(c)$}%
+\makebox[0.275\textwidth][l]{（B）~$p_3(c)=f(c)$}%
+\makebox[0.255\textwidth][l]{（C）~$p_3(c)<f(c)$}%
+（D）~不能确定\par
+
+\sechead{2.~填空题（每空 3 分，共 30 分）}
+
+\qitem{（1）若近似数 $x^*=-1.250$ 为有效数，则其相对误差限为 \blank。（结果保留 4 位小数）}
+\qitem{（2）参数 $a=$ \blank[2.2cm] 时，积分 $\sd\int_{-1}^{1}\left(x^4+5x^3+2x^2-1-ax\right)^2dx$ 取值达到最小。}
+\qitem{（3）在选取合适的参数下，求积公式 $\sd\int_{-h}^{h}f(x)dx\approx Af(-h)+Bf(x_1)$ 的代数精确度最高可以达到 \blank 阶。}
+\qitem{（4）取步长 $h=0.2$，利用 Euler 预测校正格式计算初值问题 $y'=xy+y^2,y(0)=1$，则 $y(0.2)\approx$ \blank。（结果保留 3 位小数）}
+\qitem{（5）近似数 $x^*=3.141$ 相对于真值 $x=\pi$ 具有 \blank[2.2cm] 位有效数字。}
+\qitem{（6）设有求解初值问题 $y'=f(x,y),y(x_0)=y_0$ 的如下格式
+\[
+y_{n+1}=y_{n-2}+\frac{h}{4}\left(3f_{n+1}+\alpha f_{n-1}\right)
+\]
+（节点等距分布，且 $x_{n+1}-x_n=h$），则 $\alpha=$ \blank[2.2cm] 时，该格式的局部截断误差阶数最高。}
+\qitem{（7）利用 5 个求积节点（包含两个积分端点）的复化 Simpson 公式求解定积分 $\sd\int_{1}^{5}\frac{1}{x}dx$ 的近似值，计算结果约为 \blank。（结果保留 3 位小数）}
+\qitem{（8）实矩阵 $\mathbf{A}$ 具有正交分解 $\mathbf{A}=\mathbf{Q}\mathbf{R}$，其中为 $\mathbf{Q}$ 正交矩阵，$\mathbf{R}$ 为上三角矩阵。当 $\mathbf{R}$ 的对角元全为正时，该分解是唯一的。该说法 \blank[2.4cm]；（填“正确”或“错误”）}
+
+\newpage
+% ================= PAGE 172 =================
+\qitem{（9）已知高斯型求积公式 $\sd\int_{-1}^{1}f(x)dx\approx f\left(-\frac{\sqrt{3}}{3}\right)+f\left(\frac{\sqrt{3}}{3}\right)$，若利用该求积公式构造计算
+$\sd\int_{0}^{2}f(x)dx$ 的高斯型求积公式，则其高斯点分别为 $1-\sd\frac{\sqrt{3}}{3}$ 和 \blank。}
+\qitem{（10）取初始向量 $\begin{pmatrix}1\\3\end{pmatrix}$，利用乘幂法求解矩阵
+$\begin{pmatrix}4&-2\\1&1\end{pmatrix}$ 的特征值，当迭代次数趋于无穷时，得到的特征值为 \blank。}
+
+\sechead{3.~（10 分）对于方程求根问题 $f(x)=e^x+x-2=0$，完成如下任务：}
+\subq{（1）利用二分法对初始隔根区间 $[0,0.8]$ 对分一次，得到新的隔根区间；}
+\subq{（2）利用局部收敛定理验证 $x_{k+1}=\ln(2-x_k)$，~$k=0,1,2,\cdots$ 在新隔根区间的收敛性；}
+\subq{（3）取初值 $x_0=0.4$，用 $x_{k+1}=\ln(2-x_k)$ 迭代计算根的近似值，要求 $|x_k-x_{k-1}|\le 0.05$。}
+\par\addvspace{5pt}\noindent\hspace*{5.3em}（结果保留 4 位小数）\par
+
+\sechead{4.~（10 分）利用 Givens 变换或者 Householder 变换把向量 $\mathbf{x}=(0,0,2,0)^T$ 变为与 $\mathbf{e}_1=(1,0,0,0)^T$ 平行的向量。}
+
+\sechead{5.~（10 分）对试验数据}
+\begin{center}
+\vspace{-4pt}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{c|cccc}
+\hline
+$x$ & 0 & 1 & 2 & 3 \\
+\hline
+$f(x)$ & 1 & 2 & 4 & 5 \\
+\hline
+\end{tabular}
+\end{center}
+\vspace{-6pt}
+\par\addvspace{4pt}\noindent 构造形如 $y=a+bx$ 的拟合曲线，求参数 $a$、$b$ 的值。（计算结果用分数表示）\par
+
+\sechead{6.~（10 分）利用待定系数法或者重节点差商法，在区间 $[0,2]$ 上构造一个具有一阶连续导数的分段 2 次多项式 $H(x)$，使其满足如下插值条件}
+\[
+H(0)=0,\quad H(1)=2,\quad H'(1)=1,\quad H(2)=5
+\]
+
+\newpage
+% ================= PAGE 173 =================
+\sechead{7.~（15 分）记 $\mathbf{A}(\lambda)=\begin{pmatrix}2\lambda&\lambda\\1&1\end{pmatrix}(\lambda\ne 0)$，}
+\subq{（1）求矩阵 $\mathbf{A}(\lambda)$ 在 $\|\cdot\|_\infty$（行范数）意义下的条件数 $\cond(\mathbf{A}(\lambda))_\infty$；（5 分）}
+\par\addvspace{6pt}\noindent\hspace*{4.2em}提示：$\cond(\mathbf{A}(\lambda))_\infty=\|\mathbf{A}(\lambda)\|_\infty\left\|[\mathbf{A}(\lambda)]^{-1}\right\|_\infty$。\par
+\subq{（2）当 $\lambda$ 取何值时，$\cond(\mathbf{A}(\lambda))_\infty$ 最小。（5 分）}
+\subq{（3）令 $\lambda=1$，按分量形式写出线性方程组 $\mathbf{A}(\lambda)\begin{pmatrix}x_1\\x_2\end{pmatrix}=\begin{pmatrix}6\\9\end{pmatrix}$ 的 Jacobi 迭代格式以及与 Jacobi 迭代相对应的 Gauss-Seidel 迭代格式。（5 分）}
+
+\newpage
+% ================= PAGE 174 =================
+\begin{center}
+{\zihao{4}\bfseries 参考答案}
+\end{center}
+
+\sechead{1.~单选题（每题 3 分，共 15 分）}
+\ansq{\makebox[0.19\textwidth][l]{（1）B}\makebox[0.19\textwidth][l]{（2）D}\makebox[0.19\textwidth][l]{（3）C}\makebox[0.19\textwidth][l]{（4）D}（5）B}
+
+\sechead{2.~填空题（每空 3 分，共 30 分）}
+\ansq{\makebox[0.245\textwidth][l]{（1）~0.0004}\makebox[0.245\textwidth][l]{（2）~3}\makebox[0.245\textwidth][l]{（3）~2}（4）~1.268}
+\ansq{\makebox[0.245\textwidth][l]{（5）~3}\makebox[0.245\textwidth][l]{（6）~9}\makebox[0.245\textwidth][l]{（7）~1.622}（8）~错误}
+\ansq{\makebox[0.245\textwidth][l]{（9）~$1+\sd\frac{\sqrt{3}}{3}$}（10）~3}
+
+\sechead{3.~解：（1）由于 $f(0)=1-2=-1<0$，~$f(0.8)=e^{0.8}+0.8-2\approx 1.0255>0$，}
+\[
+f(0.4)=e^{0.4}+0.4-2\approx-0.1082<0\ \text{，则新的隔根区间为}\ [0.4,0.8]\text{。}
+\]
+\par\addvspace{6pt}\noindent\hspace*{1.75em}（2）易知 $\varphi(x)=\ln(2-x)$，$\varphi'(x)=\sd\frac{1}{x-2}$，\par
+\par\addvspace{4pt}\noindent 则迭代函数在区间 $[0.4,0.8]$ 的一阶导数存在；且\par
+\[
+|\varphi'(x)|=\left|\frac{1}{x-2}\right|\le\frac{1}{1.2}\approx 0.83333<1\ \text{，因此迭代法收敛。}
+\]
+\par\addvspace{6pt}\noindent\hspace*{1.75em}（3）迭代 2 次即可满足题目所给精度。$x_1=0.4700$，$x_2=0.4253$，此时\par
+\[
+|x_2-x_1|=0.0447<0.05\text{。}
+\]
+
+\sechead{4.~解：利用 Householder 变换}
+\[
+\sigma= \mathit{sign}(x_1)\|\mathbf{x}\|_2=2
+\]
+\[
+\mathbf{u}=\mathbf{x}+\sigma\mathbf{e}_1=(0,0,2,0)^T+2(1,0,0,0)^T=(2,0,2,0)^T
+\]
+\[
+\beta=\frac{1}{2}\|\mathbf{u}\|_2^2=\sigma(\sigma+x_1)=4
+\]
+
+\newpage
+% ================= PAGE 175 =================
+\[
+\mathbf{H}=\mathbf{I}-\beta^{-1}\mathbf{u}\mathbf{u}^T=
+\begin{pmatrix}
+0&0&-1&0\\
+0&1&0&0\\
+-1&0&0&0\\
+0&0&0&1
+\end{pmatrix}
+\]
+\[
+\mathbf{H}\mathbf{x}=
+\begin{pmatrix}
+0&0&-1&0\\
+0&1&0&0\\
+-1&0&0&0\\
+0&0&0&1
+\end{pmatrix}
+\begin{pmatrix}0\\0\\2\\0\end{pmatrix}
+=-2\mathbf{e}_1
+\]
+\par\addvspace{8pt}\noindent\hspace*{1.75em}或者用 Givens 变换，$\cos\theta=0,\sin\theta=1$\par
+\[
+R_{13}=
+\begin{pmatrix}
+0&0&1&0\\
+0&1&0&0\\
+-1&0&0&0\\
+0&0&0&1
+\end{pmatrix},\qquad
+\begin{pmatrix}
+0&0&1&0\\
+0&1&0&0\\
+-1&0&0&0\\
+0&0&0&1
+\end{pmatrix}
+\begin{pmatrix}0\\0\\2\\0\end{pmatrix}=
+\begin{pmatrix}2\\0\\0\\0\end{pmatrix}
+\]
+
+\sechead{5.~解：根据数据写出矛盾方程组}
+\[
+\begin{pmatrix}1&0\\1&1\\1&2\\1&3\end{pmatrix}
+\begin{pmatrix}a\\b\end{pmatrix}=
+\begin{pmatrix}1\\2\\4\\5\end{pmatrix}
+\]
+\par\addvspace{6pt}\noindent\hspace*{1.75em}相应的正规方程组为\par
+\[
+\begin{pmatrix}1&0\\1&1\\1&2\\1&3\end{pmatrix}^{T}
+\begin{pmatrix}1&0\\1&1\\1&2\\1&3\end{pmatrix}
+\begin{pmatrix}a\\b\end{pmatrix}=
+\begin{pmatrix}1&0\\1&1\\1&2\\1&3\end{pmatrix}^{T}
+\begin{pmatrix}1\\2\\4\\5\end{pmatrix},
+\quad\text{即}\quad
+\begin{pmatrix}4&6\\6&14\end{pmatrix}
+\begin{pmatrix}a\\b\end{pmatrix}=
+\begin{pmatrix}12\\25\end{pmatrix}\text{，}
+\]
+\[
+a=\frac{9}{10},b=\frac{7}{5}\ \text{或}\ a=0.9,b=1.4
+\]
+
+\par\addvspace{10pt}\noindent 6.~解：仅列出重节点差商法的计算结果，对于区间 $[0,1]$，由\par
+
+\newpage
+% ================= PAGE 176 =================
+\begin{center}
+\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{rrrr}
+0 & 0 & & \\
+1 & 2 & 2 & \\
+1 & 2 & 1 & $-1$ \\
+\end{tabular}
+\end{center}
+\par\addvspace{2pt}\noindent\hspace*{1.75em}得，~$H_1(x)=2x-x(x-1)=-x^2+3x$。\par
+\par\addvspace{8pt}\noindent\hspace*{1.75em}同理，对于区间 $[1,2]$，由\par
+\begin{center}
+\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{rrrr}
+1 & 2 & & \\
+1 & 2 & 1 & \\
+2 & 5 & 3 & 2 \\
+\end{tabular}
+\end{center}
+\par\addvspace{2pt}\noindent\hspace*{1.75em}得，~$H_2(x)=2+(x-1)+2(x-1)^2=2x^2-3x+3$。\par
+\[
+\text{综合得}\quad H(x)=
+\begin{cases}
+-x^2+3x, & x\in[0,1],\\
+2x^2-3x+3, & x\in[1,2].
+\end{cases}
+\]
+
+\sechead{7.~解：（1）~$\mathbf{A}(\lambda)=\begin{pmatrix}2\lambda&\lambda\\1&1\end{pmatrix}(\lambda\ne 0)$，~$|\mathbf{A}(\lambda)|=2\lambda-\lambda=\lambda$，~$[\mathbf{A}(\lambda)]^{-1}=\sd\frac{1}{\lambda}\begin{pmatrix}1&-\lambda\\-1&2\lambda\end{pmatrix}$}
+\[
+\|\mathbf{A}(\lambda)\|_\infty=\max\{3|\lambda|,2\}
+\]
+\[
+\left\|[\mathbf{A}(\lambda)]^{-1}\right\|_\infty=\frac{1}{|\lambda|}(1+2|\lambda|)=2+\frac{1}{|\lambda|}
+\]
+\[
+\cond(\mathbf{A}(\lambda))_\infty=\|\mathbf{A}(\lambda)\|_\infty\left\|[\mathbf{A}(\lambda)]^{-1}\right\|_\infty
+=\left(2+\frac{1}{|\lambda|}\right)\max\{3|\lambda|,2\}
+\]
+
+\newpage
+% ================= PAGE 177 =================
+\par\addvspace{4pt}\noindent\hspace*{1.75em}（2）~$\cond(\mathbf{A}(\lambda))_\infty=
+\begin{cases}
+\left(2+\sd\frac{1}{|\lambda|}\right)\times 3|\lambda|, & |\lambda|\ge\sd\frac{2}{3}\ \text{时}\\[10pt]
+2\left(2+\sd\frac{1}{|\lambda|}\right), & |\lambda|\le\sd\frac{2}{3}\ \text{时}
+\end{cases}$\quad，为偶函数，仅需考虑 $\lambda>0$ 的情况。\par
+
+\par\addvspace{8pt}\noindent\hspace*{1.75em}易知，当 $0<\lambda<\sd\frac{2}{3}$ 时，~$\cond(\mathbf{A}(\lambda))_\infty$ 为减函数；\par
+\par\addvspace{8pt}\noindent\hspace*{1.75em}当 $\lambda>\sd\frac{2}{3}$ 时，~$\cond(\mathbf{A}(\lambda))_\infty$ 为增函数；\par
+\par\addvspace{8pt}\noindent\hspace*{1.75em}因此，当 $\lambda=\pm\sd\frac{2}{3}$ 时，~$\cond(\mathbf{A}(\lambda))_\infty$ 达到最小值，此时 $\min\cond(\mathbf{A}(\lambda))_\infty=7$。\par
+
+\par\addvspace{12pt}\noindent\hspace*{1.75em}（3）令 $\lambda=1$，此时线性方程组为
+$\begin{pmatrix}2&1\\1&1\end{pmatrix}\begin{pmatrix}x_1\\x_2\end{pmatrix}=\begin{pmatrix}6\\9\end{pmatrix}$，则\par
+\par\addvspace{8pt}\noindent\hspace*{3.2em}Jacobi 迭代格式：\par
+\begin{center}
+\begin{tabular}{ll}
+$x_1^{k+1}=-\dfrac{1}{2}x_2^{k}+3$ & \\[10pt]
+$x_2^{k+1}=-x_1^{k}+9$ & \\
+\end{tabular}
+\end{center}
+\par\addvspace{2pt}\noindent\hspace*{1.75em}与 Jacobi 迭代相对应的 Gauss-Seidel 迭代格式：\par
+\begin{center}
+\begin{tabular}{lll}
+$x_1^{k+1}=-\dfrac{1}{2}x_2^{k}+3$ & 或 & $x_1^{k+1}=-\dfrac{1}{2}x_2^{k}+3$ \\[10pt]
+$x_2^{k+1}=-x_1^{k+1}+9$ & & $x_2^{k+1}=\dfrac{1}{2}x_2^{k}+6$ \\
+\end{tabular}
+\end{center}
+
+\end{document}

@@ -1,0 +1,48 @@
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       volScalarField;
+    location    "0";
+    object      T;
+}
+
+dimensions      [0 0 0 1 0 0 0];
+internalField   uniform 55.55555556;
+
+boundaryField
+{
+    inlet
+    {
+        type            totalTemperature;
+        psi             thermo:psi;
+        gamma           1.4;
+        T0              uniform 55.55555556;
+        value           $internalField;
+    }
+
+    outlet
+    {
+        type            zeroGradient;
+    }
+
+    wall
+    {
+        type            zeroGradient;
+    }
+
+    wedgeMinus
+    {
+        type            wedge;
+    }
+
+    wedgePlus
+    {
+        type            wedge;
+    }
+
+    axis
+    {
+        type            empty;
+    }
+}

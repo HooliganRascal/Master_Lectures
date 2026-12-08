@@ -3358,3 +3358,15 @@ Created TensorFlow Lite XNNPACK delegate for CPU.
 [103322:103330:1208/142344.462588:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
 [191925:191925:1208/145519.730551:ERROR:printing/backend/print_backend_cups.cc:199] CUPS: Error getting default printer: No destinations added.
 [103275:103275:1208/145519.731000:ERROR:components/device_event_log/device_event_log_impl.cc:211] [14:55:19.730] Printer: local_printer_handler_default.cc:286 Failure getting default printer via service, result: kFailed
+[103275:103304:1208/165109.244299:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[103275:103304:1208/165109.246130:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[103275:103304:1208/171252.746820:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[103275:103304:1208/171252.748084:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[103275:103304:1208/171519.661601:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[103275:103304:1208/171519.662608:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[103275:103304:1208/171629.890045:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[103275:103304:1208/171629.891172:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[103275:103304:1208/172121.405634:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[103275:103304:1208/172121.406826:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[103275:103304:1208/172701.814903:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[103275:103304:1208/172701.815809:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105

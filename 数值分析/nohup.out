@@ -26500,3 +26500,137 @@ Created TensorFlow Lite XNNPACK delegate for CPU.
 [164205:164205:1207/083450.403162:ERROR:ui/gfx/x/atom_cache.cc:236] Add application/vnd.portal.filetransfer to kAtomsToCache
 [164205:164205:1207/083450.403326:ERROR:ui/gfx/x/atom_cache.cc:236] Add application/vnd.portal.files to kAtomsToCache
 [164205:164234:1207/084736.645472:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:474] ConnectionHandler failed with net error: -2
+Created TensorFlow Lite XNNPACK delegate for CPU.
+[49486:49494:1209/161601.090790:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[49486:49494:1209/161605.127816:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[49486:49494:1209/162420.226077:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[49486:49494:1209/162423.913719:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[49486:49494:1209/162443.870291:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[49486:49494:1209/163223.444773:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[49486:49494:1209/163223.488165:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[49486:49494:1209/163223.782613:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[49486:49494:1209/163223.823766:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[49486:49494:1209/163223.847765:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[49486:49494:1209/163224.584692:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[49486:49494:1209/163226.925160:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[49486:49494:1209/163227.318844:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[49486:49494:1209/163230.509518:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[49486:49494:1209/163334.785993:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[49486:49494:1209/163551.861828:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[49486:49494:1209/163551.902756:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[49486:49494:1209/163724.562945:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[49486:49494:1209/163724.609139:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[49486:49494:1209/163840.840114:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[49486:49494:1209/163840.897319:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[49486:49494:1209/163951.075943:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[49486:49494:1209/163953.194844:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[49486:49494:1209/163959.633414:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[49486:49494:1209/163959.677911:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[49486:49494:1209/212718.201522:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[49486:49494:1209/212718.262081:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[49486:49494:1209/212718.262269:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[49486:49494:1209/212718.265297:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[49486:49494:1209/212718.998046:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[49486:49494:1209/212722.113927:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[49486:49494:1209/215131.894182:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[49486:49494:1209/215131.936912:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[49486:49494:1209/215132.004146:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[49486:49494:1209/215132.044306:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[49486:49494:1209/215132.953724:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[49486:49494:1209/215133.086837:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[49486:49494:1209/215133.655846:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[49439:49439:1209/215218.480286:ERROR:ui/gfx/x/atom_cache.cc:236] Add application/vnd.portal.filetransfer to kAtomsToCache
+[49439:49439:1209/215218.480429:ERROR:ui/gfx/x/atom_cache.cc:236] Add application/vnd.portal.files to kAtomsToCache
+[49486:49494:1209/222723.682544:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[49486:49494:1209/222723.764579:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[49486:49494:1209/222724.454457:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[49486:49494:1209/222724.534965:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[49486:49494:1209/222724.780781:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[49486:49494:1209/222724.864080:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[49486:49494:1209/222724.923937:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[49486:49494:1209/222725.007616:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[49486:49494:1209/224605.487349:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[49486:49494:1209/224605.667341:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[49486:49494:1209/224605.803816:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[49486:49494:1209/224605.947264:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[49486:49494:1209/224605.982410:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[49486:49494:1209/224606.321497:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[49486:49494:1209/224818.260578:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[49486:49494:1209/224818.262151:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[49486:49494:1209/224819.344679:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+Created TensorFlow Lite XNNPACK delegate for CPU.
+[161069:161077:1214/140856.779193:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[161069:161077:1214/140856.779294:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[161069:161077:1214/140856.779315:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[161069:161077:1214/140857.915652:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[161069:161077:1214/140859.529604:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[161021:161021:1214/140901.313016:ERROR:chrome/browser/ui/webui/ntp/new_tab_ui.cc:54] Requested load of chrome://newtab/ for incorrect profile type.
+Created TensorFlow Lite XNNPACK delegate for CPU.
+[161388:161396:1214/140908.685728:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[161388:161396:1214/140909.431844:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[161388:161396:1214/142637.796308:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[161388:161396:1214/142637.796340:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[161388:161396:1214/142641.851722:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[161388:161396:1214/142642.009702:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[161388:161396:1214/142642.749686:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[161388:161396:1214/142642.749904:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[161388:161396:1214/142645.638660:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[161388:161396:1214/142645.991583:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[161388:161396:1214/142649.511870:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[169446:56:1214/144151.634070:ERROR:third_party/webrtc/media/sctp/dcsctp_transport.cc:551] DcSctpTransport1->OnError(error=WRONG_SEQUENCE, message=Unable to send message as the socket is shutting down).
+[169446:56:1214/144151.634237:ERROR:third_party/webrtc/media/sctp/dcsctp_transport.cc:395] DcSctpTransport1->SendData(...): send() failed with error ERROR_SHUTTING_DOWN.
+[169446:56:1214/144151.634258:ERROR:third_party/webrtc/pc/sctp_data_channel.cc:969] Closing the DataChannel due to a failure to send data, send_result = NETWORK_ERROR:ERROR_SHUTTING_DOWN
+[169446:56:1214/144151.634505:ERROR:third_party/blink/renderer/modules/peerconnection/rtc_data_channel.cc:867] Send failedNETWORK_ERROR
+[169446:1:1214/144151.634610:ERROR:third_party/blink/renderer/modules/peerconnection/rtc_data_channel.cc:739] DataChannel error: "Failure to send data", code: 65535
+[169446:55:1214/144235.811640:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3526] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[169446:55:1214/144235.812326:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3526] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[169446:55:1214/144241.830816:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3526] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[169446:55:1214/144647.927625:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3526] AddIceCandidate: ICE candidates can't be added without any remote session description.
+Created TensorFlow Lite XNNPACK delegate for CPU.
+[171892:171900:1214/145251.159612:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[171892:171900:1214/145253.407191:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[171842:171871:1214/155826.754340:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[171842:171871:1214/155826.755601:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[171842:171871:1214/160856.328806:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -7
+[171842:171871:1214/163216.737009:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:474] ConnectionHandler failed with net error: -2
+[171842:171871:1214/163843.303325:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[171842:171871:1214/163843.305190:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[171842:171871:1214/164345.053257:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[171842:171871:1214/164345.054462:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[171842:171871:1214/183631.457150:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:474] ConnectionHandler failed with net error: -2
+[171842:171842:1214/211923.212343:ERROR:mojo/public/cpp/bindings/lib/interface_endpoint_client.cc:647] Message 1 rejected by interface blink.mojom.WidgetHost
+[171892:171900:1214/212124.599415:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[171892:171900:1214/212224.601600:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[171892:171900:1214/212224.601839:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[171892:171900:1214/212229.608288:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[171892:171900:1214/212229.611088:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[171892:171900:1214/212308.083658:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[171892:171900:1214/212308.312845:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[171892:171900:1214/212308.318694:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[171892:171900:1214/212313.090710:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[171892:171900:1214/212313.320889:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[171892:171900:1214/212313.328302:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[171892:171900:1214/212329.614269:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[171892:171900:1214/212329.614455:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[171892:171900:1214/212329.614512:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[171892:171900:1214/212329.614557:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[171892:171900:1214/212329.614600:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[171892:171900:1214/212329.614638:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[171892:171900:1214/212329.614677:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[171892:171900:1214/212329.614726:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[171892:171900:1214/212329.614764:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[171842:171842:1214/212347.777046:ERROR:ui/gfx/x/atom_cache.cc:236] Add application/vnd.portal.filetransfer to kAtomsToCache
+[171842:171842:1214/212347.777238:ERROR:ui/gfx/x/atom_cache.cc:236] Add application/vnd.portal.files to kAtomsToCache
+[171892:171900:1214/212432.492802:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[171892:171900:1214/212531.587778:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[221718:221718:1214/215444.047608:ERROR:printing/backend/print_backend_cups.cc:199] CUPS: Error getting default printer: No destinations added.
+[171842:171842:1214/215444.047957:ERROR:components/device_event_log/device_event_log_impl.cc:211] [21:54:44.047] Printer: local_printer_handler_default.cc:286 Failure getting default printer via service, result: kFailed
+[171892:171900:1214/220933.767257:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[171842:171842:1214/233415.586704:ERROR:components/dbus/xdg/request.cc:169] Request cancelled by user.
+[223860:223860:1214/233416.651683:ERROR:printing/backend/print_backend_cups.cc:199] CUPS: Error getting default printer: No destinations added.
+[171842:171842:1214/233416.651922:ERROR:components/device_event_log/device_event_log_impl.cc:211] [23:34:16.651] Printer: local_printer_handler_default.cc:286 Failure getting default printer via service, result: kFailed
+[171892:171900:1214/235644.838433:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[224601:224601:1215/000503.782039:ERROR:printing/backend/print_backend_cups.cc:199] CUPS: Error getting default printer: No destinations added.
+[171842:171842:1215/000503.782192:ERROR:components/device_event_log/device_event_log_impl.cc:211] [00:05:03.782] Printer: local_printer_handler_default.cc:286 Failure getting default printer via service, result: kFailed
+[224601:224601:1215/000532.105494:ERROR:printing/backend/print_backend_cups.cc:199] CUPS: Error getting default printer: No destinations added.
+[171842:171842:1215/000532.105729:ERROR:components/device_event_log/device_event_log_impl.cc:211] [00:05:32.105] Printer: local_printer_handler_default.cc:286 Failure getting default printer via service, result: kFailed

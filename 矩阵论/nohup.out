@@ -10347,3 +10347,513 @@ $$23    pc 000000000265002a    /opt/QQ/qq (_start+42) [x86_64::ca9ac130b84d8a068
  235,0005,Try to unlock file: /home/mteltn/.config/QQ/crash_files//../files/native_record_lock
  235,0006,Successfully unlock file: /home/mteltn/.config/QQ/crash_files//../files/native_record_lock
 [BuglyService.cpp][handleSignal][441]Restored signal handlers.
+Opening in existing browser session.
+[1:1:0100/000000.476983:ERROR:content/zygote/zygote_main_linux.cc:197] Failed sending zygote boot message: Broken pipe (32)
+[585072:585072:0100/000000.478332:ERROR:content/zygote/zygote_linux.cc:662] write: Broken pipe (32)
+Created TensorFlow Lite XNNPACK delegate for CPU.
+[37848:37856:1215/192211.508501:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[37848:37856:1215/192215.283378:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[37801:37830:1215/194532.296180:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:474] ConnectionHandler failed with net error: -2
+Opening in existing browser session.
+[656284:656284:0100/000000.119157:ERROR:content/zygote/zygote_linux.cc:662] write: Broken pipe (32)
+[1:1:0100/000000.119362:ERROR:content/zygote/zygote_main_linux.cc:197] Failed sending zygote boot message: Broken pipe (32)
+Created TensorFlow Lite XNNPACK delegate for CPU.
+[28081:28088:1217/093327.907058:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[28081:28088:1217/093328.013037:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[28081:28088:1217/093331.817767:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[28081:28088:1217/093402.289180:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[28033:28062:1217/104759.939104:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[28033:28062:1217/104759.940450:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+Created TensorFlow Lite XNNPACK delegate for CPU.
+[9382:9389:1217/142043.773221:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[9382:9389:1217/142044.911279:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[9382:9389:1217/142049.693595:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[9334:9363:1217/142445.526321:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[9334:9363:1217/142907.490792:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[9334:9363:1217/143359.793841:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[9334:9363:1217/143938.111552:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[9334:9334:1217/144519.961225:ERROR:components/signin/internal/identity_manager/account_info_fetcher_gaia.cc:65] OnGetTokenFailure: Connection failed (-7).
+[9334:9363:1217/144715.035438:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[9334:9363:1217/145200.544838:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:474] ConnectionHandler failed with net error: -2
+[9334:9363:1217/145820.891348:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+Created TensorFlow Lite XNNPACK delegate for CPU.
+[20510:20517:1217/154102.639830:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[20510:20517:1217/154102.774659:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[20510:20517:1217/154106.662933:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[20462:20491:1217/154504.470655:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[20462:20491:1217/154927.928285:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[20462:20491:1217/155416.974619:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[20462:20491:1217/160015.305873:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[20462:20491:1217/160734.753738:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[20462:20491:1217/160906.502991:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:474] ConnectionHandler failed with net error: -2
+[20462:20491:1217/161752.132164:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[20462:20491:1217/173233.785322:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/173233.786613:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/173319.679129:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/173319.680011:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/173847.916062:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/173847.917790:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/174900.381668:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/174900.383194:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/174925.731805:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20510:20517:1217/175955.850368:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[20510:20517:1217/175955.891514:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[20510:20517:1217/175955.896366:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[20510:20517:1217/175956.614715:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[20510:20517:1217/175957.007701:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[20510:20517:1217/180000.015784:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[20510:20517:1217/180004.121693:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[20510:20517:1217/180009.096685:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[20510:20517:1217/180027.675968:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[406622:57:1217/180615.020319:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3526] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[406622:57:1217/180627.559551:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3526] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[406622:57:1217/180627.559917:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3526] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[406622:57:1217/180740.284349:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3526] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[20462:20491:1217/180938.099043:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/180938.099998:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20462:1217/181708.790998:ERROR:ui/gfx/x/atom_cache.cc:236] Add application/vnd.portal.filetransfer to kAtomsToCache
+[20462:20462:1217/181708.791044:ERROR:ui/gfx/x/atom_cache.cc:236] Add application/vnd.portal.files to kAtomsToCache
+[446588:76:1217/181830.243185:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3526] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[446588:76:1217/181832.397849:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3526] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[446588:76:1217/181949.869056:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3526] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[446588:76:1217/182005.765374:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3526] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[20462:20491:1217/182528.411560:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/182528.412376:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/182602.320421:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/182602.321475:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[449365:75:1217/182622.164585:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3526] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[20462:20491:1217/183106.057722:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/183106.059408:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[519351:78:1217/185528.180735:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3526] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[519351:78:1217/185528.182948:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3526] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[519351:78:1217/185528.183368:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3526] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[519351:78:1217/185530.983708:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3526] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[519351:78:1217/185530.984448:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3526] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[519351:78:1217/185530.984672:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3526] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[20462:20462:1217/185612.766399:ERROR:chrome/browser/ui/webui/ntp/new_tab_ui.cc:54] Requested load of chrome://newtab/ for incorrect profile type.
+[20462:20491:1217/185706.950100:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/185706.951606:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/190840.287597:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/190840.289000:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/191007.692716:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/191007.693952:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/191518.331355:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/191518.332268:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/191636.304179:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/191636.305506:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/192029.540417:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/192029.541552:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/192103.274694:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/192103.275248:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/192112.878064:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/193003.174785:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/193003.175955:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/193024.495315:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/193137.550251:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/193137.551432:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/193146.218842:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/193223.944632:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/193223.946269:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/193247.533846:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/193247.534757:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/193320.844201:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/193320.845374:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/193332.694286:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/193457.631079:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/193457.632182:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/193531.401013:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/193531.401703:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/193537.884327:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/193607.638433:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/193607.639882:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[640754:640754:1217/193636.614979:ERROR:printing/backend/print_backend_cups.cc:199] CUPS: Error getting default printer: No destinations added.
+[20462:20462:1217/193636.615278:ERROR:components/device_event_log/device_event_log_impl.cc:211] [19:36:36.615] Printer: local_printer_handler_default.cc:286 Failure getting default printer via service, result: kFailed
+[20462:20491:1217/193759.825689:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/193759.826497:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/193810.760241:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/193817.498166:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/193851.158189:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/193851.158998:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/193858.951227:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/193931.755292:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/193931.756175:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/193937.795150:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/193955.823311:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/194009.862200:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/194009.863638:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/194016.969837:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/194050.601203:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/194050.602567:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/194208.192623:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/194208.194176:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/194950.951909:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/194950.953154:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20510:20517:1217/200039.923204:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[20510:20517:1217/200041.059039:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[20510:20517:1217/200042.079601:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[20510:20517:1217/200043.800888:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[20510:20517:1217/200902.394324:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[20462:20491:1217/200958.587395:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/200958.588799:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20510:20517:1217/201022.443734:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[20510:20517:1217/201023.540792:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[20510:20517:1217/201337.539206:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[20510:20517:1217/203015.843608:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[20462:20491:1217/203737.250368:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/203737.252347:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[840701:840701:1217/205258.808444:ERROR:printing/backend/print_backend_cups.cc:199] CUPS: Error getting default printer: No destinations added.
+[20462:20462:1217/205258.808660:ERROR:components/device_event_log/device_event_log_impl.cc:211] [20:52:58.808] Printer: local_printer_handler_default.cc:286 Failure getting default printer via service, result: kFailed
+[840701:840701:1217/205316.089401:ERROR:printing/backend/print_backend_cups.cc:199] CUPS: Error getting default printer: No destinations added.
+[20462:20462:1217/205316.089655:ERROR:components/device_event_log/device_event_log_impl.cc:211] [20:53:16.089] Printer: local_printer_handler_default.cc:286 Failure getting default printer via service, result: kFailed
+[20462:20491:1217/205442.781818:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[20462:20491:1217/205442.783342:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[42118:42126:1218/084542.752043:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[42118:42126:1218/084542.904985:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+Created TensorFlow Lite XNNPACK delegate for CPU.
+[42118:42126:1218/084546.695402:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[42071:42100:1218/084944.646552:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[42071:42100:1218/085412.178720:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[42071:42100:1218/085859.946808:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[42071:42100:1218/090448.982756:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[42071:42100:1218/091201.568683:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[42118:42126:1218/091339.968075:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[42118:42126:1218/091339.987602:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[42118:42126:1218/091339.987817:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[42118:42126:1218/091340.612005:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[42118:42126:1218/091343.635966:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[42118:42126:1218/091343.729868:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[42118:42126:1218/091345.751970:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[42118:42126:1218/091431.362422:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[42118:42126:1218/091431.414669:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[42071:42100:1218/092126.572685:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[30556:30564:1218/144747.884248:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+Created TensorFlow Lite XNNPACK delegate for CPU.
+[30556:30564:1218/144753.296650:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[30509:30538:1218/145149.646703:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[30509:30538:1218/145616.520431:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[30509:30538:1218/150108.495131:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[30556:30564:1218/150237.657368:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[30556:30564:1218/150243.470350:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[30509:30538:1218/150703.957115:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[30509:30538:1218/151123.055923:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[30509:30509:1218/151123.060208:ERROR:components/signin/internal/identity_manager/account_info_fetcher_gaia.cc:65] OnGetTokenFailure: Connection failed (-105).
+[30509:30538:1218/152128.181690:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[30509:30538:1218/152128.182847:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[30509:30538:1218/152128.188722:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[30556:30564:1218/153837.388192:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[30556:30564:1218/153840.249939:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[30556:30564:1218/153842.738934:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[30556:30564:1218/153844.651698:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[30556:30564:1218/153856.941799:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[30556:30564:1218/154700.666983:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[30556:30564:1218/154708.290982:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[30556:30564:1218/154852.881573:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[30509:30538:1218/155145.553787:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[30509:30538:1218/155145.555384:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[30556:30564:1218/155450.189364:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[30509:30538:1218/160148.679549:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[30509:30538:1218/160148.681069:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[30556:30564:1218/160429.623771:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[30556:30564:1218/160430.741144:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[30556:30564:1218/160531.250372:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[30556:30564:1218/160532.454489:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[30556:30564:1218/160535.619360:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[30556:30564:1218/160538.886525:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[30556:30564:1218/160711.944855:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[30509:30538:1218/163131.013879:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[30509:30538:1218/163131.015093:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[30509:30538:1218/175213.678983:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[30509:30538:1218/175213.680146:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+Created TensorFlow Lite XNNPACK delegate for CPU.
+[33575:33604:1219/122403.121320:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[33575:33604:1219/122425.099606:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[33575:33604:1219/122509.883533:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[33575:33575:1219/122539.664808:ERROR:chrome/browser/ui/webui/ntp/new_tab_ui.cc:54] Requested load of chrome://newtab/ for incorrect profile type.
+Created TensorFlow Lite XNNPACK delegate for CPU.
+[38958:38987:1219/122550.408800:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[38958:38987:1219/122615.035196:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[38958:38987:1219/122700.296023:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[38958:38987:1219/122836.277213:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[38958:38987:1219/123153.134235:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[39005:39013:1219/123204.668650:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -101
+[39005:39013:1219/123204.669135:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -101
+[39005:39013:1219/123205.619188:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -101
+[39005:39013:1219/123205.619334:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -101
+[39005:39013:1219/123206.181957:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -101
+[39005:39013:1219/123206.182018:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -101
+[39005:39013:1219/141130.266125:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/141130.672081:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/141140.926611:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/141141.578121:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/141217.962334:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/141232.312751:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/141334.048619:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/141334.115867:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/141334.116017:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/141345.775704:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/141345.775761:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/141345.831934:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/141351.831526:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/141404.633545:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/141411.530330:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/141411.696029:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/141411.706601:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/141411.728549:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/141413.907916:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/141414.402037:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/141428.713540:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/141428.713624:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/141428.713648:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/141428.713667:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/141428.964399:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/141431.325237:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/141458.769606:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/141459.842357:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/141509.681700:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/141510.606756:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/141511.135791:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/141511.139228:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/141511.223633:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[38958:38987:1219/141929.290724:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[39005:39013:1219/142027.958357:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -101
+[39005:39013:1219/150745.768450:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/150745.854194:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/150757.454949:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/150757.455040:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/153415.221424:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/153415.627389:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/160431.432478:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/160431.572613:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/160913.151814:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/160913.152135:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/160946.640413:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/160946.845032:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/161017.958362:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/161017.958607:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/161104.886450:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -101
+[39005:39013:1219/161104.894667:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -101
+[39005:39013:1219/161129.147021:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/161132.936068:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/161132.936340:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/161140.536447:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/161143.877660:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/161143.962721:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/161154.749037:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/161156.285117:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/161156.285337:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/161206.581210:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/161206.833402:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/161206.833499:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/161217.783861:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/161217.879556:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/161217.879782:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/161355.189220:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/161406.648150:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[38958:38987:1219/161406.648339:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -100
+[39005:39013:1219/161545.343177:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[38958:38987:1219/161605.363273:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[39005:39013:1219/161639.246196:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/161639.257026:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/161655.413544:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/161655.413857:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/161657.769082:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/161657.769356:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[38958:38987:1219/161710.363248:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[39005:39013:1219/161716.370811:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/161716.375150:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[38958:38987:1219/161927.113333:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+[39005:39013:1219/162158.126093:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/162210.107206:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/162222.184454:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/162222.184862:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/162229.257837:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/162229.258129:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/162232.740169:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/162232.833645:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/162239.661174:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[39005:39013:1219/162239.753259:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+[38958:38958:1219/165116.101777:ERROR:components/signin/internal/identity_manager/account_info_fetcher_gaia.cc:65] OnGetTokenFailure: Connection failed (-7).
+[38958:38987:1219/170249.849687:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:427] Failed to connect to MCS endpoint with error -105
+Created TensorFlow Lite XNNPACK delegate for CPU.
+[41283:41312:1219/173048.192480:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41283:41312:1219/173115.915775:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41283:41312:1219/173215.849028:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41283:41312:1219/173348.679909:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41283:41312:1219/173723.951774:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41283:41312:1219/174403.129979:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+Opening in existing browser session.
+[1:1:0100/000000.820744:ERROR:content/zygote/zygote_main_linux.cc:197] Failed sending zygote boot message: Broken pipe (32)
+[14292:14292:0100/000000.820782:ERROR:content/zygote/zygote_linux.cc:662] write: Broken pipe (32)
+Created TensorFlow Lite XNNPACK delegate for CPU.
+[41214:41221:1221/100237.314444:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[41214:41221:1221/100241.027914:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[41214:41221:1221/100245.484866:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[41166:41195:1221/100638.992990:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41166:41195:1221/100639.243728:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41166:41195:1221/100906.816250:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41166:41195:1221/100906.816296:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41214:41221:1221/101004.967463:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[41214:41221:1221/101005.112023:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[41214:41221:1221/101008.877477:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[41166:41195:1221/101351.818055:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41166:41195:1221/101352.059619:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41166:41195:1221/101913.424563:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:431] Failed to connect to MCS endpoint with error -105
+[41166:41195:1221/101913.424718:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41166:41195:1221/101913.424883:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41166:41195:1221/101913.425964:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:431] Failed to connect to MCS endpoint with error -105
+[41166:41195:1221/102414.545630:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:431] Failed to connect to MCS endpoint with error -105
+[41166:41195:1221/102414.545707:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41166:41195:1221/102414.545791:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41166:41195:1221/102414.546968:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:431] Failed to connect to MCS endpoint with error -105
+[41166:41195:1221/103637.177246:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41166:41195:1221/103637.177366:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41166:41166:1221/103637.177501:ERROR:components/sharing_message/sharing_service.cc:287] Device registration failed with transient error
+[41166:41195:1221/104517.695719:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41166:41195:1221/104938.888896:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41166:41195:1221/105428.571962:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:478] ConnectionHandler failed with net error: -2
+[41166:41195:1221/105437.006011:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41166:41195:1221/110027.518463:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41166:41195:1221/110812.537992:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41166:41195:1221/111908.159063:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41166:41166:1221/111908.159179:ERROR:components/sharing_message/sharing_service.cc:287] Device registration failed with transient error
+[41166:41195:1221/113637.250635:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41166:41195:1221/114105.568285:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41166:41195:1221/114551.250782:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41166:41195:1221/115119.024351:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41166:41195:1221/115814.671000:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41166:41195:1221/120916.413409:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41166:41166:1221/120916.413559:ERROR:components/sharing_message/sharing_service.cc:287] Device registration failed with transient error
+[41166:41195:1221/123637.821103:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41214:41221:1221/123923.391824:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[41214:41221:1221/123923.448966:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[41214:41221:1221/123923.450921:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[41214:41221:1221/123924.529480:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[41214:41221:1221/123927.465816:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[41214:41221:1221/123927.514199:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[41214:41221:1221/123928.656329:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[41214:41221:1221/123935.369350:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[41166:41195:1221/124100.605846:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41214:41221:1221/124423.316836:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[41214:41221:1221/124423.428978:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[41166:41195:1221/124541.601895:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41214:41221:1221/125021.593387:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[41214:41221:1221/125024.885849:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[41166:41195:1221/125116.199238:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41214:41221:1221/125146.835907:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[41214:41221:1221/125147.932743:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[41166:41195:1221/125807.813813:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41166:41195:1221/130819.822662:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41166:41166:1221/130819.822815:ERROR:components/sharing_message/sharing_service.cc:287] Device registration failed with transient error
+[41214:41221:1221/131408.284266:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -101
+[41214:41221:1221/131408.284363:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -101
+[41214:41221:1221/131408.620062:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -101
+[41214:41221:1221/131419.187582:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -100
+[41166:41195:1221/135207.516206:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41166:41195:1221/135633.460305:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41166:41195:1221/140130.844929:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41214:41221:1221/140408.153194:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -101
+[41214:41221:1221/140520.050866:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -101
+[41214:41221:1221/140520.051063:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -101
+[41166:41195:1221/140714.939185:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41166:41195:1221/141414.694286:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41166:41166:1221/142246.039770:ERROR:ui/gfx/x/atom_cache.cc:233] Add application/vnd.portal.filetransfer to kAtomsToCache
+[41166:41166:1221/142246.039972:ERROR:ui/gfx/x/atom_cache.cc:233] Add application/vnd.portal.files to kAtomsToCache
+[41166:41195:1221/142355.264694:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41166:41166:1221/142355.264942:ERROR:components/sharing_message/sharing_service.cc:287] Device registration failed with transient error
+[41166:41195:1221/154319.481308:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41166:41195:1221/154745.082417:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41166:41195:1221/155234.942503:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41166:41195:1221/155839.308131:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41166:41195:1221/160638.615395:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41166:41195:1221/161839.007025:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41166:41166:1221/161839.007220:ERROR:components/sharing_message/sharing_service.cc:287] Device registration failed with transient error
+[41166:41166:1221/162514.258046:ERROR:components/signin/internal/identity_manager/account_info_fetcher_gaia.cc:65] OnGetTokenFailure: Connection failed (-7).
+[1242972:1242972:1221/171719.501411:ERROR:printing/backend/print_backend_cups.cc:199] CUPS: Error getting default printer: No destinations added.
+[41166:41166:1221/171719.501650:ERROR:components/device_event_log/device_event_log_impl.cc:211] [17:17:19.501] Printer: local_printer_handler_default.cc:286 Failure getting default printer via service, result: kFailed
+[41214:41221:1221/174545.561043:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[41214:41221:1221/174550.540983:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[41214:41221:1221/174556.386371:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[1321546:57:1221/174623.919538:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[1321546:57:1221/174623.919713:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[1321546:57:1221/174705.375469:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[1321546:57:1221/174705.375595:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[1321546:57:1221/174705.375704:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[1321546:57:1221/174705.375853:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[1321546:57:1221/174705.375949:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[1321546:57:1221/174705.376027:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[1322381:79:1221/175109.219874:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[1322381:79:1221/175109.220325:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[1322381:79:1221/175109.220442:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[1322381:79:1221/175127.715374:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[1331182:76:1221/175207.881465:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[1331182:76:1221/175235.458322:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[1331182:76:1221/175248.746480:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[1331182:76:1221/175250.485324:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[41214:41221:1221/175348.588100:ERROR:services/network/p2p/socket_manager.cc:146] Failed to resolve address for hw-v2-web-player-tracker.biliapi.net., errorcode: -105
+[41214:41221:1221/175348.588119:ERROR:services/network/p2p/socket_manager.cc:146] Failed to resolve address for hw-v2-web-player-tracker.biliapi.net., errorcode: -105
+[1338917:76:1221/175846.651523:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[1338917:76:1221/175849.419360:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[1338917:76:1221/175849.419931:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[1338917:76:1221/175849.422398:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[1338917:76:1221/175849.422550:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[1338917:76:1221/175849.422662:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[41214:41221:1221/175855.812398:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[41214:41221:1221/175856.495740:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[41214:41221:1221/175856.830722:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[41214:41221:1221/175856.831449:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[41214:41221:1221/175857.676467:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[41214:41221:1221/175859.959202:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[1338917:76:1221/175907.173450:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[41214:41221:1221/175917.767781:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[41214:41221:1221/175917.904819:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[41214:41221:1221/175919.406181:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[41214:41221:1221/175919.520274:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[41214:41221:1221/175919.922067:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[41214:41221:1221/175922.517969:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[41214:41221:1221/175924.795905:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[1348586:76:1221/180044.433288:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[1348586:76:1221/180044.434127:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[1348586:76:1221/180044.434368:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[41214:41221:1221/180112.882481:ERROR:services/network/p2p/socket_manager.cc:146] Failed to resolve address for hw-v2-web-player-tracker.biliapi.net., errorcode: -105
+[41214:41221:1221/180112.882500:ERROR:services/network/p2p/socket_manager.cc:146] Failed to resolve address for hw-v2-web-player-tracker.biliapi.net., errorcode: -105
+[41214:41221:1221/180115.586366:ERROR:services/network/p2p/socket_manager.cc:146] Failed to resolve address for hw-v2-web-player-tracker.biliapi.net., errorcode: -105
+[1321500:77:1221/180115.656194:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[1321500:77:1221/180115.656711:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:4512] Called in wrong state: stable (INVALID_STATE)
+[1321500:77:1221/180115.656738:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:1328] Failed to set remote answer sdp: Called in wrong state: stable
+[1321500:78:1221/180120.609719:ERROR:third_party/webrtc/p2p/dtls/dtls_transport.cc:867] DtlsTransport[0|1|__]: OnWritableState() called in state DtlsTransportState::kClosed.
+[1348585:310:1221/180812.171093:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[1348585:310:1221/180818.421862:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[1348585:310:1221/180910.219549:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[1352323:81:1221/181307.067473:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[1352323:81:1221/181307.067750:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[1352323:81:1221/181317.386764:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[1352323:81:1221/181318.438998:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[1352323:81:1221/181318.439460:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[1352323:81:1221/181319.048955:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[1352323:81:1221/181319.049593:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[1352323:81:1221/181319.049885:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[1352323:81:1221/181331.161648:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[1352323:81:1221/181711.416282:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[1352323:81:1221/181713.769027:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[1352323:81:1221/181716.975513:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[41166:41195:1221/185301.279275:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41166:41195:1221/185727.593276:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41166:41195:1221/190224.661907:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41166:41195:1221/190821.549800:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41166:41195:1221/191617.533320:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41166:41195:1221/192626.830352:ERROR:google_apis/gcm/engine/registration_request.cc:275] Registration URL fetching failed.
+[41166:41166:1221/192626.830583:ERROR:components/sharing_message/sharing_service.cc:287] Device registration failed with transient error
+[41166:41195:1221/211239.315195:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:478] ConnectionHandler failed with net error: -2
+[2011646:2011646:1221/224646.036042:ERROR:printing/backend/print_backend_cups.cc:199] CUPS: Error getting default printer: No destinations added.
+[41166:41166:1221/224646.036181:ERROR:components/device_event_log/device_event_log_impl.cc:211] [22:46:46.036] Printer: local_printer_handler_default.cc:286 Failure getting default printer via service, result: kFailed
+[41166:41166:1221/224648.344218:ERROR:components/dbus/xdg/request.cc:230] Request cancelled by user.
+[2013683:2013683:1221/224746.950474:ERROR:printing/backend/print_backend_cups.cc:199] CUPS: Error getting default printer: No destinations added.
+[41166:41166:1221/224746.950839:ERROR:components/device_event_log/device_event_log_impl.cc:211] [22:47:46.950] Printer: local_printer_handler_default.cc:286 Failure getting default printer via service, result: kFailed
+[2014356:2014356:1221/224819.582566:ERROR:printing/backend/print_backend_cups.cc:199] CUPS: Error getting default printer: No destinations added.
+[41166:41166:1221/224819.582796:ERROR:components/device_event_log/device_event_log_impl.cc:211] [22:48:19.582] Printer: local_printer_handler_default.cc:286 Failure getting default printer via service, result: kFailed
+[2016227:2016227:1221/224918.403898:ERROR:printing/backend/print_backend_cups.cc:199] CUPS: Error getting default printer: No destinations added.
+[41166:41166:1221/224918.404139:ERROR:components/device_event_log/device_event_log_impl.cc:211] [22:49:18.404] Printer: local_printer_handler_default.cc:286 Failure getting default printer via service, result: kFailed
+[2016227:2016227:1221/224948.466318:ERROR:printing/backend/print_backend_cups.cc:199] CUPS: Error getting default printer: No destinations added.
+[41166:41166:1221/224948.466527:ERROR:components/device_event_log/device_event_log_impl.cc:211] [22:49:48.466] Printer: local_printer_handler_default.cc:286 Failure getting default printer via service, result: kFailed
+[2021211:2021211:1221/225140.872083:ERROR:printing/backend/print_backend_cups.cc:199] CUPS: Error getting default printer: No destinations added.
+[41166:41166:1221/225140.872447:ERROR:components/device_event_log/device_event_log_impl.cc:211] [22:51:40.872] Printer: local_printer_handler_default.cc:286 Failure getting default printer via service, result: kFailed

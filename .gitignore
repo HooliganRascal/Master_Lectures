@@ -27,3 +27,7 @@
 __pycache__/
 *.pyc
 nohup.out
+
+/OpenFOAM实训/
+/动力技术科研安全/
+/空天推进系统热力循环/

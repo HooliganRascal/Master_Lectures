@@ -10857,3 +10857,715 @@ Created TensorFlow Lite XNNPACK delegate for CPU.
 [41166:41166:1221/224948.466527:ERROR:components/device_event_log/device_event_log_impl.cc:211] [22:49:48.466] Printer: local_printer_handler_default.cc:286 Failure getting default printer via service, result: kFailed
 [2021211:2021211:1221/225140.872083:ERROR:printing/backend/print_backend_cups.cc:199] CUPS: Error getting default printer: No destinations added.
 [41166:41166:1221/225140.872447:ERROR:components/device_event_log/device_event_log_impl.cc:211] [22:51:40.872] Printer: local_printer_handler_default.cc:286 Failure getting default printer via service, result: kFailed
+[1221/231554.376009:ERROR:elf_dynamic_array_reader.h(64)] tag not found
+[1221/231554.776606:ERROR:directory_reader_posix.cc(42)] opendir /home/mteltn/.xwechat/crashinfo/attachments/2accb5eb-153f-4965-a0b7-860959a95cdd: No such file or directory (2)
+Created TensorFlow Lite XNNPACK delegate for CPU.
+[32813:32821:1222/101850.174215:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/101856.992680:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/102312.273355:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/102315.686948:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/102316.020741:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/102318.725867:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+not mini app. 
+version_config_filename :/home/mteltn/.config/QQ/versions/config.json
+app_package_filename :/resources/app/package.json
+config_build_id :51102
+config_base_version :3.2.31-51102
+config_current_version :3.2.36-55173
+app_build_version :
+version_config_filename :/home/mteltn/.config/QQ/versions/config.json
+version_config_filename :/home/mteltn/.config/QQ/versions/config.json
+app_package_filename :/opt/QQ/resources/app/package.json
+app_package_filename :/opt/QQ/resources/app/package.json
+config_build_id :51102
+config_base_version :3.2.31-51102
+config_current_version :3.2.36-55173
+app_build_version :51102
+config_build_id :51102
+config_base_version :3.2.31-51102
+config_current_version :3.2.36-55173
+app_build_version :51102
+[preload] succeeded. /home/mteltn/.config/QQ/versions/3.2.36-55173/major.node
+[preload] succeeded. /home/mteltn/.config/QQ/versions/3.2.36-55173/major.node
+resourcesPath: /opt/QQ/resources
+[46804:1222/102332.004433:ERROR:dbus/object_proxy.cc:573] Failed to call method: org.freedesktop.systemd1.Manager.StartTransientUnit: object_path= /org/freedesktop/systemd1: org.freedesktop.systemd1.UnitExists: Unit app-org.chromium.Chromium-46804.scope was already loaded or has a fragment file.
+[I] <MMKV.cpp:233::initializeMMKV> root dir: /home/mteltn/.config/QQ/global/nt_data/mmkv
+[I] <MemoryFile.cpp:98::open> open fd[0x56], /home/mteltn/.config/QQ/global/nt_data/mmkv/nt_mmkv_o3
+[I] <MemoryFile.cpp:98::open> open fd[0x57], /home/mteltn/.config/QQ/global/nt_data/mmkv/nt_mmkv_o3.crc
+[I] <MMKV_IO.cpp:213::loadMetaInfoAndCheck> meta file [nt_mmkv_o3] has flag [0]
+[I] <MMKV_IO.cpp:87::loadFromFile> loading [nt_mmkv_o3] with 579 actual size, file size 4096, InterProcess 1, meta info version:4
+[I] <MMKV_IO.cpp:92::loadFromFile> loading [nt_mmkv_o3] with crc 3752302621 sequence 4 version 4
+[I] <MMKV_IO.cpp:136::loadFromFile> loaded [nt_mmkv_o3] with 2 key-values
+[I] <MemoryFile.cpp:98::open> open fd[0x66], /home/mteltn/.config/QQ/global/nt_data/mmkv/nt_mmkv_nologin_log_report
+[I] <MemoryFile.cpp:98::open> open fd[0x69], /home/mteltn/.config/QQ/global/nt_data/mmkv/nt_mmkv_nologin_log_report.crc
+[I] <MMKV_IO.cpp:213::loadMetaInfoAndCheck> meta file [nt_mmkv_nologin_log_report] has flag [0]
+[I] <MMKV_IO.cpp:87::loadFromFile> loading [nt_mmkv_nologin_log_report] with 1684 actual size, file size 4096, InterProcess 1, meta info version:4
+[I] <MMKV_IO.cpp:92::loadFromFile> loading [nt_mmkv_nologin_log_report] with crc 1415418797 sequence 1 version 4
+[I] <MMKV_IO.cpp:136::loadFromFile> loaded [nt_mmkv_nologin_log_report] with 2 key-values
+0f80f3572e4cdf740a4df71144af2819410b5a95dd0c3e7a2b9a6c0baed3abcf
+f2c367550a2d435b365b02d34af3a7ce6f9b672fba2c5b2c458c3cd7e5f75cda
+cbe1073998f044be36c8e0ac155ff1cd181b8b1dbe835671b0f32f895c7f1ada
+4f59934da2296e09aea8319878158947afd3c9c55feafc57713659a91d8b77ce
+linux-bugly: init bugly ...
+InitBuglyManager
+SetLogger
+fatalSetup
+GetDllPath: 57
+pub_key_path: /home/mteltn/.config/QQ/versions/3.2.36-55173/pub.key
+[BuglyManager.cpp][InitBuglyManager][212]InitBuglyManager path: /home/mteltn/.config/QQ/crash_files/
+BuglyManager/home/mteltn/.config/QQ/versions/3.2.36-55173/pub.key
+[BuglyService.cpp][registBugly][589]set signal stack
+[BuglyService.cpp][registSignalHandler][520]regist native handler
+registBugly/home/mteltn/.config/QQ/versions/3.2.36-55173/pub.key
+[BuglyService.cpp][setParam][618]setParam, key:appVersion, value:3.2.36-55173..
+setParam/home/mteltn/.config/QQ/versions/3.2.36-55173/pub.key
+StartWithOptions s/home/mteltn/.config/QQ/versions/3.2.36-55173/pub.key
+StartWithOptions e/home/mteltn/.config/QQ/versions/3.2.36-55173/pub.key
+PostDelayedTask s/home/mteltn/.config/QQ/versions/3.2.36-55173/pub.key
+PostDelayedTask e/home/mteltn/.config/QQ/versions/3.2.36-55173/pub.key
+linux-bugly: init bugly done.
+e4e9d622d63fbc3e05e6d728fcc77fed02ddf0ab8459240c7a38ec0327fe0d01
+f93862e221a815b5ff7eeba9e6d499601c475d8265d806df23949f06e578e81f
+[I] <MMKV.cpp:260::mmkvWithID> prepare to load nt_mmkv_united_config_no_login_v3 (id nt_mmkv_united_config_no_login_v3) from rootPath /home/mteltn/.config/QQ/global/nt_data/mmkv
+[I] <MemoryFile.cpp:98::open> open fd[0xb4], /home/mteltn/.config/QQ/global/nt_data/mmkv/nt_mmkv_united_config_no_login_v3
+[I] <MemoryFile.cpp:98::open> open fd[0xb5], /home/mteltn/.config/QQ/global/nt_data/mmkv/nt_mmkv_united_config_no_login_v3.crc
+[I] <MMKV_IO.cpp:213::loadMetaInfoAndCheck> meta file [nt_mmkv_united_config_no_login_v3] has flag [0]
+[I] <MMKV_IO.cpp:87::loadFromFile> loading [nt_mmkv_united_config_no_login_v3] with 23547 actual size, file size 32768, InterProcess 1, meta info version:4
+[I] <MMKV_IO.cpp:92::loadFromFile> loading [nt_mmkv_united_config_no_login_v3] with crc 3374768934 sequence 177 version 4
+[I] <MMKV_IO.cpp:136::loadFromFile> loaded [nt_mmkv_united_config_no_login_v3] with 402 key-values
+fdfe5acb54a6e12edf3929cb93605b98290bdf3022ccf50a56b8f80eb09b3c1c
+[I] <MMKV.cpp:260::mmkvWithID> prepare to load nt_mmkv_flash_transfer (id 2ba463ec706ece13780902447ac1d7cf) from rootPath /home/mteltn/.config/QQ/nt_qq_aac647bb4b56dc716833c25ad142d505/nt_data/mmkv
+70be2b30a01a6b05e7a961e6a1f363bbbc690fe4cb3063c8724ca6a986fe14d8
+[I] <MemoryFile.cpp:98::open> open fd[0x105], /home/mteltn/.config/QQ/nt_qq_aac647bb4b56dc716833c25ad142d505/nt_data/mmkv/nt_mmkv_flash_transfer
+[I] <MemoryFile.cpp:98::open> open fd[0x101], /home/mteltn/.config/QQ/nt_qq_aac647bb4b56dc716833c25ad142d505/nt_data/mmkv/nt_mmkv_flash_transfer.crc
+[I] <MMKV_IO.cpp:213::loadMetaInfoAndCheck> meta file [nt_mmkv_flash_transfer] has flag [0]
+[I] <MMKV_IO.cpp:87::loadFromFile> loading [nt_mmkv_flash_transfer] with 1955 actual size, file size 4096, InterProcess 0, meta info version:4
+[I] <MMKV_IO.cpp:92::loadFromFile> loading [nt_mmkv_flash_transfer] with crc 431472973 sequence 20 version 4
+[I] <MMKV_IO.cpp:136::loadFromFile> loaded [nt_mmkv_flash_transfer] with 2 key-values
+[I] <MMKV.cpp:260::mmkvWithID> prepare to load nt_recent_emoji_mmkv (id 267f26ac2542ad2a5d5aa625a9928c69) from rootPath /home/mteltn/.config/QQ/nt_qq_aac647bb4b56dc716833c25ad142d505/nt_data/mmkv
+[I] <MemoryFile.cpp:98::open> open fd[0x10b], /home/mteltn/.config/QQ/nt_qq_aac647bb4b56dc716833c25ad142d505/nt_data/mmkv/nt_recent_emoji_mmkv
+[I] <MemoryFile.cpp:98::open> open fd[0x10d], /home/mteltn/.config/QQ/nt_qq_aac647bb4b56dc716833c25ad142d505/nt_data/mmkv/nt_recent_emoji_mmkv.crc
+[I] <MMKV_IO.cpp:213::loadMetaInfoAndCheck> meta file [nt_recent_emoji_mmkv] has flag [0]
+[I] <MMKV_IO.cpp:87::loadFromFile> loading [nt_recent_emoji_mmkv] with 0 actual size, file size 4096, InterProcess 0, meta info version:4
+[I] <MMKV_IO.cpp:136::loadFromFile> loaded [nt_recent_emoji_mmkv] with 0 key-values
+[I] <MemoryFile.cpp:98::open> open fd[0x124], /home/mteltn/.config/QQ/global/nt_data/mmkv/mmkv.default
+[I] <MemoryFile.cpp:98::open> open fd[0x126], /home/mteltn/.config/QQ/global/nt_data/mmkv/mmkv.default.crc
+[I] <MMKV_IO.cpp:213::loadMetaInfoAndCheck> meta file [mmkv.default] has flag [0]
+[I] <MMKV_IO.cpp:87::loadFromFile> loading [mmkv.default] with 1353 actual size, file size 4096, InterProcess 0, meta info version:4
+[I] <MMKV_IO.cpp:92::loadFromFile> loading [mmkv.default] with crc 1046469725 sequence 18 version 4
+[I] <MMKV_IO.cpp:136::loadFromFile> loaded [mmkv.default] with 5 key-values
+[I] <MemoryFile.cpp:98::open> open fd[0x13a], /home/mteltn/.config/QQ/global/nt_data/mmkv/nt_mmkv_login_logout_united_config
+[I] <MemoryFile.cpp:98::open> open fd[0x13d], /home/mteltn/.config/QQ/global/nt_data/mmkv/nt_mmkv_login_logout_united_config.crc
+[I] <MMKV_IO.cpp:213::loadMetaInfoAndCheck> meta file [nt_mmkv_login_logout_united_config] has flag [0]
+[I] <MMKV_IO.cpp:87::loadFromFile> loading [nt_mmkv_login_logout_united_config] with 259 actual size, file size 4096, InterProcess 1, meta info version:4
+[I] <MMKV_IO.cpp:92::loadFromFile> loading [nt_mmkv_login_logout_united_config] with crc 208568953 sequence 1 version 4
+[I] <MMKV_IO.cpp:136::loadFromFile> loaded [nt_mmkv_login_logout_united_config] with 1 key-values
+[I] <MMKV_IO.cpp:516::writeActualSize> [nt_mmkv_global_misc] increase sequence to 254, crc 3819358985, actualSize 1193
+[I] <MMKV.cpp:1178::sync> MMKV::sync, SyncFlag = 1
+d3ed7c6a0c936be1fecf00bbbacfab8dd17d947786534269038a773b5b8c298a
+165ab67d324e510fea8b87911624f7a4193d013c9a61ce58fcdd204850c7043a
+36e8e96038733051b73e140b1d9f06289634736b183ae73639418297c3716987
+1513138e2de54dd9d8d8953ac7cd8e75e009e21288d62ea692fbfffee27c135f
+2d469f3b932e1251b680d0419d3b0fa38cf52c8f72dafc8d95dbb19f62599b21
+7059049abfad1059f706fe5f1fb90a6474d09ca17c4b8a05cacd4117ababedc2
+e5966f9d26ccfda64240f9c52e8eeec8b8de6c450794380df0ea60b2e47e40a8
+c44791220015469db3599c25542dd922b4115328510ba5d9531cb2499fd1136a
+281f466273ed7d629d4e6053055c72863a94a5daeea169368a508de97b2756b5
+50841703dd134cbbc8572a194556e8bccf7145e14c14ddb8af5a2ead4066497b
+[1][723554595]DroppedFrame(1): host_id=2, time=722654075, latest_seq=32, interval=16666
+[1][723554637]DroppedFrame(2): host_id=2, time=722770737, latest_seq=39, interval=16666
+[1][723554646]DroppedFrame(3): host_id=2, time=722887399, latest_seq=46, interval=16666
+[1][723554657]DroppedFrame(4): host_id=2, time=723004061, latest_seq=53, interval=16666
+[1][723554665]DroppedFrame(5): host_id=2, time=723120723, latest_seq=60, interval=16666
+[1][723554672]DroppedFrame(6): host_id=2, time=723237385, latest_seq=67, interval=16666
+[1][723554681]DroppedFrame(7): host_id=2, time=723354047, latest_seq=74, interval=16666
+[1][723554688]DroppedFrame(8): host_id=2, time=723470709, latest_seq=81, interval=16666
+[1][724571171]DroppedFrame(9): host_id=2, time=723670701, latest_seq=93, interval=16666
+[1][724571212]DroppedFrame(10): host_id=2, time=723787363, latest_seq=100, interval=16666
+[1][724571220]DroppedFrame(11): host_id=2, time=723904025, latest_seq=107, interval=16666
+[1][724571224]DroppedFrame(12): host_id=2, time=724020687, latest_seq=114, interval=16666
+[1][724571232]DroppedFrame(13): host_id=2, time=724137349, latest_seq=121, interval=16666
+[1][724571243]DroppedFrame(14): host_id=2, time=724254011, latest_seq=128, interval=16666
+[1][724571247]DroppedFrame(15): host_id=2, time=724370673, latest_seq=135, interval=16666
+[1][724571255]DroppedFrame(16): host_id=2, time=724487335, latest_seq=142, interval=16666
+10:23:39.604 › [1a29b8fa3b9][QQ hotUpdate] ------------ app 启动分界线 ------------
+10:23:39.616 › [1a29b8fa3b9][QQ hotUpdate] hotUpdateApi checkHasMultipleQQ:  false
+10:23:39.616 › [1a29b8fa3b9][QQ hotUpdate] hotUpdateApi clearOldVersions start
+10:23:39.617 › [1a29b8fa3b9][QQ hotUpdate] {
+  "baseVersion": "3.2.31-51102",
+  "curVersion": "3.2.36-55173",
+  "prevVersion": "3.2.34-53644",
+  "onErrorVersions": [],
+  "buildId": "51102",
+  "unzipRetryCount": 0,
+  "readyVersion": "",
+  "readyInstaller": "",
+  "retryTimes": 0,
+  "notarized": false
+}
+10:23:39.617 › [1a29b8fa3b9][QQ hotUpdate] dnsDefaultOrder:verbatim
+10:23:39.618 › [1a29b8fa3b9][QQ hotUpdate] ----- startAutoUpdate curVersion: 3.2.36-55173 -----
+10:23:39.761 › [1a29b8fa3b9][QQ hotUpdate] hotUpdateApi getReadyVersionConfig suc 
+10:23:39.762 › [1a29b8fa3b9][QQ hotUpdate] hotUpdateApi getUpdateStatus:  false
+10:23:39.768 › [1a29b8fa3b9][QQ hotUpdate] hotUpdateApi checkHasMultipleQQ:  false
+10:23:39.769 › [1a29b8fa3b9][QQ hotUpdate] hotUpdateApi start check  3.2.36-55723  IsOnErrorVersion
+10:23:39.769 › [1a29b8fa3b9][QQ hotUpdate] hotUpdateApi checkIsOnErrorVersion result: false
+10:23:39.770 › [1a29b8fa3b9][QQ hotUpdate] [startAutoUpdate] is fullUpdate: false
+10:23:39.803 › [1a29b8fa3b9][QQ hotUpdate] hotUpdateApi checkHasEnoughSpace start /hotUpdate_new/release/linux-x64/3.2.36-55723/4f229794/3.2.36-55723.zip.zip
+10:23:39.804 › [1a29b8fa3b9][QQ hotUpdate] hotUpdateApi checkHasEnoughSpace err {
+  message: 'connect ECONNREFUSED 127.0.0.1:7897',
+  name: 'Error',
+  stack: 'Error: connect ECONNREFUSED 127.0.0.1:7897\n' +
+    '    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)',
+  config: {
+    transitional: {
+      silentJSONParsing: true,
+      forcedJSONParsing: true,
+      clarifyTimeoutError: false
+    },
+    adapter: '[function] function () { [native code] }',
+    transformRequest: [ '[function] function () { [native code] }' ],
+    transformResponse: [ '[function] function () { [native code] }' ],
+    timeout: 0,
+    xsrfCookieName: 'XSRF-TOKEN',
+    xsrfHeaderName: 'X-XSRF-TOKEN',
+    maxContentLength: -1,
+    maxBodyLength: -1,
+    env: { FormData: '[function] function d() { [native code] }' },
+    validateStatus: '[function] function validateStatus() { [native code] }',
+    headers: {
+      Accept: 'application/json, text/plain, */*',
+      'User-Agent': 'axios/0.27.2',
+      host: 'qqpatch.gtimg.cn'
+    },
+    method: 'head',
+    url: 'https://qqpatch.gtimg.cn/hotUpdate_new/release/linux-x64/3.2.36-55723/4f229794/3.2.36-55723.zip.zip'
+  },
+  code: 'ECONNREFUSED',
+  status: null
+}
+10:23:39.807 › [1a29b8fa3b9][QQ hotUpdate] hotUpdateApi getUpdateStatus:  false
+10:23:39.808 › [1a29b8fa3b9][QQ hotUpdate] hotUpdateApi getUpdateStatus:  IDLE
+10:23:39.808 › [1a29b8fa3b9][QQ hotUpdate] hotUpdateApi start check  3.2.36-55723  IsReadyVersion: false
+10:23:39.809 › [1a29b8fa3b9][QQ hotUpdate] hotUpdateApi checkDownloadVersionDirExist is: false  dir: /home/mteltn/.config/QQ/versions/3.2.36-55723
+8ec7db918fb3adb7331a84e88792a8cf2ba98dae07b4ddc83b75a3fa1686cae9
+[1][725588252]DroppedFrame(17): host_id=2, time=724687327, latest_seq=154, interval=16666
+[1][725588268]DroppedFrame(18): host_id=2, time=724803989, latest_seq=161, interval=16666
+[1][725588273]DroppedFrame(19): host_id=2, time=724920651, latest_seq=168, interval=16666
+[1][725588277]DroppedFrame(20): host_id=2, time=725037313, latest_seq=175, interval=16666
+[1][725588291]DroppedFrame(21): host_id=2, time=725153975, latest_seq=182, interval=16666
+[1][725588296]DroppedFrame(22): host_id=2, time=725270637, latest_seq=189, interval=16666
+[1][725588301]DroppedFrame(23): host_id=2, time=725387299, latest_seq=196, interval=16666
+[1][725588306]DroppedFrame(24): host_id=2, time=725503961, latest_seq=203, interval=16666
+10:23:40.811 › [1a29b8fa3b9][QQ hotUpdate] hotUpdateApi deleteNewVersionDir is: false  dir: /home/mteltn/.config/QQ/versions/3.2.36-55723
+10:23:40.812 › [1a29b8fa3b9][QQ hotUpdate] hotUpdateApi clearOldVersions skip, too frequent. lastClearTime: 1797906219610 now: 1797906220812
+10:23:40.812 › [1a29b8fa3b9][QQ hotUpdate] hotUpdateApi start initStatus
+10:23:40.812 › [1a29b8fa3b9][QQ hotUpdate] onStatusChanged status:  IDLE
+10:23:40.812 › [1a29b8fa3b9][QQ hotUpdate] hotUpdateApi start updateInfo:  {
+  packageUrl: '/hotUpdate_new/release/linux-x64/3.2.36-55723/4f229794/3.2.36-55723.zip.zip',
+  fruitadeUrl: '',
+  patchUrl: '/hotUpdate_new/release/linux-x64/3.2.36-55723/4f229794/3.2.36-55173-3.2.36-55723.patch',
+  newVersion: '3.2.36-55723',
+  curVersion: '3.2.36-55173',
+  newVersionPackageMD5: 'b58014a6a0dabde7fb813613d33d3dcd',
+  useStreamUnzip: true,
+  tryIpv6first: true
+}
+10:23:40.813 › [1a29b8fa3b9][QQ hotUpdate] onUpdateStart updateInfo:  {
+  packageUrl: '/hotUpdate_new/release/linux-x64/3.2.36-55723/4f229794/3.2.36-55723.zip.zip',
+  fruitadeUrl: '',
+  patchUrl: '/hotUpdate_new/release/linux-x64/3.2.36-55723/4f229794/3.2.36-55173-3.2.36-55723.patch',
+  newVersion: '3.2.36-55723',
+  curVersion: '3.2.36-55173',
+  newVersionPackageMD5: 'b58014a6a0dabde7fb813613d33d3dcd',
+  useStreamUnzip: true,
+  tryIpv6first: true
+}
+10:23:40.813 › [1a29b8fa3b9][QQ hotUpdate] onChainStatusChanged chainName: CHECK_NEW_VERSION_PACKAGE  status:  start
+10:23:40.813 › [1a29b8fa3b9][QQ hotUpdate] onChainStatusChanged chainName: CHECK_NEW_VERSION_PACKAGE  status:  skip
+10:23:40.813 › [1a29b8fa3b9][QQ hotUpdate] onChainStatusChanged chainName: CHECK_NEW_VERSION2ZIP_PACKAGE  status:  start
+10:23:40.813 › [1a29b8fa3b9][QQ hotUpdate] onChainStatusChanged chainName: CHECK_NEW_VERSION2ZIP_PACKAGE  status:  skip
+10:23:40.813 › [1a29b8fa3b9][QQ hotUpdate] onChainStatusChanged chainName: CHECK_PATCH_UPDATE  status:  start
+10:23:40.815 › [1a29b8fa3b9][QQ hotUpdate] log error errorInfo: { type: 'FETCH_URL_FAILED', chainName: 'CHECK_PATCH_UPDATE' }
+10:23:40.815 › [1a29b8fa3b9][QQ hotUpdate] onChainStatusChanged chainName: CHECK_PATCH_UPDATE  status:  skip
+10:23:40.815 › [1a29b8fa3b9][QQ hotUpdate] onChainStatusChanged chainName: CHECK_FRUITADE_UPDATE  status:  start
+10:23:40.815 › [1a29b8fa3b9][QQ hotUpdate] onChainStatusChanged chainName: CHECK_FRUITADE_UPDATE  status:  skip
+10:23:40.815 › [1a29b8fa3b9][QQ hotUpdate] onChainStatusChanged chainName: CHECK_FULL_DOWNLOAD_UPDATE  status:  start
+10:23:40.859 › [1a29b8fa3b9][QQ hotUpdate] addressStatusChanged:  {
+  status: 'start',
+  tryIpv6first: true,
+  ipv6SupportResult: {
+    remoteSupport: true,
+    localAgentSupport: true,
+    tryConnectAddress: '240e:93c:102:13:3e::1b',
+    timeCostGetAddress: 5,
+    timeCostLocalAgent: 39
+  },
+  retryTimes: 1
+}
+10:23:40.860 › [1a29b8fa3b9][QQ hotUpdate] onStatusChanged status:  DOWNLOADING
+10:23:40.861 › [1a29b8fa3b9][QQ hotUpdate] addressStatusChanged:  {
+  status: 'error',
+  tryIpv6first: true,
+  ipv6SupportResult: {
+    remoteSupport: true,
+    localAgentSupport: true,
+    tryConnectAddress: '240e:93c:102:13:3e::1b',
+    timeCostGetAddress: 5,
+    timeCostLocalAgent: 39
+  },
+  retryTimes: 1,
+  errorCode: 'ECONNREFUSED'
+}
+10:23:40.861 › [1a29b8fa3b9][QQ hotUpdate] onStatusChanged status:  FAIL
+10:23:40.863 › [1a29b8fa3b9][QQ hotUpdate] log error errorInfo: {
+  type: 'DOWNLOAD_ERROR',
+  error: {
+    message: 'connect ECONNREFUSED 127.0.0.1:7897',
+    name: 'Error',
+    stack: 'Error: connect ECONNREFUSED 127.0.0.1:7897\n' +
+      '    at r.from (/home/mteltn/.config/QQ/versions/3.2.36-55173/application.asar/node-plugin.background.js)\n' +
+      '    at k.<anonymous> (/home/mteltn/.config/QQ/versions/3.2.36-55173/application.asar/node-plugin.background.js)\n' +
+      '    at k.emit (node:events:508:28)\n' +
+      '    at ClientRequest.<anonymous> (/home/mteltn/.config/QQ/versions/3.2.36-55173/application.asar/node-plugin.background.js)\n' +
+      '    at ClientRequest.emit (node:events:508:28)\n' +
+      '    at emitErrorEvent (node:_http_client:108:11)\n' +
+      '    at Socket.socketErrorListener (node:_http_client:575:5)\n' +
+      '    at Socket.emit (node:events:508:28)\n' +
+      '    at emitErrorNT (node:internal/streams/destroy:170:8)\n' +
+      '    at emitErrorCloseNT (node:internal/streams/destroy:129:3)',
+    config: {
+      transitional: [Object],
+      adapter: [Array],
+      transformRequest: [Array],
+      transformResponse: [Array],
+      timeout: 0,
+      xsrfCookieName: 'XSRF-TOKEN',
+      xsrfHeaderName: 'X-XSRF-TOKEN',
+      maxContentLength: -1,
+      maxBodyLength: -1,
+      env: [Object],
+      validateStatus: '[function] function validateStatus() { [native code] }',
+      headers: [Object],
+      httpAgent: [Object],
+      httpsAgent: [Object],
+      method: 'head',
+      url: 'https://qqpatch.gtimg.cn/hotUpdate_new/release/linux-x64/3.2.36-55723/4f229794/3.2.36-55723.zip.zip'
+    },
+    code: 'ECONNREFUSED',
+    status: null
+  },
+  chainName: 'CHECK_FULL_DOWNLOAD_UPDATE'
+}
+10:23:40.869 › [1a29b8fa3b9][QQ hotUpdate] onChainStatusChanged chainName: CHECK_FULL_DOWNLOAD_UPDATE  status:  end
+10:23:40.869 › [1a29b8fa3b9][QQ hotUpdate] onStatusChanged status:  FAIL
+10:23:40.870 › [1a29b8fa3b9][QQ hotUpdate] onUpdateError:  {
+  error: {
+    type: 'DOWNLOAD_ERROR',
+    error: {
+      message: 'connect ECONNREFUSED 127.0.0.1:7897',
+      name: 'Error',
+      stack: 'Error: connect ECONNREFUSED 127.0.0.1:7897\n' +
+        '    at r.from (/home/mteltn/.config/QQ/versions/3.2.36-55173/application.asar/node-plugin.background.js)\n' +
+        '    at k.<anonymous> (/home/mteltn/.config/QQ/versions/3.2.36-55173/application.asar/node-plugin.background.js)\n' +
+        '    at k.emit (node:events:508:28)\n' +
+        '    at ClientRequest.<anonymous> (/home/mteltn/.config/QQ/versions/3.2.36-55173/application.asar/node-plugin.background.js)\n' +
+        '    at ClientRequest.emit (node:events:508:28)\n' +
+        '    at emitErrorEvent (node:_http_client:108:11)\n' +
+        '    at Socket.socketErrorListener (node:_http_client:575:5)\n' +
+        '    at Socket.emit (node:events:508:28)\n' +
+        '    at emitErrorNT (node:internal/streams/destroy:170:8)\n' +
+        '    at emitErrorCloseNT (node:internal/streams/destroy:129:3)',
+      config: [Object],
+      code: 'ECONNREFUSED',
+      status: null
+    },
+    chainName: 'CHECK_FULL_DOWNLOAD_UPDATE'
+  },
+  errorStack: [
+    { type: 'FETCH_URL_FAILED', chainName: 'CHECK_PATCH_UPDATE' },
+    {
+      type: 'DOWNLOAD_ERROR',
+      error: [Object],
+      chainName: 'CHECK_FULL_DOWNLOAD_UPDATE'
+    }
+  ]
+}
+06996dc11c7be24a4440f1181ec732483dfb6d04739d2db9b6a3f1acff7120d4
+[BuglyManager.cpp][UploadBugly][107]!!!in UploadBugly.
+[NativeCrashHandler.cpp][getCrashDetailBeanFromRecord][52]!!!! in NativeCrashHandler getCrashDetailBeanFromRecord, open file error!!!,dumpFilePath:/home/mteltn/.config/QQ/crash_files/rqd_record.eup.
+[NativeCrashHandler.cpp][uploadCrashEvent][331]get null crashDetailBean, return!
+965f781cc7675d5a405d7a47563fbe08e660dd137f6152e5fec8552d13b31710
+7b29048afedd30555635a6ad122f011caee7f8faf59d6abc0aedf58a00b8d007
+[1][744028551]DroppedFrame(1): host_id=1, time=743979311, latest_seq=3245, interval=6948
+65b2d1d844b3a5b287687c2136d27797d4eada502880d2aaee32b40bc69791af
+2f8ccd5e28e95481eed9a1d1a53a0769b0cbad4ddfbe00672b08fe1406715122
+650937ed4f5f01aac18600651aff5f946139f1901512de98c6da094518d03db7
+64f4a1efd063f3f4a9c49c5c00c43035609d63a9c0daec227aba2e3a262e7323
+472cd21db3724285f891895766b1ce9255b3ee402fb6d611fb1e3b486ca91f6f
+b16321062dbbf1edf5db47d4af2252b1f8bfb7387a5ba0b7ce4a7aaf9cb6b5f0
+[32813:32821:1222/102544.303028:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+7ce2170d779e7219148820e98c8ddccb56f150aca87705bb6707cff5621b05e4
+[32813:32821:1222/102617.426083:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/102617.578469:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/102617.867794:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/102618.550894:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/102618.881276:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/102619.035441:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/102619.557908:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/102619.664703:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/102621.838158:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/102630.277041:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/102631.494992:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/102632.161884:ERROR:services/network/p2p/socket_manager.cc:146] Failed to resolve address for hw-v2-web-player-tracker.biliapi.net., errorcode: -105
+[58308:45:1222/102632.231291:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[32813:32821:1222/102632.945261:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/102632.993231:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/102633.297417:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/102633.815904:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/102633.946900:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/102637.049651:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/102637.520577:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/103243.003308:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/103244.115835:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/103309.001033:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/103309.157503:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/103309.547384:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/103311.015423:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/103312.475963:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/103313.647505:ERROR:services/network/p2p/socket_manager.cc:146] Failed to resolve address for hw-v2-web-player-tracker.biliapi.net., errorcode: -105
+[58308:45:1222/103313.704083:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[32813:32821:1222/103314.282198:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/103319.206609:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/103320.818687:ERROR:services/network/p2p/socket_manager.cc:146] Failed to resolve address for hw-v2-web-player-tracker.biliapi.net., errorcode: -105
+[32813:32821:1222/103321.740797:ERROR:services/network/p2p/socket_manager.cc:146] Failed to resolve address for hw-v2-web-player-tracker.biliapi.net., errorcode: -105
+[32813:32821:1222/103325.088109:ERROR:services/network/p2p/socket_manager.cc:146] Failed to resolve address for hw-v2-web-player-tracker.biliapi.net., errorcode: -105
+[32813:32821:1222/103327.530040:ERROR:services/network/p2p/socket_manager.cc:146] Failed to resolve address for hw-v2-web-player-tracker.biliapi.net., errorcode: -105
+[32813:32821:1222/103328.882832:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/103328.944950:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/103329.110190:ERROR:services/network/p2p/socket_manager.cc:146] Failed to resolve address for hw-v2-web-player-tracker.biliapi.net., errorcode: -105
+[32813:32821:1222/103330.342853:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/103331.897661:ERROR:services/network/p2p/socket_manager.cc:146] Failed to resolve address for hw-v2-web-player-tracker.biliapi.net., errorcode: -105
+[32813:32821:1222/103332.125744:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/103332.375178:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/103332.748516:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/103333.906314:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/103336.656013:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[I] <MMKV_IO.cpp:516::writeActualSize> [nt_mmkv_united_config_no_login_v3] increase sequence to 178, crc 2217662075, actualSize 16272
+[I] <MMKV.cpp:1178::sync> MMKV::sync, SyncFlag = 1
+[58821:77:1222/103510.296796:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[58821:77:1222/103510.297686:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[58821:77:1222/103510.719699:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[58821:77:1222/103545.245434:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[58821:77:1222/103601.572018:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[32813:32821:1222/103642.045899:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/103642.097043:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/103643.026731:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/103643.075826:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/103658.791604:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/103658.907275:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/103701.667960:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/103702.245692:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[65917:72:1222/103706.560770:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[32813:32821:1222/103729.676280:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/103740.655788:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/103740.741440:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/103743.023348:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/103833.000294:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/103837.613681:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+73962a42c5e58df407ea4f095013c52a9105e8213abae0ecc8046a2160afa783
+[32813:32821:1222/103837.727927:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/103839.160356:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/103839.234823:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/103841.281465:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[70164:62:1222/103841.519781:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[70164:62:1222/103841.520035:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[70164:62:1222/103915.127292:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[70164:62:1222/103920.232340:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[70164:62:1222/103931.802214:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[70164:62:1222/103931.802786:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[70164:62:1222/103931.803048:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[70164:62:1222/103957.878335:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[70164:62:1222/103958.191489:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[70164:62:1222/103959.100267:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[70164:62:1222/103959.101410:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[70164:62:1222/104000.005343:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[70164:62:1222/104010.635166:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[32813:32821:1222/104014.290818:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/104014.754753:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[70164:62:1222/104130.079443:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[32813:32821:1222/104141.672992:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/104156.298460:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/104157.370477:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/104157.617802:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/104159.089264:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/104200.419643:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/104322.064330:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32764:32793:1222/104345.013161:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:478] ConnectionHandler failed with net error: -2
+[32813:32821:1222/104415.956339:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/104416.023055:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/104416.068986:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/104416.069093:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/104416.190744:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/104418.214464:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/104423.281677:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32813:32821:1222/104435.940210:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[32811:32864:1222/104702.258686:ERROR:components/viz/service/display/display.cc:271] Frame latency is negative: -0.009 ms
+[76995:56:1222/104912.210551:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[76995:56:1222/104920.564498:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[83271:80:1222/105242.401806:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[83271:80:1222/105242.402926:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[83271:80:1222/105316.539015:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+b1ffd41dca2c04e3e184ed05d06a38a88c6661c23a31f0223d23f5d69764a829
+1a25c7ec71d6f762d1e50b4522a1256db6c65408e3ae94763bbb067b602f714d
+9d49c9bd34330517cf86ee456e79d48d2ba30832294f4450b4e798c05b68c3eb
+[83271:80:1222/105403.767680:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[83271:80:1222/105403.774830:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[83271:80:1222/105404.429069:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[84074:94:1222/105514.496909:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[84074:94:1222/105521.270206:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[84074:94:1222/105521.270579:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[84074:94:1222/105526.352290:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[84074:94:1222/105535.693273:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[84074:94:1222/105535.694123:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[84074:94:1222/105604.847512:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[84074:94:1222/105604.848210:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[84074:94:1222/105613.703889:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[84074:94:1222/105632.044961:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[86159:67:1222/110216.279317:ERROR:third_party/webrtc/media/sctp/dcsctp_transport.cc:551] DcSctpTransport1->OnError(error=WRONG_SEQUENCE, message=Unable to send message as the socket is shutting down).
+[86159:67:1222/110216.279474:ERROR:third_party/webrtc/media/sctp/dcsctp_transport.cc:395] DcSctpTransport1->SendData(...): send() failed with error ERROR_SHUTTING_DOWN.
+[86159:67:1222/110216.279500:ERROR:third_party/webrtc/pc/sctp_data_channel.cc:979] Closing the DataChannel due to a failure to send data, send_result = NETWORK_ERROR:ERROR_SHUTTING_DOWN
+[86159:1:1222/110216.281517:ERROR:third_party/blink/renderer/modules/peerconnection/rtc_data_channel.cc:753] DataChannel error: "Failure to send data", code: 65535
+[86159:1:1222/110216.283251:ERROR:third_party/blink/renderer/modules/peerconnection/rtc_data_channel.cc:885] Send failed: NETWORK_ERROR
+[86159:67:1222/110217.653927:ERROR:third_party/webrtc/media/sctp/dcsctp_transport.cc:551] DcSctpTransport5->OnError(error=WRONG_SEQUENCE, message=Unable to send message as the socket is shutting down).
+[86159:67:1222/110217.654101:ERROR:third_party/webrtc/media/sctp/dcsctp_transport.cc:395] DcSctpTransport5->SendData(...): send() failed with error ERROR_SHUTTING_DOWN.
+[86159:67:1222/110217.654128:ERROR:third_party/webrtc/pc/sctp_data_channel.cc:979] Closing the DataChannel due to a failure to send data, send_result = NETWORK_ERROR:ERROR_SHUTTING_DOWN
+[86159:1:1222/110217.654253:ERROR:third_party/blink/renderer/modules/peerconnection/rtc_data_channel.cc:753] DataChannel error: "Failure to send data", code: 65535
+[86159:1:1222/110217.655706:ERROR:third_party/blink/renderer/modules/peerconnection/rtc_data_channel.cc:885] Send failed: NETWORK_ERROR
+8ebe5118bc07a09be76fa44cb116e1fa62871a5cdcd22a799acf660259f931cf
+821780e5af9ebf214397f1fe5ab8afed1901bae4f805510ecb17c19a2954f573
+[86159:66:1222/110557.050471:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[86159:66:1222/110710.957823:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[86159:66:1222/110710.958922:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+e9c30ecb6c29770b3408efd2d6ad87c8d1027a21d14bbeb5d04ab2eec087578a
+[32813:32821:1222/111440.773261:ERROR:services/network/p2p/socket_manager.cc:146] Failed to resolve address for hw-v2-web-player-tracker.biliapi.net., errorcode: -105
+[32813:32821:1222/111445.571937:ERROR:services/network/p2p/socket_manager.cc:146] Failed to resolve address for hw-v2-web-player-tracker.biliapi.net., errorcode: -105
+[88881:86:1222/111518.271662:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[88881:86:1222/111552.143582:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[88881:86:1222/111557.708703:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[88881:86:1222/111558.433186:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[88881:86:1222/111603.494094:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[88881:86:1222/111606.223680:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[90877:67:1222/111617.001876:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[90877:67:1222/111657.570306:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[90877:67:1222/111722.354465:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[90877:67:1222/111725.163906:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[90877:67:1222/111725.164312:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[90877:67:1222/111725.164536:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[90877:67:1222/111725.164781:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[90877:67:1222/111725.164978:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[90877:67:1222/111725.165162:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[90877:67:1222/111727.956502:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[90877:67:1222/111733.785435:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[90877:67:1222/111733.785917:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[90877:67:1222/111805.475798:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[90877:67:1222/111805.476075:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[90877:67:1222/111805.476154:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[90877:67:1222/111805.550469:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[76956:67:1222/111923.035376:ERROR:third_party/webrtc/pc/sdp_offer_answer.cc:3538] AddIceCandidate: ICE candidates can't be added without any remote session description.
+[76956:68:1222/112011.918573:ERROR:third_party/webrtc/p2p/dtls/dtls_transport.cc:867] DtlsTransport[0|1|R_]: OnWritableState() called in state DtlsTransportState::kClosed.
+553bd2ae3598ea82e51a6147019f971690e5f4f081ada3be207012e30ba744ea
+bf51384e30098bc567726723a7718d3be4caecdc63670171a0bb7475f5198ffd
+fe23add33e9336fe24778a8cd57d824ccab84ca5b67fbbdcc98d52a8b8f73663
+3c3b620bc97ce2e720e9911517a01ce1811a77ce46f48071ef1c3c4d8c67a083
+11:23:40.816 › [1a29b8fa3b9][QQ hotUpdate] ----- startAutoUpdate curVersion: 3.2.36-55173 -----
+11:23:41.015 › [1a29b8fa3b9][QQ hotUpdate] hotUpdateApi getReadyVersionConfig suc 
+11:23:41.016 › [1a29b8fa3b9][QQ hotUpdate] hotUpdateApi getUpdateStatus:  false
+11:23:41.022 › [1a29b8fa3b9][QQ hotUpdate] hotUpdateApi checkHasMultipleQQ:  false
+11:23:41.023 › [1a29b8fa3b9][QQ hotUpdate] hotUpdateApi start check  3.2.36-55723  IsOnErrorVersion
+11:23:41.023 › [1a29b8fa3b9][QQ hotUpdate] hotUpdateApi checkIsOnErrorVersion result: false
+11:23:41.024 › [1a29b8fa3b9][QQ hotUpdate] [startAutoUpdate] is fullUpdate: false
+11:23:41.055 › [1a29b8fa3b9][QQ hotUpdate] hotUpdateApi checkHasEnoughSpace start /hotUpdate_new/release/linux-x64/3.2.36-55723/4f229794/3.2.36-55723.zip.zip
+11:23:41.056 › [1a29b8fa3b9][QQ hotUpdate] hotUpdateApi checkHasEnoughSpace err {
+  message: 'connect ECONNREFUSED 127.0.0.1:7897',
+  name: 'Error',
+  stack: 'Error: connect ECONNREFUSED 127.0.0.1:7897\n' +
+    '    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)',
+  config: {
+    transitional: {
+      silentJSONParsing: true,
+      forcedJSONParsing: true,
+      clarifyTimeoutError: false
+    },
+    adapter: '[function] function () { [native code] }',
+    transformRequest: [ '[function] function () { [native code] }' ],
+    transformResponse: [ '[function] function () { [native code] }' ],
+    timeout: 0,
+    xsrfCookieName: 'XSRF-TOKEN',
+    xsrfHeaderName: 'X-XSRF-TOKEN',
+    maxContentLength: -1,
+    maxBodyLength: -1,
+    env: { FormData: '[function] function d() { [native code] }' },
+    validateStatus: '[function] function validateStatus() { [native code] }',
+    headers: {
+      Accept: 'application/json, text/plain, */*',
+      'User-Agent': 'axios/0.27.2',
+      host: 'qqpatch.gtimg.cn'
+    },
+    method: 'head',
+    url: 'https://qqpatch.gtimg.cn/hotUpdate_new/release/linux-x64/3.2.36-55723/4f229794/3.2.36-55723.zip.zip'
+  },
+  code: 'ECONNREFUSED',
+  status: null
+}
+11:23:41.057 › [1a29b8fa3b9][QQ hotUpdate] hotUpdateApi getUpdateStatus:  false
+11:23:41.057 › [1a29b8fa3b9][QQ hotUpdate] hotUpdateApi getUpdateStatus:  FAIL
+11:23:41.058 › [1a29b8fa3b9][QQ hotUpdate] hotUpdateApi start check  3.2.36-55723  IsReadyVersion: false
+11:23:41.058 › [1a29b8fa3b9][QQ hotUpdate] hotUpdateApi checkDownloadVersionDirExist is: false  dir: /home/mteltn/.config/QQ/versions/3.2.36-55723
+11:23:42.060 › [1a29b8fa3b9][QQ hotUpdate] hotUpdateApi deleteNewVersionDir is: false  dir: /home/mteltn/.config/QQ/versions/3.2.36-55723
+11:23:42.063 › [1a29b8fa3b9][QQ hotUpdate] hotUpdateApi start initStatus
+11:23:42.063 › [1a29b8fa3b9][QQ hotUpdate] onStatusChanged status:  IDLE
+11:23:42.063 › [1a29b8fa3b9][QQ hotUpdate] hotUpdateApi start updateInfo:  {
+  packageUrl: '/hotUpdate_new/release/linux-x64/3.2.36-55723/4f229794/3.2.36-55723.zip.zip',
+  fruitadeUrl: '',
+  patchUrl: '',
+  newVersion: '3.2.36-55723',
+  curVersion: '3.2.36-55173',
+  newVersionPackageMD5: 'b58014a6a0dabde7fb813613d33d3dcd',
+  useStreamUnzip: true,
+  tryIpv6first: true
+}
+11:23:42.063 › [1a29b8fa3b9][QQ hotUpdate] onUpdateStart updateInfo:  {
+  packageUrl: '/hotUpdate_new/release/linux-x64/3.2.36-55723/4f229794/3.2.36-55723.zip.zip',
+  fruitadeUrl: '',
+  patchUrl: '',
+  newVersion: '3.2.36-55723',
+  curVersion: '3.2.36-55173',
+  newVersionPackageMD5: 'b58014a6a0dabde7fb813613d33d3dcd',
+  useStreamUnzip: true,
+  tryIpv6first: true
+}
+11:23:42.063 › [1a29b8fa3b9][QQ hotUpdate] onChainStatusChanged chainName: CHECK_NEW_VERSION_PACKAGE  status:  start
+11:23:42.063 › [1a29b8fa3b9][QQ hotUpdate] onChainStatusChanged chainName: CHECK_NEW_VERSION_PACKAGE  status:  skip
+11:23:42.064 › [1a29b8fa3b9][QQ hotUpdate] onChainStatusChanged chainName: CHECK_NEW_VERSION2ZIP_PACKAGE  status:  start
+11:23:42.064 › [1a29b8fa3b9][QQ hotUpdate] onChainStatusChanged chainName: CHECK_NEW_VERSION2ZIP_PACKAGE  status:  skip
+11:23:42.064 › [1a29b8fa3b9][QQ hotUpdate] onChainStatusChanged chainName: CHECK_PATCH_UPDATE  status:  start
+11:23:42.064 › [1a29b8fa3b9][QQ hotUpdate] onChainStatusChanged chainName: CHECK_PATCH_UPDATE  status:  skip
+11:23:42.064 › [1a29b8fa3b9][QQ hotUpdate] onChainStatusChanged chainName: CHECK_FRUITADE_UPDATE  status:  start
+11:23:42.064 › [1a29b8fa3b9][QQ hotUpdate] onChainStatusChanged chainName: CHECK_FRUITADE_UPDATE  status:  skip
+11:23:42.064 › [1a29b8fa3b9][QQ hotUpdate] onChainStatusChanged chainName: CHECK_FULL_DOWNLOAD_UPDATE  status:  start
+11:23:42.066 › [1a29b8fa3b9][QQ hotUpdate] hotUpdateApi checkHasMultipleQQ:  false
+11:23:42.067 › [1a29b8fa3b9][QQ hotUpdate] hotUpdateApi clearOldVersions start
+11:23:43.064 › [1a29b8fa3b9][QQ hotUpdate] addressStatusChanged:  {
+  status: 'start',
+  tryIpv6first: true,
+  ipv6SupportResult: {
+    remoteSupport: false,
+    localAgentSupport: false,
+    timeCostGetAddress: 1000,
+    timeCostLocalAgent: 0
+  },
+  retryTimes: 1
+}
+11:23:43.064 › [1a29b8fa3b9][QQ hotUpdate] onStatusChanged status:  DOWNLOADING
+11:23:43.066 › [1a29b8fa3b9][QQ hotUpdate] addressStatusChanged:  {
+  status: 'error',
+  tryIpv6first: true,
+  ipv6SupportResult: {
+    remoteSupport: false,
+    localAgentSupport: false,
+    timeCostGetAddress: 1000,
+    timeCostLocalAgent: 0
+  },
+  retryTimes: 1,
+  errorCode: 'ECONNREFUSED'
+}
+11:23:43.066 › [1a29b8fa3b9][QQ hotUpdate] onStatusChanged status:  FAIL
+11:23:43.067 › [1a29b8fa3b9][QQ hotUpdate] log error errorInfo: {
+  type: 'DOWNLOAD_ERROR',
+  error: {
+    message: 'connect ECONNREFUSED 127.0.0.1:7897',
+    name: 'Error',
+    stack: 'Error: connect ECONNREFUSED 127.0.0.1:7897\n' +
+      '    at r.from (/home/mteltn/.config/QQ/versions/3.2.36-55173/application.asar/node-plugin.background.js)\n' +
+      '    at k.<anonymous> (/home/mteltn/.config/QQ/versions/3.2.36-55173/application.asar/node-plugin.background.js)\n' +
+      '    at k.emit (node:events:508:28)\n' +
+      '    at ClientRequest.<anonymous> (/home/mteltn/.config/QQ/versions/3.2.36-55173/application.asar/node-plugin.background.js)\n' +
+      '    at ClientRequest.emit (node:events:508:28)\n' +
+      '    at emitErrorEvent (node:_http_client:108:11)\n' +
+      '    at Socket.socketErrorListener (node:_http_client:575:5)\n' +
+      '    at Socket.emit (node:events:508:28)\n' +
+      '    at emitErrorNT (node:internal/streams/destroy:170:8)\n' +
+      '    at emitErrorCloseNT (node:internal/streams/destroy:129:3)',
+    config: {
+      transitional: [Object],
+      adapter: [Array],
+      transformRequest: [Array],
+      transformResponse: [Array],
+      timeout: 0,
+      xsrfCookieName: 'XSRF-TOKEN',
+      xsrfHeaderName: 'X-XSRF-TOKEN',
+      maxContentLength: -1,
+      maxBodyLength: -1,
+      env: [Object],
+      validateStatus: '[function] function validateStatus() { [native code] }',
+      headers: [Object],
+      method: 'head',
+      url: 'https://qqpatch.gtimg.cn/hotUpdate_new/release/linux-x64/3.2.36-55723/4f229794/3.2.36-55723.zip.zip'
+    },
+    code: 'ECONNREFUSED',
+    status: null
+  },
+  chainName: 'CHECK_FULL_DOWNLOAD_UPDATE'
+}
+11:23:43.068 › [1a29b8fa3b9][QQ hotUpdate] onChainStatusChanged chainName: CHECK_FULL_DOWNLOAD_UPDATE  status:  end
+11:23:43.068 › [1a29b8fa3b9][QQ hotUpdate] onStatusChanged status:  FAIL
+11:23:43.069 › [1a29b8fa3b9][QQ hotUpdate] onUpdateError:  {
+  error: {
+    type: 'DOWNLOAD_ERROR',
+    error: {
+      message: 'connect ECONNREFUSED 127.0.0.1:7897',
+      name: 'Error',
+      stack: 'Error: connect ECONNREFUSED 127.0.0.1:7897\n' +
+        '    at r.from (/home/mteltn/.config/QQ/versions/3.2.36-55173/application.asar/node-plugin.background.js)\n' +
+        '    at k.<anonymous> (/home/mteltn/.config/QQ/versions/3.2.36-55173/application.asar/node-plugin.background.js)\n' +
+        '    at k.emit (node:events:508:28)\n' +
+        '    at ClientRequest.<anonymous> (/home/mteltn/.config/QQ/versions/3.2.36-55173/application.asar/node-plugin.background.js)\n' +
+        '    at ClientRequest.emit (node:events:508:28)\n' +
+        '    at emitErrorEvent (node:_http_client:108:11)\n' +
+        '    at Socket.socketErrorListener (node:_http_client:575:5)\n' +
+        '    at Socket.emit (node:events:508:28)\n' +
+        '    at emitErrorNT (node:internal/streams/destroy:170:8)\n' +
+        '    at emitErrorCloseNT (node:internal/streams/destroy:129:3)',
+      config: [Object],
+      code: 'ECONNREFUSED',
+      status: null
+    },
+    chainName: 'CHECK_FULL_DOWNLOAD_UPDATE'
+  },
+  errorStack: [
+    {
+      type: 'DOWNLOAD_ERROR',
+      error: [Object],
+      chainName: 'CHECK_FULL_DOWNLOAD_UPDATE'
+    }
+  ]
+}
+31a89458cedb7a97fbadd02c9d3394666bdc81ab1c8108184ae5363a934e66a5
+efa822a542dace693cc10fb00797b1bc762ae9e203d4fd8353a1e5520497b507
+3d335621501eec8bf33ecfab963d39b2374a75bf84bfd9eb0f30331f2eb495b1
+[32764:32764:1222/112607.721182:ERROR:chrome/browser/ui/webui/ntp/new_tab_ui.cc:54] Requested load of chrome://newtab/ for incorrect profile type.
+545af9f947b379ab2605bb25a21554aa9edfc6754fdaf5a53c41915bed599fa2
+[32764:32764:1222/113044.162594:ERROR:ui/gfx/x/atom_cache.cc:233] Add application/vnd.portal.filetransfer to kAtomsToCache
+[32764:32764:1222/113044.162710:ERROR:ui/gfx/x/atom_cache.cc:233] Add application/vnd.portal.files to kAtomsToCache
+11:34:56.807 › [1a29b8fa3b9][QQ hotUpdate] setLauncherCounts suc 0
+11:34:56.822 › [1a29b8fa3b9][QQ hotUpdate] setLauncherCounts suc -1
+[I] <MMKV.cpp:344::close> close [nt_mmkv_flash_transfer]
+[I] <MMKV.cpp:315::clearMemoryCache> clearMemoryCache [nt_mmkv_flash_transfer]
+[I] <MemoryFile.cpp:104::close> closing fd[0x105], /home/mteltn/.config/QQ/nt_qq_aac647bb4b56dc716833c25ad142d505/nt_data/mmkv/nt_mmkv_flash_transfer
+[I] <MemoryFile.cpp:104::close> closing fd[0x101], /home/mteltn/.config/QQ/nt_qq_aac647bb4b56dc716833c25ad142d505/nt_data/mmkv/nt_mmkv_flash_transfer.crc
+[I] <MMKV.cpp:157::~MMKV> destruct [nt_mmkv_flash_transfer]
+XIO:  fatal IO error 0 (Success) on X server ":1"
+      after 3115 requests (2357 known processed) with 0 events remaining.
+[1222/113456.844734:ERROR:elf_dynamic_array_reader.h(64)] tag not found
+[1222/113457.208141:ERROR:directory_reader_posix.cc(42)] opendir /home/mteltn/.xwechat/crashinfo/attachments/2d724af3-255b-4a74-9390-4b5e15199f66: No such file or directory (2)

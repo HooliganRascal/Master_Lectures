@@ -11572,3 +11572,14 @@ XIO:  fatal IO error 0 (Success) on X server ":1"
 Created TensorFlow Lite XNNPACK delegate for CPU.
 [11158:11158:1223/101827.850231:ERROR:ui/gfx/x/atom_cache.cc:233] Add application/vnd.portal.filetransfer to kAtomsToCache
 [11158:11158:1223/101827.850362:ERROR:ui/gfx/x/atom_cache.cc:233] Add application/vnd.portal.files to kAtomsToCache
+Created TensorFlow Lite XNNPACK delegate for CPU.
+[10175:10183:1223/155859.480944:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[10175:10183:1223/155902.496062:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[10175:10183:1223/160034.498410:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[10175:10183:1223/160500.957574:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[10175:10183:1223/160651.848041:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[10175:10183:1223/160658.502010:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[10175:10183:1223/161306.263485:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+Opening in existing browser session.
+[78048:78048:0100/000000.952298:ERROR:content/zygote/zygote_linux.cc:662] write: Broken pipe (32)
+[1:1:0100/000000.961680:ERROR:content/zygote/zygote_main_linux.cc:197] Failed sending zygote boot message: Broken pipe (32)

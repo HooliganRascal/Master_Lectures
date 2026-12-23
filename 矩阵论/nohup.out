@@ -11583,3 +11583,6 @@ Created TensorFlow Lite XNNPACK delegate for CPU.
 Opening in existing browser session.
 [78048:78048:0100/000000.952298:ERROR:content/zygote/zygote_linux.cc:662] write: Broken pipe (32)
 [1:1:0100/000000.961680:ERROR:content/zygote/zygote_main_linux.cc:197] Failed sending zygote boot message: Broken pipe (32)
+Created TensorFlow Lite XNNPACK delegate for CPU.
+[8408:8415:1223/211446.134622:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
+[8408:8415:1223/211449.898209:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -202
